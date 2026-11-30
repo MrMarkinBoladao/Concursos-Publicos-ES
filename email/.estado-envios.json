@@ -12,6 +12,7 @@
     "barra-de-sao-francisco": "2026-10-15",
     "boa-esperanca": "2026-10-09",
     "bom-jesus-do-norte": "2026-10-09",
+    "brejetuba": "2026-11-30",
     "cachoeiro-de-itapemirim": "2026-10-02",
     "cariacica": "2026-10-02",
     "castelo": "2026-10-02",
@@ -66,6 +67,7 @@
     "vargem-alta": "2026-10-02",
     "venda-nova-do-imigrante": "2026-10-02",
     "viana": "2026-10-02",
+    "vila-pavao": "2026-11-30",
     "vila-velha": "2026-10-02",
     "vitoria": "2026-10-02"
   },
@@ -76,6 +78,7 @@
     "concursosnobrasil-es:concurso-prefeitura-de-muqui-es-abre-157-vagas-para-todos-os-niveis": "2026-11-13",
     "concursosnobrasil-es:es-concurso-prefeitura-de-sao-roque-do-canaa-esta-com-115-vagas-disponiveis": "2026-11-10",
     "concursosnobrasil-es:espirito-santo-prefeitura-de-apiaca-divulga-novas-vagas-no-setor-da-educacao": "2026-11-11",
+    "concursosnobrasil-es:prefeitura-de-agua-doce-do-norte-es-abre-processo-seletivo": "2026-11-30",
     "concursosnobrasil-es:prefeitura-de-alfredo-chaves-es-remunera-ate-r-34-mil-em-processo-seletivo": "2026-10-29",
     "concursosnobrasil-es:prefeitura-de-apiaca-es-tem-vagas-abertas-na-area-da-educacao": "2026-11-06",
     "concursosnobrasil-es:prefeitura-de-dores-do-rio-preto-es-abre-mais-de-170-vagas-em-seletivo": "2026-10-22",
@@ -175,5 +178,5 @@
     "ps-vitoria-es-professores-007-008-2026": "b1d98cee8588202a",
     "ps-vitoria-es-psicologo-025-2026": "21f12a598df18797"
   },
-  "ultima_geracao": "2026-11-26"
+  "ultima_geracao": "2026-11-30"
 }
