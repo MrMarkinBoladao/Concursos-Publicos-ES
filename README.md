@@ -20,16 +20,16 @@ efetivamente relacionada ao estado.
 
 | Indicador | Valor |
 | --------- | ----: |
-| Última verificação das fontes | **30/11/2026** |
+| Última verificação das fontes | **02/12/2026** |
 | Oportunidades monitoradas | 80 |
 | Com inscrições abertas | 3 |
 | Vagas imediatas em aberto | 0 |
 | Concursos previstos / autorizados | 16 |
 | Registros históricos (encerrados ou em andamento) | 61 |
-| Descobertas automáticas pendentes de conferência | 9 |
+| Descobertas automáticas pendentes de conferência | 8 |
 | Municípios do ES monitorados | 78 |
 | Municípios com registro curado | 21 |
-| Municípios com ato detectado na janela da coleta | 57 |
+| Municípios com ato detectado na janela da coleta | 63 |
 
 ## Concursos com inscrições abertas
 
@@ -147,7 +147,6 @@ encerradas pode seguir em andamento nas etapas seguintes.
 | SEDU | [SEDU - EDITAL 37/2026 - Professores de Língua Inglesa e de Língua Espanhola - Centros Estaduais de Idiomas](https://selecao.es.gov.br/processo-seletivo/8b0b5b08-6378-43cc-90f8-70c266275160/sedu-edital-372026-professores-lingua-inglesa-lingua-espanhola-centros-estaduais-idiomas) | Inscrições encerradas | 26/11/2026 | oficial |
 | Prefeitura de Água Doce do Norte | [Prefeitura de Água Doce do Norte](https://concursosnobrasil.com/concursos/es/2026/11/30/prefeitura-de-agua-doce-do-norte-es-abre-processo-seletivo/) | não informado | não informado | portal_concursos |
 | Prefeitura de Alegre | [Prefeitura de Alegre](https://concursosnobrasil.com/concursos/es/2026/11/25/processo-seletivo-prefeitura-de-alegre-es-edital-com-83-vagas/) | não informado | não informado | portal_concursos |
-| Prefeitura de Rio Bananal | [Prefeitura de Rio Bananal](https://concursosnobrasil.com/concursos/es/2026/11/16/seletivo-da-prefeitura-de-rio-bananal-es-tem-mensais-de-ate-r-5-879/) | não informado | não informado | portal_concursos |
 | Prefeitura de Muqui | [Prefeitura de Muqui](https://concursosnobrasil.com/concursos/es/2026/11/13/concurso-prefeitura-de-muqui-es-abre-157-vagas-para-todos-os-niveis/) | não informado | não informado | portal_concursos |
 | BANESTES/BANESCOR | [BANESTES/BANESCOR](https://concursosnobrasil.com/concursos/es/2026/11/11/concurso-banestes-banescor-abre-645-vagas-em-cadastro-de-reserva/) | não informado | não informado | portal_concursos |
 | Prefeitura de São Roque do Canaã | [Prefeitura de São Roque do Canaã](https://concursosnobrasil.com/concursos/es/2026/11/10/es-concurso-prefeitura-de-sao-roque-do-canaa-esta-com-115-vagas-disponiveis/) | não informado | não informado | portal_concursos |
@@ -247,7 +246,7 @@ DOM/AMUNES **não** é lacuna: é o canal da maioria dos municípios do estado.
 
 </details>
 
-_Dados atualizados em 30/11/2026. Os valores são um resumo: consulte sempre o edital oficial antes de se inscrever._
+_Dados atualizados em 02/12/2026. Os valores são um resumo: consulte sempre o edital oficial antes de se inscrever._
 <!-- FIM:TABELAS -->
 
 ## Como os dados estão organizados
