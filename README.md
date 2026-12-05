@@ -20,16 +20,16 @@ efetivamente relacionada ao estado.
 
 | Indicador | Valor |
 | --------- | ----: |
-| Última verificação das fontes | **04/12/2026** |
+| Última verificação das fontes | **05/12/2026** |
 | Oportunidades monitoradas | 80 |
 | Com inscrições abertas | 3 |
 | Vagas imediatas em aberto | 0 |
 | Concursos previstos / autorizados | 16 |
 | Registros históricos (encerrados ou em andamento) | 61 |
-| Descobertas automáticas pendentes de conferência | 10 |
+| Descobertas automáticas pendentes de conferência | 9 |
 | Municípios do ES monitorados | 78 |
 | Municípios com registro curado | 21 |
-| Municípios com ato detectado na janela da coleta | 56 |
+| Municípios com ato detectado na janela da coleta | 54 |
 
 ## Concursos com inscrições abertas
 
@@ -148,7 +148,6 @@ encerradas pode seguir em andamento nas etapas seguintes.
 | Prefeitura de Domingos Martins | [Prefeitura de Domingos Martins](https://concursosnobrasil.com/concursos/es/2026/12/03/seletivo-de-domingos-martins-es-prefeitura-abre-dois-editais/) | não informado | não informado | portal_concursos |
 | Prefeitura de Mantenópolis | [Prefeitura de Mantenópolis](https://concursosnobrasil.com/concursos/es/2026/12/03/processo-seletivo-mantenopolis-es-prefeitura-oferta-cargos/) | não informado | não informado | portal_concursos |
 | Prefeitura de Água Doce do Norte | [Prefeitura de Água Doce do Norte](https://concursosnobrasil.com/concursos/es/2026/11/30/prefeitura-de-agua-doce-do-norte-es-abre-processo-seletivo/) | não informado | não informado | portal_concursos |
-| Prefeitura de Alegre | [Prefeitura de Alegre](https://concursosnobrasil.com/concursos/es/2026/11/25/processo-seletivo-prefeitura-de-alegre-es-edital-com-83-vagas/) | não informado | não informado | portal_concursos |
 | Prefeitura de Muqui | [Prefeitura de Muqui](https://concursosnobrasil.com/concursos/es/2026/11/13/concurso-prefeitura-de-muqui-es-abre-157-vagas-para-todos-os-niveis/) | não informado | não informado | portal_concursos |
 | BANESTES/BANESCOR | [BANESTES/BANESCOR](https://concursosnobrasil.com/concursos/es/2026/11/11/concurso-banestes-banescor-abre-645-vagas-em-cadastro-de-reserva/) | não informado | não informado | portal_concursos |
 | Prefeitura de São Roque do Canaã | [Prefeitura de São Roque do Canaã](https://concursosnobrasil.com/concursos/es/2026/11/10/es-concurso-prefeitura-de-sao-roque-do-canaa-esta-com-115-vagas-disponiveis/) | não informado | não informado | portal_concursos |
@@ -248,7 +247,7 @@ DOM/AMUNES **não** é lacuna: é o canal da maioria dos municípios do estado.
 
 </details>
 
-_Dados atualizados em 04/12/2026. Os valores são um resumo: consulte sempre o edital oficial antes de se inscrever._
+_Dados atualizados em 05/12/2026. Os valores são um resumo: consulte sempre o edital oficial antes de se inscrever._
 <!-- FIM:TABELAS -->
 
 ## Como os dados estão organizados
