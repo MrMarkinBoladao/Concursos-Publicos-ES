@@ -29,7 +29,7 @@ efetivamente relacionada ao estado.
 | Descobertas automáticas pendentes de conferência | 10 |
 | Municípios do ES monitorados | 78 |
 | Municípios com registro curado | 21 |
-| Municípios com ato detectado na janela da coleta | 51 |
+| Municípios com ato detectado na janela da coleta | 53 |
 
 ## Concursos com inscrições abertas
 
