@@ -1,0 +1,109 @@
+{
+  "id": "ps-sedu-es-professores-idiomas-cei-37-2026",
+  "orgao": "Secretaria de Estado da Educação do Espírito Santo",
+  "orgao_sigla": "SEDU",
+  "esfera": "estadual",
+  "municipio": "Âmbito estadual (ES)",
+  "uf": "ES",
+  "tipo": "processo_seletivo_simplificado",
+  "cargos": [
+    {
+      "nome": "Professor de Língua Inglesa - Centros Estaduais de Idiomas",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Formação superior na área do idioma, conforme o edital",
+      "remuneracao": "R$ 3.833,41 a R$ 7.064,01 (referência de 25 horas semanais), conforme a titulação",
+      "jornada": "Referência de 25 horas semanais, podendo variar conforme a demanda"
+    },
+    {
+      "nome": "Professor de Língua Espanhola - Centros Estaduais de Idiomas",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Formação superior na área do idioma, conforme o edital",
+      "remuneracao": "R$ 3.833,41 a R$ 7.064,01 (referência de 25 horas semanais), conforme a titulação",
+      "jornada": "Referência de 25 horas semanais, podendo variar conforme a demanda"
+    }
+  ],
+  "vagas_imediatas_total": null,
+  "cadastro_reserva": true,
+  "escolaridade": "nível superior",
+  "remuneracao": {
+    "minima": 3833.41,
+    "maxima": 7064.01,
+    "descricao": "R$ 3.833,41 a R$ 7.064,01 (referência de 25 horas semanais), conforme a titulação"
+  },
+  "beneficios": [],
+  "jornada": "Referência de 25 horas semanais",
+  "edital_numero": "Edital nº 37/2026 - SEDU",
+  "publicacao": "2026-11-17",
+  "inscricoes": {
+    "inicio": "2026-11-17",
+    "fim": "2026-11-26",
+    "taxa": "Gratuita",
+    "local": "https://selecao.es.gov.br/",
+    "isencao": "não informado",
+    "observacao": "Inscrições pelo portal Seleção ES, até as 17h de 26/11/2026."
+  },
+  "prova": {
+    "objetiva": null,
+    "outras_etapas": [
+      "Comprovação das informações declaradas",
+      "Entrevista",
+      "Formalização do contrato"
+    ],
+    "observacao": "Sem prova escrita."
+  },
+  "banca": "não informado",
+  "status": "inscricoes_encerradas",
+  "regime": "designacao_temporaria",
+  "validade": "Até o fim do ano letivo de 2027, prorrogável por até 12 meses",
+  "links": {
+    "edital": "https://selecao.es.gov.br/processo-seletivo/8b0b5b08-6378-43cc-90f8-70c266275160/sedu-edital-372026-professores-lingua-inglesa-lingua-espanhola-centros-estaduais-idiomas",
+    "pagina_oficial": "https://sedu.es.gov.br/",
+    "banca": "não informado"
+  },
+  "fontes": [
+    {
+      "titulo": "Seleção ES - SEDU - Edital 37/2026 - Professores de Língua Inglesa e Espanhola - CEI (datas lidas pela coleta automática)",
+      "url": "https://selecao.es.gov.br/processo-seletivo/8b0b5b08-6378-43cc-90f8-70c266275160/sedu-edital-372026-professores-lingua-inglesa-lingua-espanhola-centros-estaduais-idiomas",
+      "tipo": "oficial",
+      "consultado_em": "2026-12-10"
+    },
+    {
+      "titulo": "Folha Dirigida/QConcursos - SEDU abre seleção para cadastro de reserva de professores temporários (17/11/2026)",
+      "url": "https://folha.qconcursos.com/n/secretaria-de-estado-da-educacao-do-espirito-santo-abre-concurso-para-cadastro-de-reserva-de-professores-temporarios",
+      "tipo": "imprensa",
+      "consultado_em": "2026-12-10"
+    },
+    {
+      "titulo": "FDR - SEDU 2026: professores de idiomas, Edital 37/2026",
+      "url": "https://fdr.com.br/concursos/sedu-2026-professores-de-idiomas-edital-37-2026/",
+      "tipo": "imprensa",
+      "consultado_em": "2026-12-10"
+    }
+  ],
+  "historico_status": [
+    {
+      "data": "2026-11-17",
+      "status": "inscricoes_abertas",
+      "observacao": "Abertura das inscrições no portal Seleção ES."
+    },
+    {
+      "data": "2026-11-26",
+      "status": "inscricoes_encerradas",
+      "observacao": "Fim do prazo de inscrição, às 17h."
+    },
+    {
+      "data": "2026-12-10",
+      "status": "inscricoes_encerradas",
+      "observacao": "Primeiro registro no repositório, curado em 10/12/2026 a partir do achado da coleta automática (quarentena de descobertas). Registrado já com inscrições encerradas, para manter o histórico."
+    }
+  ],
+  "ultima_verificacao": "2026-12-10",
+  "ultima_atualizacao": "2026-12-10",
+  "observacoes": "Cadastro de reserva para os Centros Estaduais de Idiomas (CEI). CONFERÊNCIA PARCIAL: o edital em PDF do Seleção ES não pôde ser aberto; datas vêm do portal (via coleta) e o restante de duas fontes de imprensa, que concordam entre si."
+}

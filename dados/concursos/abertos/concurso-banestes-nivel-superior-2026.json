@@ -1,0 +1,176 @@
+{
+  "id": "concurso-banestes-nivel-superior-2026",
+  "orgao": "Banco do Estado do Espírito Santo (Banestes)",
+  "orgao_sigla": "Banestes",
+  "esfera": "estadual",
+  "municipio": "Âmbito estadual (ES)",
+  "uf": "ES",
+  "tipo": "concurso_publico",
+  "cargos": [
+    {
+      "nome": "Analista Econômico-Financeiro - Gestão Contábil",
+      "area": "Bancária / finanças",
+      "vagas_imediatas": 0,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Diploma de nível superior na área, conforme o edital (requisitos detalhados não conferidos no edital íntegro)",
+      "remuneracao": "R$ 4.936,44 (salário-base + gratificação de 25%)",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Analista Econômico-Financeiro - Gestão Financeira",
+      "area": "Bancária / finanças",
+      "vagas_imediatas": 0,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Diploma de nível superior na área, conforme o edital (requisitos detalhados não conferidos no edital íntegro)",
+      "remuneracao": "R$ 4.936,44 (salário-base + gratificação de 25%)",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Analista Econômico-Financeiro - Gestão Estatística",
+      "area": "Bancária / finanças",
+      "vagas_imediatas": 0,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Diploma de nível superior na área, conforme o edital (requisitos detalhados não conferidos no edital íntegro)",
+      "remuneracao": "R$ 4.936,44 (salário-base + gratificação de 25%)",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Analista de Tecnologia da Informação - Desenvolvimento de Sistemas",
+      "area": "Tecnologia da informação",
+      "vagas_imediatas": 0,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Diploma de nível superior na área, conforme o edital (requisitos detalhados não conferidos no edital íntegro)",
+      "remuneracao": "R$ 6.393,38 (salário-base + gratificação de 25%)",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Analista de Tecnologia da Informação - Segurança da Informação",
+      "area": "Tecnologia da informação",
+      "vagas_imediatas": 0,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Diploma de nível superior na área, conforme o edital (requisitos detalhados não conferidos no edital íntegro)",
+      "remuneracao": "R$ 6.393,38 (salário-base + gratificação de 25%)",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Analista de Tecnologia da Informação - Suporte e Infraestrutura",
+      "area": "Tecnologia da informação",
+      "vagas_imediatas": 0,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Diploma de nível superior na área, conforme o edital (requisitos detalhados não conferidos no edital íntegro)",
+      "remuneracao": "R$ 6.393,38 (salário-base + gratificação de 25%)",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Assistente Social",
+      "area": "Serviço social",
+      "vagas_imediatas": 0,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Diploma de nível superior na área, conforme o edital (requisitos detalhados não conferidos no edital íntegro)",
+      "remuneracao": "R$ 4.936,44 (salário-base + gratificação de 25%)",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Analista de Comunicação",
+      "area": "Comunicação",
+      "vagas_imediatas": 0,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Diploma de nível superior na área, conforme o edital (requisitos detalhados não conferidos no edital íntegro)",
+      "remuneracao": "R$ 4.936,44 (salário-base + gratificação de 25%)",
+      "jornada": "30 horas semanais"
+    }
+  ],
+  "vagas_imediatas_total": 0,
+  "cadastro_reserva": true,
+  "escolaridade": "nível superior",
+  "remuneracao": {
+    "minima": 4936.44,
+    "maxima": 6393.38,
+    "descricao": "R$ 4.936,44 a R$ 6.393,38 (salário-base + gratificação de 25%), conforme o cargo"
+  },
+  "beneficios": [
+    "Auxílio-refeição",
+    "Auxílio cesta-alimentação",
+    "Auxílio-creche",
+    "Vale-transporte",
+    "Previdência complementar",
+    "Assistência médica e odontológica",
+    "Participação nos lucros ou resultados"
+  ],
+  "jornada": "30 horas semanais",
+  "edital_numero": "Edital de Concurso Público nº 01/2027 - Banestes",
+  "publicacao": "2026-11-11",
+  "inscricoes": {
+    "inicio": "2026-11-12",
+    "fim": "2026-12-11",
+    "taxa": "R$ 87,00",
+    "local": "https://www.concursosfcc.com.br/",
+    "isencao": "Pedido encerrado em 14/11/2026 (prazo informado no edital da Banescor, publicado no mesmo dia; confirmar o do Banestes no edital íntegro)",
+    "observacao": "Inscrições exclusivamente pela internet, no site da FCC, das 10h de 12/11/2026 às 23h59 de 11/12/2026. Boleto pagável até 14/12/2026."
+  },
+  "prova": {
+    "objetiva": "2027-02-21",
+    "outras_etapas": [
+      "Avaliação biopsicossocial (PcD), heteroidentificação (candidatos negros) e análise documental (indígenas)",
+      "Exame admissional"
+    ],
+    "observacao": "Prova objetiva de 4 horas, no período da manhã, em Vitória, Cachoeiro de Itapemirim e São Mateus: 80 questões (30 de conhecimentos gerais e 50 específicos), eliminatória e classificatória. Resultado final previsto para maio de 2027."
+  },
+  "banca": "Fundação Carlos Chagas (FCC)",
+  "status": "inscricoes_abertas",
+  "regime": "clt",
+  "validade": "24 meses a contar da homologação do resultado final, prorrogável uma vez por igual período",
+  "links": {
+    "edital": "https://www.concursosfcc.com.br/concursos/banes226/index.html",
+    "pagina_oficial": "https://www.banestes.com.br/",
+    "banca": "https://www.concursosfcc.com.br/concursos/banes226/index.html"
+  },
+  "fontes": [
+    {
+      "titulo": "Governo do ES - Banestes e Banescor lançam novos editais de concurso público com 645 vagas para cadastro de reserva (12/11/2026)",
+      "url": "https://www.es.gov.br/banestes-e-banescor-lancam-novos-editais-de-concurso-publico-com-645-vagas-para-cadastro-de-reserva",
+      "tipo": "oficial",
+      "consultado_em": "2026-12-10"
+    },
+    {
+      "titulo": "DIO/ES - Banestes, Edital de Concurso Público 01/2027, aviso de edital (achado da coleta)",
+      "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11701/35",
+      "tipo": "diario_oficial",
+      "consultado_em": "2026-12-10"
+    },
+    {
+      "titulo": "Concurso BANESTES/BANESCOR abre 645 vagas em cadastro de reserva",
+      "url": "https://concursosnobrasil.com/concursos/es/2026/11/11/concurso-banestes-banescor-abre-645-vagas-em-cadastro-de-reserva/",
+      "tipo": "portal_concursos",
+      "consultado_em": "2026-12-10"
+    }
+  ],
+  "historico_status": [
+    {
+      "data": "2026-11-11",
+      "status": "edital_publicado",
+      "observacao": "Aviso do Edital nº 01/2027 publicado no Diário Oficial do Estado, segundo o Governo do ES."
+    },
+    {
+      "data": "2026-11-12",
+      "status": "inscricoes_abertas",
+      "observacao": "Abertura das inscrições às 10h, no site da FCC."
+    },
+    {
+      "data": "2026-12-10",
+      "status": "inscricoes_abertas",
+      "observacao": "Primeiro registro no repositório, curado em 10/12/2026 a partir do achado da coleta automática (quarentena de descobertas). Dados da notícia oficial do Governo do ES; o edital íntegro não foi lido nesta curadoria."
+    }
+  ],
+  "ultima_verificacao": "2026-12-10",
+  "ultima_atualizacao": "2026-12-10",
+  "observacoes": "PRAZO CURTO: inscrições até 23h59 de 11/12/2026. Concurso só para cadastro de reserva (sem vagas imediatas): 625 vagas de CR no edital do Banestes — Analista Econômico-Financeiro 130 (50 Gestão Contábil, 50 Gestão Financeira, 30 Gestão Estatística), Analista de TI 475 (440 Desenvolvimento de Sistemas, 20 Segurança da Informação, 15 Suporte e Infraestrutura), Assistente Social 10 e Analista de Comunicação 10. Por isso 'vagas_imediatas' está como 0 e o número de CR fica aqui. Reserva no CR: 10% PcD, 20% negros, 5% indígenas e 10% hipossuficientes. Lançado junto com o Edital nº 02/2027 da Banescor (registro concurso-banescor-assistente-securitario-2026). NÃO confundir com o concurso do Banestes de outubro/2026 (Técnico Bancário, editais 001 e 002/2026, inscrições encerradas em 17/11/2026), que não tem registro curado; o registro previsto concurso-banestes-2026 (níveis médio e técnico) parece corresponder a esse outro certame. Regime CLT (sociedade de economia mista; o edital da Banescor, lido, declara CLT). Lotação informada: Vitória-ES. CONFERÊNCIA PARCIAL: o site da FCC bloqueia leitura automatizada e o ambiente desta curadoria não alcançou o Diário Oficial; requisitos por cargo e prazo de isenção devem ser conferidos no edital íntegro."
+}

@@ -1,0 +1,93 @@
+{
+  "id": "ps-itarana-es-servicos-gerais-002-2026",
+  "orgao": "Prefeitura Municipal de Itarana",
+  "orgao_sigla": "PMI",
+  "esfera": "municipal",
+  "municipio": "Itarana",
+  "uf": "ES",
+  "tipo": "processo_seletivo_simplificado",
+  "cargos": [
+    {
+      "nome": "Auxiliar de Serviços Gerais",
+      "area": "Serviços gerais",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental (séries iniciais)",
+      "requisitos": "Ensino fundamental das séries iniciais",
+      "remuneracao": "R$ 1.621,00, mais auxílio-alimentação",
+      "jornada": "35 horas semanais"
+    },
+    {
+      "nome": "Auxiliar de Obras e Serviços Públicos",
+      "area": "Obras",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental (séries iniciais)",
+      "requisitos": "Ensino fundamental das séries iniciais",
+      "remuneracao": "R$ 1.621,00, mais auxílio-alimentação",
+      "jornada": "35 horas semanais"
+    }
+  ],
+  "vagas_imediatas_total": null,
+  "cadastro_reserva": true,
+  "escolaridade": "nível fundamental (séries iniciais)",
+  "remuneracao": {
+    "minima": 1621.0,
+    "maxima": 1621.0,
+    "descricao": "R$ 1.621,00, mais auxílio-alimentação e vantagens legais"
+  },
+  "beneficios": [
+    "Auxílio-alimentação"
+  ],
+  "jornada": "35 horas semanais",
+  "edital_numero": "Edital nº 002/2026 - Processo Seletivo Simplificado",
+  "publicacao": "2026-12-04",
+  "inscricoes": {
+    "inicio": "2026-12-14",
+    "fim": "2026-12-17",
+    "taxa": "Gratuita",
+    "local": "Presencial, no Setor de Protocolo da Prefeitura (Rua Elias Estevão Colnago, nº 65, Centro, Itarana), das 7h às 11h",
+    "isencao": "não informado",
+    "observacao": "Inscrições presenciais de 14 a 17/12/2026, das 7h às 11h. Telefone (27) 3720-4600."
+  },
+  "prova": {
+    "objetiva": null,
+    "outras_etapas": [
+      "Experiência profissional",
+      "Prova de títulos"
+    ],
+    "observacao": "Sem prova escrita; classificação em duas etapas, até 100 pontos."
+  },
+  "banca": "não informado",
+  "status": "edital_publicado",
+  "regime": "designacao_temporaria",
+  "validade": "12 meses a contar da homologação do resultado",
+  "links": {
+    "edital": "não informado",
+    "pagina_oficial": "https://www.itarana.es.gov.br/",
+    "banca": "não informado"
+  },
+  "fontes": [
+    {
+      "titulo": "Prefeitura de Itarana, no Espírito Santo, anuncia seleção (07/12/2026)",
+      "url": "https://concursosnobrasil.com/concursos/es/2026/12/07/prefeitura-de-itarana-no-espirito-santo-anuncia-selecao/",
+      "tipo": "portal_concursos",
+      "consultado_em": "2026-12-10"
+    }
+  ],
+  "historico_status": [
+    {
+      "data": "2026-12-04",
+      "status": "edital_publicado",
+      "observacao": "Edital nº 002/2026 publicado no DOM/ES (edição de 04/12/2026, a partir da p. 167), segundo o portal."
+    },
+    {
+      "data": "2026-12-10",
+      "status": "edital_publicado",
+      "observacao": "Primeiro registro no repositório, curado em 10/12/2026 a partir do achado da coleta automática (quarentena de descobertas). Inscrições ainda não iniciadas."
+    }
+  ],
+  "ultima_verificacao": "2026-12-10",
+  "ultima_atualizacao": "2026-12-10",
+  "observacoes": "Contratos de 12 meses, prorrogáveis uma vez até 24 meses. Cadastro de reserva, sem número de vagas. CONFERÊNCIA PARCIAL: o edital está no DOM/ES (04/12/2026, p. 167), que não foi alcançado nesta curadoria; dados apenas do portal Concursos no Brasil. Conferir no DOM antes de divulgar."
+}

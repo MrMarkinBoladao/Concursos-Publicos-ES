@@ -1,0 +1,529 @@
+{
+  "id": "concurso-sao-roque-do-canaa-es-001-2026",
+  "orgao": "Prefeitura Municipal de São Roque do Canaã",
+  "orgao_sigla": "PMSRC",
+  "esfera": "municipal",
+  "municipio": "São Roque do Canaã",
+  "uf": "ES",
+  "tipo": "concurso_publico",
+  "cargos": [
+    {
+      "nome": "Agente Comunitário de Saúde (Área 1 - ESF Santa Júlia)",
+      "area": "Saúde",
+      "vagas_imediatas": 0,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio",
+      "requisitos": "Ensino médio completo; residir na área de atuação",
+      "remuneracao": "R$ 3.319,02",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Agente Comunitário de Saúde (Área 2 - ESF Vila Verde)",
+      "area": "Saúde",
+      "vagas_imediatas": 3,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio",
+      "requisitos": "Ensino médio completo; residir na área de atuação",
+      "remuneracao": "R$ 3.319,02",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Agente Comunitário de Saúde (Área 3 - ESF Sede)",
+      "area": "Saúde",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio",
+      "requisitos": "Ensino médio completo; residir na área de atuação",
+      "remuneracao": "R$ 3.319,02",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Agente Comunitário de Saúde (Área 4 - ESF São Jacinto)",
+      "area": "Saúde",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio",
+      "requisitos": "Ensino médio completo; residir na área de atuação",
+      "remuneracao": "R$ 3.319,02",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Agente de Combate a Endemias",
+      "area": "Saúde",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio",
+      "requisitos": "Ensino médio completo; CNH categoria AB",
+      "remuneracao": "R$ 3.319,02",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Agente de Limpeza e Alimentação",
+      "area": "Serviços gerais",
+      "vagas_imediatas": 10,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental",
+      "requisitos": "Ensino fundamental completo",
+      "remuneracao": "R$ 1.514,76",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Agente Fiscal de Obras",
+      "area": "Fiscalização",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio",
+      "requisitos": "Ensino médio completo; CNH categoria AB",
+      "remuneracao": "R$ 2.522,18",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Agente Fiscal Sanitário",
+      "area": "Fiscalização",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio",
+      "requisitos": "Ensino médio completo; CNH categoria AB",
+      "remuneracao": "R$ 2.522,18",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Analista Tributário",
+      "area": "Tributação",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Nível superior nas áreas indicadas no edital",
+      "remuneracao": "R$ 5.526,37",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Assistente Social",
+      "area": "Assistência social",
+      "vagas_imediatas": 3,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Superior em Serviço Social; registro no conselho",
+      "remuneracao": "R$ 4.912,96",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Auditor Fiscal de Receita Municipal",
+      "area": "Tributação",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Nível superior nas áreas indicadas no edital",
+      "remuneracao": "R$ 5.526,37",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Auditor Público Interno",
+      "area": "Controle interno",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Superior em Ciências Contábeis, Economia, Administração ou Direito; registro no conselho",
+      "remuneracao": "R$ 6.723,72",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Auxiliar Administrativo",
+      "area": "Administrativa",
+      "vagas_imediatas": 5,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio",
+      "requisitos": "Ensino médio completo; curso de informática",
+      "remuneracao": "R$ 2.242,21",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Auxiliar Técnico de Laboratório",
+      "area": "Saúde",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível técnico",
+      "requisitos": "Ensino médio com curso técnico em laboratório; registro no conselho",
+      "remuneracao": "R$ 2.242,21",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Biólogo",
+      "area": "Meio ambiente",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Bacharelado em Biologia; registro no conselho; CNH categoria B",
+      "remuneracao": "R$ 6.723,72",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Educador Social",
+      "area": "Assistência social",
+      "vagas_imediatas": 3,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio",
+      "requisitos": "Ensino médio completo",
+      "remuneracao": "R$ 1.638,36",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Engenheiro Agrônomo",
+      "area": "Engenharia",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Superior em Agronomia; registro no conselho",
+      "remuneracao": "R$ 6.723,72",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Engenheiro Ambiental",
+      "area": "Engenharia",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Superior em Engenharia Ambiental; registro no conselho",
+      "remuneracao": "R$ 6.723,72",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Engenheiro Civil",
+      "area": "Engenharia",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Superior em Engenharia Civil; registro no conselho",
+      "remuneracao": "R$ 6.723,72",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Engenheiro Eletricista",
+      "area": "Engenharia",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Superior em Engenharia Elétrica; registro no conselho",
+      "remuneracao": "R$ 6.723,72",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Instrutor de Atividades Físicas",
+      "area": "Esporte",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Bacharelado em Educação Física; registro no conselho",
+      "remuneracao": "R$ 4.912,96",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Monitor Escolar",
+      "area": "Educação",
+      "vagas_imediatas": 10,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental",
+      "requisitos": "Ensino fundamental completo",
+      "remuneracao": "R$ 1.514,76",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Motorista",
+      "area": "Transporte",
+      "vagas_imediatas": 10,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental",
+      "requisitos": "Ensino fundamental completo; CNH categoria D",
+      "remuneracao": "R$ 2.242,21",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Nutricionista",
+      "area": "Saúde",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Superior em Nutrição; registro no conselho",
+      "remuneracao": "R$ 4.367,60",
+      "jornada": "20 horas semanais"
+    },
+    {
+      "nome": "Operador de Máquinas Pesadas",
+      "area": "Obras",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio",
+      "requisitos": "Ensino médio completo; CNH categoria D",
+      "remuneracao": "R$ 2.522,18",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Pedagogo Educação Básica",
+      "area": "Educação",
+      "vagas_imediatas": 5,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura em Pedagogia com habilitação ou especialização; 3 anos de docência",
+      "remuneracao": "R$ 5.339,64",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Pedreiro",
+      "area": "Obras",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio",
+      "requisitos": "Ensino médio completo; conhecimentos específicos",
+      "remuneracao": "R$ 2.522,18",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Procurador Municipal",
+      "area": "Jurídica",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Superior em Direito; registro na OAB",
+      "remuneracao": "R$ 6.723,72",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Professor PE - Educação Especial",
+      "area": "Educação",
+      "vagas_imediatas": 5,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura em Educação Especial ou pós-graduação na área",
+      "remuneracao": "R$ 3.335,12",
+      "jornada": "25 horas semanais"
+    },
+    {
+      "nome": "Professor PF - Ciências",
+      "area": "Educação",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área",
+      "remuneracao": "R$ 2.001,08",
+      "jornada": "15 horas semanais"
+    },
+    {
+      "nome": "Professor PF - Geografia",
+      "area": "Educação",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área",
+      "remuneracao": "R$ 2.001,08",
+      "jornada": "15 horas semanais"
+    },
+    {
+      "nome": "Professor PF - Matemática",
+      "area": "Educação",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área",
+      "remuneracao": "R$ 3.335,12",
+      "jornada": "25 horas semanais"
+    },
+    {
+      "nome": "Professor PF - História",
+      "area": "Educação",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área",
+      "remuneracao": "R$ 2.001,08",
+      "jornada": "15 horas semanais"
+    },
+    {
+      "nome": "Professor PF - Língua Portuguesa",
+      "area": "Educação",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área",
+      "remuneracao": "R$ 3.335,12",
+      "jornada": "25 horas semanais"
+    },
+    {
+      "nome": "Professor PI - Anos Iniciais (25h)",
+      "area": "Educação",
+      "vagas_imediatas": 9,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura com habilitação para os anos iniciais",
+      "remuneracao": "R$ 3.335,12",
+      "jornada": "25 horas semanais"
+    },
+    {
+      "nome": "Professor PI - Anos Iniciais (35h)",
+      "area": "Educação",
+      "vagas_imediatas": 3,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura com habilitação para os anos iniciais",
+      "remuneracao": "R$ 4.669,17",
+      "jornada": "35 horas semanais"
+    },
+    {
+      "nome": "Professor PI - Educação Infantil (25h)",
+      "area": "Educação",
+      "vagas_imediatas": 4,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura com habilitação em Educação Infantil",
+      "remuneracao": "R$ 3.335,12",
+      "jornada": "25 horas semanais"
+    },
+    {
+      "nome": "Professor PI - Educação Infantil (35h)",
+      "area": "Educação",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura com habilitação em Educação Infantil",
+      "remuneracao": "R$ 4.669,17",
+      "jornada": "35 horas semanais"
+    },
+    {
+      "nome": "Professor PI/PF - Língua Estrangeira (Inglês)",
+      "area": "Educação",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área",
+      "remuneracao": "R$ 2.001,08",
+      "jornada": "15 horas semanais"
+    },
+    {
+      "nome": "Professor PI/PF - Arte",
+      "area": "Educação",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área",
+      "remuneracao": "R$ 2.001,08",
+      "jornada": "15 horas semanais"
+    },
+    {
+      "nome": "Professor PI/PF - Educação Física",
+      "area": "Educação",
+      "vagas_imediatas": 4,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área; registro no conselho",
+      "remuneracao": "R$ 2.668,12",
+      "jornada": "20 horas semanais"
+    },
+    {
+      "nome": "Professor PI/PF - Ensino Religioso",
+      "area": "Educação",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área ou pós-graduação em Ensino Religioso",
+      "remuneracao": "R$ 2.001,08",
+      "jornada": "15 horas semanais"
+    },
+    {
+      "nome": "Psicólogo",
+      "area": "Saúde",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Superior em Psicologia; registro no conselho",
+      "remuneracao": "R$ 4.367,60",
+      "jornada": "20 horas semanais"
+    },
+    {
+      "nome": "Técnico em Segurança do Trabalho",
+      "area": "Segurança do trabalho",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível técnico",
+      "requisitos": "Ensino médio com curso técnico; registro no MTE",
+      "remuneracao": "R$ 2.242,21",
+      "jornada": "40 horas semanais"
+    }
+  ],
+  "vagas_imediatas_total": 114,
+  "cadastro_reserva": true,
+  "escolaridade": "nível fundamental, médio, técnico e superior",
+  "remuneracao": {
+    "minima": 1514.76,
+    "maxima": 6723.72,
+    "descricao": "R$ 1.514,76 a R$ 6.723,72, conforme o cargo"
+  },
+  "beneficios": [],
+  "jornada": "15 a 40 horas semanais, conforme o cargo",
+  "edital_numero": "Edital nº 001/2026 - Concurso Público nº 001/2026",
+  "publicacao": null,
+  "inscricoes": {
+    "inicio": "2026-11-18",
+    "fim": "2026-12-18",
+    "taxa": "R$ 70,00 (fundamental), R$ 85,00 (médio/técnico), R$ 110,00 (superior)",
+    "local": "https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=60",
+    "isencao": "Para inscritos no CadÚnico e doadores de medula óssea (Lei Estadual nº 10.607/2016); prazo encerrado em 20/11/2026",
+    "observacao": "Inscrições exclusivamente pela internet, no site do IDESG, até as 18h de 18/12/2026."
+  },
+  "prova": {
+    "objetiva": "2027-02-21",
+    "outras_etapas": [
+      "Prova discursiva (Procurador Municipal) e prova prática (Motorista e Operador de Máquinas Pesadas), previstas para 04/04/2027",
+      "Prova de títulos (nível superior e magistério)",
+      "Avaliação biopsicossocial (PcD) e heteroidentificação (pretos e pardos)"
+    ],
+    "observacao": "Prova objetiva com 40 questões de 4 alternativas, 100 pontos, até 3 horas; habilitação com 50% dos pontos e sem zerar disciplina. Data da prova objetiva informada por portal (FDR), não conferida no cronograma do edital."
+  },
+  "banca": "IDESG - Instituto de Desenvolvimento Social, Gestão e Tecnologia",
+  "status": "inscricoes_abertas",
+  "regime": "estatutario",
+  "validade": "2 anos, prorrogável por igual período (segundo portal; não conferido no edital)",
+  "links": {
+    "edital": "https://www.acheconcursos.com.br/imagens/anexo/65171/edital-sao-roque-do-canaa.pdf",
+    "pagina_oficial": "https://www.saoroquedocanaa.es.gov.br/",
+    "banca": "https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=60"
+  },
+  "fontes": [
+    {
+      "titulo": "Edital nº 001/2026 - Concurso Público de São Roque do Canaã (PDF, cópia hospedada por portal; Anexo I não lido)",
+      "url": "https://www.acheconcursos.com.br/imagens/anexo/65171/edital-sao-roque-do-canaa.pdf",
+      "tipo": "banca",
+      "consultado_em": "2026-12-10"
+    },
+    {
+      "titulo": "Concurso Prefeitura de São Roque do Canaã (ES) está com 115 vagas",
+      "url": "https://concursosnobrasil.com/concursos/es/2026/11/10/es-concurso-prefeitura-de-sao-roque-do-canaa-esta-com-115-vagas-disponiveis/",
+      "tipo": "portal_concursos",
+      "consultado_em": "2026-12-10"
+    },
+    {
+      "titulo": "FDR - Concurso Prefeitura de São Roque do Canaã 2026",
+      "url": "https://fdr.com.br/concursos/prefeitura-de-sao-roque-do-canaa-2026/",
+      "tipo": "portal_concursos",
+      "consultado_em": "2026-12-10"
+    }
+  ],
+  "historico_status": [
+    {
+      "data": "2026-11-10",
+      "status": "edital_publicado",
+      "observacao": "Edital publicado no DOM/ES (edição de 10/11/2026, a partir da p. 182), segundo o portal."
+    },
+    {
+      "data": "2026-11-18",
+      "status": "inscricoes_abertas",
+      "observacao": "Abertura das inscrições no site do IDESG."
+    },
+    {
+      "data": "2026-12-10",
+      "status": "inscricoes_abertas",
+      "observacao": "Primeiro registro no repositório, curado em 10/12/2026 a partir do achado da coleta automática (quarentena de descobertas). Cargos, vagas, salários e taxas conferidos no texto do edital."
+    }
+  ],
+  "ultima_verificacao": "2026-12-10",
+  "ultima_atualizacao": "2026-12-10",
+  "observacoes": "114 vagas imediatas mais cadastro de reserva; o título da notícia do portal fala em 115. ACS Área 1 é só cadastro de reserva. Reserva: 5% PcD, 20% pretos e pardos e 5% indígenas. Código TCE/ES 068E0700001.2026.001. O cronograma (Anexo I) não estava no trecho do edital lido; datas de inscrição, prova e validade vêm de portais e devem ser conferidas no site do IDESG."
+}

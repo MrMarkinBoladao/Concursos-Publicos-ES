@@ -1,0 +1,86 @@
+{
+  "id": "ps-agua-doce-do-norte-es-semed-02-2026",
+  "orgao": "Prefeitura Municipal de Água Doce do Norte - Secretaria Municipal de Educação",
+  "orgao_sigla": "SEMED",
+  "esfera": "municipal",
+  "municipio": "Água Doce do Norte",
+  "uf": "ES",
+  "tipo": "processo_seletivo_simplificado",
+  "cargos": [
+    {
+      "nome": "Professor Regente de Classe (Educação Infantil, Ensino Fundamental anos iniciais e finais, Educação do Campo, Educação Especial e EJA)",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Formação superior compatível com a área e habilitação específica descrita no edital. Componentes: Língua Portuguesa, Matemática, História, Geografia, Ciências, Inglês, Arte, Educação Física e Ensino Religioso",
+      "remuneracao": "R$ 3.206,63 a R$ 3.750,41, conforme a titulação",
+      "jornada": "25 horas semanais"
+    }
+  ],
+  "vagas_imediatas_total": null,
+  "cadastro_reserva": true,
+  "escolaridade": "nível superior",
+  "remuneracao": {
+    "minima": 3206.63,
+    "maxima": 3750.41,
+    "descricao": "R$ 3.206,63 a R$ 3.750,41, conforme a titulação"
+  },
+  "beneficios": [],
+  "jornada": "25 horas semanais, podendo ser ampliada ou reduzida",
+  "edital_numero": "Edital nº 02/2026 - SEMED",
+  "publicacao": null,
+  "inscricoes": {
+    "inicio": "2026-11-30",
+    "fim": "2026-12-08",
+    "taxa": "não informado",
+    "local": "Presencial, na SEMED (Rua Padre Franco, nº 35, salas do Ginásio de Esportes, Centro), das 8h às 16h",
+    "isencao": "não informado",
+    "observacao": "Até duas inscrições por candidato, em envelopes separados."
+  },
+  "prova": {
+    "objetiva": null,
+    "outras_etapas": [
+      "Avaliação de formação acadêmica, formação continuada e experiência profissional",
+      "Comprovação documental"
+    ],
+    "observacao": "Sem prova escrita. Tempo de serviço: 0,5 ponto por mês, até 36 meses."
+  },
+  "banca": "não informado",
+  "status": "inscricoes_encerradas",
+  "regime": "designacao_temporaria",
+  "validade": "não informado",
+  "links": {
+    "edital": "https://www.aguadocedonorte.es.gov.br/concursosView/?id=117",
+    "pagina_oficial": "https://www.aguadocedonorte.es.gov.br/concursos",
+    "banca": "não informado"
+  },
+  "fontes": [
+    {
+      "titulo": "Prefeitura de Água Doce do Norte (ES) abre processo seletivo (30/11/2026)",
+      "url": "https://concursosnobrasil.com/concursos/es/2026/11/30/prefeitura-de-agua-doce-do-norte-es-abre-processo-seletivo/",
+      "tipo": "portal_concursos",
+      "consultado_em": "2026-12-10"
+    }
+  ],
+  "historico_status": [
+    {
+      "data": "2026-11-30",
+      "status": "inscricoes_abertas",
+      "observacao": "Abertura das inscrições presenciais na SEMED."
+    },
+    {
+      "data": "2026-12-08",
+      "status": "inscricoes_encerradas",
+      "observacao": "Fim do prazo de inscrição."
+    },
+    {
+      "data": "2026-12-10",
+      "status": "inscricoes_encerradas",
+      "observacao": "Primeiro registro no repositório, curado em 10/12/2026 a partir do achado da coleta automática (quarentena de descobertas). Registrado já com inscrições encerradas, para manter o histórico."
+    }
+  ],
+  "ultima_verificacao": "2026-12-10",
+  "ultima_atualizacao": "2026-12-10",
+  "observacoes": "Cadastro de reserva, designação temporária. Reserva: 5% PcD, 5% indígenas e 20% negros. CONFERÊNCIA PARCIAL: a página do edital no site da Prefeitura carrega o conteúdo por script e não pôde ser lida; dados apenas do portal Concursos no Brasil."
+}
