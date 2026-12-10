@@ -20,16 +20,16 @@ efetivamente relacionada ao estado.
 
 | Indicador | Valor |
 | --------- | ----: |
-| Última verificação das fontes | **08/12/2026** |
+| Última verificação das fontes | **10/12/2026** |
 | Oportunidades monitoradas | 80 |
 | Com inscrições abertas | 3 |
 | Vagas imediatas em aberto | 0 |
 | Concursos previstos / autorizados | 16 |
 | Registros históricos (encerrados ou em andamento) | 61 |
-| Descobertas automáticas pendentes de conferência | 10 |
+| Descobertas automáticas pendentes de conferência | 9 |
 | Municípios do ES monitorados | 78 |
 | Municípios com registro curado | 21 |
-| Municípios com ato detectado na janela da coleta | 53 |
+| Municípios com ato detectado na janela da coleta | 41 |
 
 ## Concursos com inscrições abertas
 
@@ -143,13 +143,12 @@ encerradas pode seguir em andamento nas etapas seguintes.
 | Órgão | Oportunidade | Situação na fonte | Inscrições até | Fonte |
 | ----- | ------------ | ----------------- | -------------- | ----- |
 | TCEES | [Processo Seletivo Simplificado - TCE-ES 02/2026](https://selecao.es.gov.br/processo-seletivo/0da7e770-8d04-4237-8d04-0071cf41cbe5/processo-seletivo-simplificado-tce-es-022026) | Inscrições abertas | 18/12/2026 | oficial |
-| SEDU | [SEDU - EDITAL 38/2026 - Processo Seletivo - Agente de Integração Escolar](https://selecao.es.gov.br/processo-seletivo/ffb61064-2262-4c31-9ab2-0420881b75b8/sedu-edital-382026-processo-seletivo-agente-integracao-escolar) | Inscrições abertas | 09/12/2026 | oficial |
+| SEDU | [SEDU - EDITAL 38/2026 - Processo Seletivo - Agente de Integração Escolar](https://selecao.es.gov.br/processo-seletivo/ffb61064-2262-4c31-9ab2-0420881b75b8/sedu-edital-382026-processo-seletivo-agente-integracao-escolar) | Inscrições encerradas | 09/12/2026 | oficial |
 | SEDU | [SEDU - EDITAL 37/2026 - Professores de Língua Inglesa e de Língua Espanhola - Centros Estaduais de Idiomas](https://selecao.es.gov.br/processo-seletivo/8b0b5b08-6378-43cc-90f8-70c266275160/sedu-edital-372026-professores-lingua-inglesa-lingua-espanhola-centros-estaduais-idiomas) | Inscrições encerradas | 26/11/2026 | oficial |
+| Prefeitura de Mucurici | [Prefeitura de Mucurici](https://concursosnobrasil.com/concursos/es/2026/12/09/seletivo-de-mucurici-es-prefeitura-abre-45-vagas/) | não informado | não informado | portal_concursos |
+| Prefeitura de Mucurici | [Prefeitura de Mucurici](https://concursosnobrasil.com/concursos/es/2026/12/09/processo-seletivo-de-mucurici-es-abre-vagas-na-educacao/) | não informado | não informado | portal_concursos |
 | Prefeitura de Itarana | [Prefeitura de Itarana](https://concursosnobrasil.com/concursos/es/2026/12/07/prefeitura-de-itarana-no-espirito-santo-anuncia-selecao/) | não informado | não informado | portal_concursos |
-| Prefeitura de Domingos Martins | [Prefeitura de Domingos Martins](https://concursosnobrasil.com/concursos/es/2026/12/03/seletivo-de-domingos-martins-es-prefeitura-abre-dois-editais/) | não informado | não informado | portal_concursos |
 | Prefeitura de Mantenópolis | [Prefeitura de Mantenópolis](https://concursosnobrasil.com/concursos/es/2026/12/03/processo-seletivo-mantenopolis-es-prefeitura-oferta-cargos/) | não informado | não informado | portal_concursos |
-| Prefeitura de Água Doce do Norte | [Prefeitura de Água Doce do Norte](https://concursosnobrasil.com/concursos/es/2026/11/30/prefeitura-de-agua-doce-do-norte-es-abre-processo-seletivo/) | não informado | não informado | portal_concursos |
-| Prefeitura de Muqui | [Prefeitura de Muqui](https://concursosnobrasil.com/concursos/es/2026/11/13/concurso-prefeitura-de-muqui-es-abre-157-vagas-para-todos-os-niveis/) | não informado | não informado | portal_concursos |
 | BANESTES/BANESCOR | [BANESTES/BANESCOR](https://concursosnobrasil.com/concursos/es/2026/11/11/concurso-banestes-banescor-abre-645-vagas-em-cadastro-de-reserva/) | não informado | não informado | portal_concursos |
 | Prefeitura de São Roque do Canaã | [Prefeitura de São Roque do Canaã](https://concursosnobrasil.com/concursos/es/2026/11/10/es-concurso-prefeitura-de-sao-roque-do-canaa-esta-com-115-vagas-disponiveis/) | não informado | não informado | portal_concursos |
 
@@ -248,7 +247,7 @@ DOM/AMUNES **não** é lacuna: é o canal da maioria dos municípios do estado.
 
 </details>
 
-_Dados atualizados em 08/12/2026. Os valores são um resumo: consulte sempre o edital oficial antes de se inscrever._
+_Dados atualizados em 10/12/2026. Os valores são um resumo: consulte sempre o edital oficial antes de se inscrever._
 <!-- FIM:TABELAS -->
 
 ## Como os dados estão organizados
