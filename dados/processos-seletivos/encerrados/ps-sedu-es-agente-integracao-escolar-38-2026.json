@@ -1,0 +1,92 @@
+{
+  "id": "ps-sedu-es-agente-integracao-escolar-38-2026",
+  "orgao": "Secretaria de Estado da Educação do Espírito Santo",
+  "orgao_sigla": "SEDU",
+  "esfera": "estadual",
+  "municipio": "Âmbito estadual (ES)",
+  "uf": "ES",
+  "tipo": "processo_seletivo_simplificado",
+  "cargos": [
+    {
+      "nome": "Agente de Integração Escolar (bolsista)",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio",
+      "requisitos": "Ensino médio completo",
+      "remuneracao": "Bolsa mensal de R$ 2.300,00",
+      "jornada": "40 horas semanais"
+    }
+  ],
+  "vagas_imediatas_total": null,
+  "cadastro_reserva": true,
+  "escolaridade": "nível médio",
+  "remuneracao": {
+    "minima": 2300.0,
+    "maxima": 2300.0,
+    "descricao": "Bolsa mensal de R$ 2.300,00, sem vínculo empregatício"
+  },
+  "beneficios": [],
+  "jornada": "40 horas semanais",
+  "edital_numero": "Edital nº 38/2026 - SEDU",
+  "publicacao": null,
+  "inscricoes": {
+    "inicio": "2026-11-30",
+    "fim": "2026-12-09",
+    "taxa": "não informado",
+    "local": "https://selecao.es.gov.br/",
+    "isencao": "não informado",
+    "observacao": "Inscrições pelo portal Seleção ES. Até duas inscrições por candidato, uma por município."
+  },
+  "prova": {
+    "objetiva": null,
+    "outras_etapas": [
+      "Convocação para comprovação das informações declaradas",
+      "Formalização presencial do Termo de Compromisso (eliminatória)"
+    ],
+    "observacao": "Sem prova; classificação pelas informações declaradas na inscrição."
+  },
+  "banca": "não informado",
+  "status": "inscricoes_encerradas",
+  "regime": "nao_informado",
+  "validade": "não informado",
+  "links": {
+    "edital": "https://selecao.es.gov.br/processo-seletivo/ffb61064-2262-4c31-9ab2-0420881b75b8/sedu-edital-382026-processo-seletivo-agente-integracao-escolar",
+    "pagina_oficial": "https://sedu.es.gov.br/",
+    "banca": "não informado"
+  },
+  "fontes": [
+    {
+      "titulo": "Seleção ES - SEDU - Edital 38/2026 - Processo Seletivo - Agente de Integração Escolar (datas de inscrição lidas pela coleta automática)",
+      "url": "https://selecao.es.gov.br/processo-seletivo/ffb61064-2262-4c31-9ab2-0420881b75b8/sedu-edital-382026-processo-seletivo-agente-integracao-escolar",
+      "tipo": "oficial",
+      "consultado_em": "2026-12-10"
+    },
+    {
+      "titulo": "Folha Dirigida/QConcursos - SEDU abre seleção para agente de integração escolar (26/11/2026)",
+      "url": "https://folha.qconcursos.com/n/secretaria-de-estado-da-educacao-do-espirito-santo-abre-concurso-para-agente-de-integracao-escolar",
+      "tipo": "imprensa",
+      "consultado_em": "2026-12-10"
+    }
+  ],
+  "historico_status": [
+    {
+      "data": "2026-11-30",
+      "status": "inscricoes_abertas",
+      "observacao": "Abertura das inscrições no portal Seleção ES."
+    },
+    {
+      "data": "2026-12-09",
+      "status": "inscricoes_encerradas",
+      "observacao": "Fim do prazo de inscrição."
+    },
+    {
+      "data": "2026-12-10",
+      "status": "inscricoes_encerradas",
+      "observacao": "Primeiro registro no repositório, curado em 10/12/2026 a partir do achado da coleta automática (quarentena de descobertas). Registrado já com inscrições encerradas, para manter o histórico."
+    }
+  ],
+  "ultima_verificacao": "2026-12-10",
+  "ultima_atualizacao": "2026-12-10",
+  "observacoes": "Concessão de bolsa, sem vínculo empregatício (o esquema não tem regime para bolsa; registrado como 'nao_informado'). Forma cadastro de reserva. Não confundir com o Edital SEDU nº 04/2026 (fevereiro/2026), também de Agente de Integração Escolar. CONFERÊNCIA PARCIAL: o edital em PDF do Seleção ES não pôde ser aberto; datas vêm do próprio portal (via coleta) e o restante da imprensa."
+}

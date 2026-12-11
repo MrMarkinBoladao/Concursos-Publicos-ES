@@ -1,0 +1,113 @@
+{
+  "id": "concurso-banescor-assistente-securitario-2026",
+  "orgao": "Banestes Corretora de Seguros (Banescor)",
+  "orgao_sigla": "Banescor",
+  "esfera": "estadual",
+  "municipio": "Âmbito estadual (ES)",
+  "uf": "ES",
+  "tipo": "concurso_publico",
+  "cargos": [
+    {
+      "nome": "Assistente Securitário",
+      "area": "Seguros / administrativa",
+      "vagas_imediatas": 0,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio",
+      "requisitos": "Certificado ou diploma de Ensino Médio registrado, expedido por instituição reconhecida pelo MEC. CR de 20 vagas: 11 ampla concorrência, 2 PcD, 4 negros, 1 indígena e 2 hipossuficientes",
+      "remuneracao": "R$ 4.444,43 (salário-base de R$ 3.555,54 + gratificação de 25%, R$ 888,89)",
+      "jornada": "40 horas semanais"
+    }
+  ],
+  "vagas_imediatas_total": 0,
+  "cadastro_reserva": true,
+  "escolaridade": "nível médio",
+  "remuneracao": {
+    "minima": 4444.43,
+    "maxima": 4444.43,
+    "descricao": "R$ 4.444,43 (salário-base de R$ 3.555,54 + gratificação de 25%)"
+  },
+  "beneficios": [
+    "Auxílio-refeição (R$ 1.283,04)",
+    "Auxílio cesta-alimentação (R$ 1.045,64)",
+    "Auxílio-creche/babá (R$ 733,60)",
+    "Vale-transporte",
+    "Participação nos lucros ou resultados e remuneração variável",
+    "Plano assistencial (Banescaixa)",
+    "Previdência complementar (Fundação Banestes)",
+    "Plano odontológico"
+  ],
+  "jornada": "40 horas semanais",
+  "edital_numero": "Edital de Concurso Público nº 02/2027 - Banescor",
+  "publicacao": "2026-11-11",
+  "inscricoes": {
+    "inicio": "2026-11-12",
+    "fim": "2026-12-11",
+    "taxa": "R$ 67,00",
+    "local": "https://www.concursosfcc.com.br/",
+    "isencao": "Pedido de 12/11/2026 (10h) a 14/11/2026 (23h59): CadÚnico, doadores de medula (REDOME), isentos de IR com renda familiar de até 2 salários mínimos, mesários com 2 eventos eleitorais no ES, PcD, doadores de sangue (3 doações em 12 meses) e mulheres vítimas de violência doméstica. Resultado a partir de 30/11/2026",
+    "observacao": "Inscrições pela internet, no site da FCC, das 10h de 12/11/2026 às 23h59 de 11/12/2026. Boleto pagável até 14/12/2026 (emissão até as 22h)."
+  },
+  "prova": {
+    "objetiva": "2027-02-21",
+    "outras_etapas": [
+      "Avaliação biopsicossocial (PcD), heteroidentificação (negros) e análise documental (indígenas)",
+      "Exame admissional"
+    ],
+    "observacao": "Prova objetiva de 4 horas, pela manhã, em Vitória, São Mateus e Cachoeiro de Itapemirim: 70 questões de 5 alternativas (30 de conhecimentos gerais, peso 1; 40 específicas, peso 2), nota mínima 6,00. Sem prova discursiva."
+  },
+  "banca": "Fundação Carlos Chagas (FCC)",
+  "status": "inscricoes_abertas",
+  "regime": "clt",
+  "validade": "24 meses a contar da homologação do resultado final, prorrogável uma vez por igual período (notícia do Governo do ES)",
+  "links": {
+    "edital": "https://dhg1h5j42swfq.cloudfront.net/2026/11/11153610/edital-concurso-banestes-2027-nivel-superior.pdf",
+    "pagina_oficial": "https://www.banestes.com.br/",
+    "banca": "https://www.concursosfcc.com.br/concursos/banes226/index.html"
+  },
+  "fontes": [
+    {
+      "titulo": "Edital de Concurso Público nº 02/2027 - Banescor/FCC, Assistente Securitário (PDF, cópia hospedada por portal)",
+      "url": "https://dhg1h5j42swfq.cloudfront.net/2026/11/11153610/edital-concurso-banestes-2027-nivel-superior.pdf",
+      "tipo": "banca",
+      "consultado_em": "2026-12-10"
+    },
+    {
+      "titulo": "Governo do ES - Banestes e Banescor lançam novos editais de concurso público com 645 vagas para cadastro de reserva (12/11/2026)",
+      "url": "https://www.es.gov.br/banestes-e-banescor-lancam-novos-editais-de-concurso-publico-com-645-vagas-para-cadastro-de-reserva",
+      "tipo": "oficial",
+      "consultado_em": "2026-12-10"
+    },
+    {
+      "titulo": "DIO/ES - Banestes Seguros/Banescor, Edital de Concurso Público 002/2027, aviso de edital (achado da coleta)",
+      "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11628/38",
+      "tipo": "diario_oficial",
+      "consultado_em": "2026-12-10"
+    },
+    {
+      "titulo": "Concurso BANESTES/BANESCOR abre 645 vagas em cadastro de reserva",
+      "url": "https://concursosnobrasil.com/concursos/es/2026/11/11/concurso-banestes-banescor-abre-645-vagas-em-cadastro-de-reserva/",
+      "tipo": "portal_concursos",
+      "consultado_em": "2026-12-10"
+    }
+  ],
+  "historico_status": [
+    {
+      "data": "2026-11-11",
+      "status": "edital_publicado",
+      "observacao": "Aviso do Edital nº 02/2027 publicado no Diário Oficial do Estado."
+    },
+    {
+      "data": "2026-11-12",
+      "status": "inscricoes_abertas",
+      "observacao": "Abertura das inscrições às 10h, no site da FCC."
+    },
+    {
+      "data": "2026-12-10",
+      "status": "inscricoes_abertas",
+      "observacao": "Primeiro registro no repositório, curado em 10/12/2026 a partir do achado da coleta automática (quarentena de descobertas). Dados do edital íntegro (cópia em PDF) e da notícia oficial do Governo do ES."
+    }
+  ],
+  "ultima_verificacao": "2026-12-10",
+  "ultima_atualizacao": "2026-12-10",
+  "observacoes": "PRAZO CURTO: inscrições até 23h59 de 11/12/2026. Só cadastro de reserva: 20 vagas de CR, por isso 'vagas_imediatas' está como 0. Lotação em Vitória-ES. O PDF lido tem nome de arquivo 'edital-concurso-banestes-2027-nivel-superior', mas o conteúdo é o Edital nº 02/2027 da Banescor; o site da FCC bloqueia leitura automatizada, então a cópia oficial não foi aberta. Lançado junto com o Edital nº 01/2027 do Banestes (concurso-banestes-nivel-superior-2026). O trecho final do edital (validade) não foi lido; validade vem da notícia oficial."
+}

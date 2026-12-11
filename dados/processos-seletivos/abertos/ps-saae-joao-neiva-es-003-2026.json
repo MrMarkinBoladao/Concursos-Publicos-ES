@@ -1,0 +1,169 @@
+{
+  "id": "ps-saae-joao-neiva-es-003-2026",
+  "orgao": "Serviço Autônomo de Água e Esgoto de João Neiva",
+  "orgao_sigla": "SAAE",
+  "esfera": "municipal",
+  "municipio": "João Neiva",
+  "uf": "ES",
+  "tipo": "processo_seletivo_simplificado",
+  "cargos": [
+    {
+      "nome": "Ajudante",
+      "area": "Saneamento",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental",
+      "requisitos": "Formação compatível com o cargo; alguns cargos exigem registro profissional e CNH A/B (detalhes no edital)",
+      "remuneracao": "De 1 salário mínimo a R$ 2.296,12, conforme o cargo",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Encanador",
+      "area": "Saneamento",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental",
+      "requisitos": "Formação compatível com o cargo; alguns cargos exigem registro profissional e CNH A/B (detalhes no edital)",
+      "remuneracao": "De 1 salário mínimo a R$ 2.296,12, conforme o cargo",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Pedreiro",
+      "area": "Obras",
+      "vagas_imediatas": 0,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental",
+      "requisitos": "Formação compatível com o cargo; alguns cargos exigem registro profissional e CNH A/B (detalhes no edital)",
+      "remuneracao": "De 1 salário mínimo a R$ 2.296,12, conforme o cargo",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Auxiliar em Saneamento",
+      "area": "Saneamento",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio",
+      "requisitos": "Formação compatível com o cargo; alguns cargos exigem registro profissional e CNH A/B (detalhes no edital)",
+      "remuneracao": "De 1 salário mínimo a R$ 2.296,12, conforme o cargo",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Eletricista",
+      "area": "Manutenção",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio/técnico",
+      "requisitos": "Formação compatível com o cargo; alguns cargos exigem registro profissional e CNH A/B (detalhes no edital)",
+      "remuneracao": "De 1 salário mínimo a R$ 2.296,12, conforme o cargo",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Fiscal",
+      "area": "Fiscalização",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio",
+      "requisitos": "Formação compatível com o cargo; alguns cargos exigem registro profissional e CNH A/B (detalhes no edital)",
+      "remuneracao": "De 1 salário mínimo a R$ 2.296,12, conforme o cargo",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Operador de Pequeno Sistema",
+      "area": "Saneamento",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio",
+      "requisitos": "Formação compatível com o cargo; alguns cargos exigem registro profissional e CNH A/B (detalhes no edital)",
+      "remuneracao": "De 1 salário mínimo a R$ 2.296,12, conforme o cargo",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Operador de ETA",
+      "area": "Saneamento",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio",
+      "requisitos": "Formação compatível com o cargo; alguns cargos exigem registro profissional e CNH A/B (detalhes no edital)",
+      "remuneracao": "De 1 salário mínimo a R$ 2.296,12, conforme o cargo",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Operador de ETE",
+      "area": "Saneamento",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio",
+      "requisitos": "Formação compatível com o cargo; alguns cargos exigem registro profissional e CNH A/B (detalhes no edital)",
+      "remuneracao": "De 1 salário mínimo a R$ 2.296,12, conforme o cargo",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Técnico em Contabilidade",
+      "area": "Administrativa",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível técnico",
+      "requisitos": "Formação compatível com o cargo; alguns cargos exigem registro profissional e CNH A/B (detalhes no edital)",
+      "remuneracao": "De 1 salário mínimo a R$ 2.296,12, conforme o cargo",
+      "jornada": "40 horas semanais"
+    }
+  ],
+  "vagas_imediatas_total": 11,
+  "cadastro_reserva": true,
+  "escolaridade": "nível fundamental, médio e técnico",
+  "remuneracao": {
+    "minima": null,
+    "maxima": 2296.12,
+    "descricao": "De 1 salário mínimo a R$ 2.296,12, mais auxílio-alimentação de R$ 650,00, auxílio-transporte e insalubridade de até 40% em alguns cargos"
+  },
+  "beneficios": [
+    "Auxílio-alimentação (R$ 650,00)",
+    "Auxílio-transporte",
+    "Adicional de insalubridade de até 40% (alguns cargos)"
+  ],
+  "jornada": "40 horas semanais",
+  "edital_numero": "Edital de Processo Seletivo Público Simplificado nº 003/2026",
+  "publicacao": null,
+  "inscricoes": {
+    "inicio": "2026-12-21",
+    "fim": "2027-01-08",
+    "taxa": "Gratuita",
+    "local": "Presencial, no escritório do SAAE (Av. Presidente Vargas, nº 343, sala 202, Centro, João Neiva)",
+    "isencao": "não informado",
+    "observacao": "Inscrições das 8h às 11h e das 13h às 15h, com ficha do Anexo I e documentos em envelope lacrado. Uma inscrição por CPF: inscrição duplicada desclassifica. Telefone (27) 99905-8740."
+  },
+  "prova": {
+    "objetiva": null,
+    "outras_etapas": [
+      "Avaliação de títulos e experiência profissional (até 100 pontos)"
+    ],
+    "observacao": "Sem prova escrita."
+  },
+  "banca": "não informado",
+  "status": "edital_publicado",
+  "regime": "designacao_temporaria",
+  "validade": "não informado",
+  "links": {
+    "edital": "https://www.saaejn.com.br/transparencia/concursos-e-processos-seletivos/243-processo-seletivo-simplificado-no-003-2026",
+    "pagina_oficial": "https://www.saaejn.com.br/",
+    "banca": "não informado"
+  },
+  "fontes": [
+    {
+      "titulo": "SAAE de João Neiva (ES) promove processo seletivo",
+      "url": "https://concursosnobrasil.com/concursos/es/2026/12/10/saae-de-joao-neiva-es-promove-processo-seletivo/",
+      "tipo": "portal_concursos",
+      "consultado_em": "2026-12-11"
+    }
+  ],
+  "historico_status": [
+    {
+      "data": "2026-12-11",
+      "status": "edital_publicado",
+      "observacao": "Primeiro registro no repositório, curado em 11/12/2026 a partir do achado da coleta automática (quarentena de descobertas). Inscrições ainda não iniciadas."
+    }
+  ],
+  "ultima_verificacao": "2026-12-11",
+  "ultima_atualizacao": "2026-12-11",
+  "observacoes": "11 vagas imediatas mais CR; Pedreiro é só cadastro de reserva. Data de publicação do edital não informada. CONFERÊNCIA PARCIAL: o site do SAAE bloqueia leitura automatizada; dados apenas do portal Concursos no Brasil, que dá teto salarial divergente no resumo (até R$ 2,2 mil) e no texto (R$ 2.296,12); adotado o do texto."
+}

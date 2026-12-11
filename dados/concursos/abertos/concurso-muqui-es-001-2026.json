@@ -1,0 +1,855 @@
+{
+  "id": "concurso-muqui-es-001-2026",
+  "orgao": "Prefeitura Municipal de Muqui",
+  "orgao_sigla": "PMM",
+  "esfera": "municipal",
+  "municipio": "Muqui",
+  "uf": "ES",
+  "tipo": "concurso_publico",
+  "cargos": [
+    {
+      "nome": "Administrador",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Agente Administrativo",
+      "area": "não informado",
+      "vagas_imediatas": 5,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Auditor de Controle Interno",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Auditor Fiscal Tributário",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Contador",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Fiscal de Tributos",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Fiscal Sanitário",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Fiscal Urbano",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Ouvidor",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Procurador Municipal",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Auxiliar de Serviços Gerais",
+      "area": "não informado",
+      "vagas_imediatas": 12,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Bombeiro Hidráulico",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Calceteiro",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Eletricista",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Mecânico",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Motorista",
+      "area": "não informado",
+      "vagas_imediatas": 5,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Operador de Máquinas Pesadas",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Pedreiro",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Trabalhador Braçal",
+      "area": "não informado",
+      "vagas_imediatas": 8,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Coveiro",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Vigia",
+      "area": "não informado",
+      "vagas_imediatas": 4,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Cozinheiro",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Assistente Social",
+      "area": "não informado",
+      "vagas_imediatas": 5,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Atendente",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Auxiliar de Consultório Médico",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Auxiliar de Farmácia",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Auxiliar de Laboratório",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Auxiliar de Saúde Bucal",
+      "area": "não informado",
+      "vagas_imediatas": 3,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Enfermeiro",
+      "area": "não informado",
+      "vagas_imediatas": 5,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Farmacêutico",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Fisioterapeuta",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Fonoaudiólogo",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Psicólogo",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Técnico em Enfermagem",
+      "area": "não informado",
+      "vagas_imediatas": 5,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Técnico em Radiologia",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Técnico em Laboratório",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Médico Veterinário",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Médico Alergista",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Médico Angiologista",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Médico Cardiologista",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Médico Clínico",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Médico do Trabalho",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Médico Endocrinologista",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Médico Epidemiologista",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Médico Generalista",
+      "area": "não informado",
+      "vagas_imediatas": 5,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Médico Ginecologista Obstetra",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Médico Neurologista",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Médico Neuropediatra",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Médico Ortopedista",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Médico Pediatra",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Médico Psiquiatra",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Médico Urologista",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Bibliotecário",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Educador Físico",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Educador Social",
+      "area": "não informado",
+      "vagas_imediatas": 3,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Nutricionista",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Professor BNCC (1º ao 5º ano do Ensino Fundamental)",
+      "area": "não informado",
+      "vagas_imediatas": 10,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Professor de Educação Infantil (creche e pré-escola)",
+      "area": "não informado",
+      "vagas_imediatas": 5,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Professor de Arte",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Professor de Educação Física",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Professor de Ensino Religioso",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Auxiliar de Creche",
+      "area": "não informado",
+      "vagas_imediatas": 3,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Pedagogo",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Arquiteto e Urbanista",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Engenheiro Agrônomo",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Engenheiro Civil",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Engenheiro de Segurança do Trabalho",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Técnico em Administração",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Técnico em Contabilidade",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Técnico em Edificações",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Técnico em Informática",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Técnico em Segurança do Trabalho",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Técnico Agrícola",
+      "area": "não informado",
+      "vagas_imediatas": 0,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Técnico em Meio Ambiente",
+      "area": "não informado",
+      "vagas_imediatas": 0,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Cuidador Especial",
+      "area": "não informado",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "não informado",
+      "requisitos": "não informado",
+      "remuneracao": "não informado",
+      "jornada": "12x36 ou 24x72, segundo a imprensa"
+    }
+  ],
+  "vagas_imediatas_total": 157,
+  "cadastro_reserva": true,
+  "escolaridade": "nível fundamental, médio, técnico e superior",
+  "remuneracao": {
+    "minima": 1631.0,
+    "maxima": 4554.0,
+    "descricao": "R$ 1.631,00 a R$ 4.554,00, conforme o cargo"
+  },
+  "beneficios": [],
+  "jornada": "20 a 40 horas semanais; Cuidador Especial, Motorista e Vigia podem ter escala 12x36 ou 24x72",
+  "edital_numero": "Edital nº 001/2026 - Concurso Público nº 001/2026",
+  "publicacao": null,
+  "inscricoes": {
+    "inicio": "2026-12-07",
+    "fim": "2026-12-21",
+    "taxa": "R$ 60,00 (fundamental), R$ 80,00 (médio), R$ 100,00 (técnico), R$ 150,00 (superior e magistério)",
+    "local": "https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=58",
+    "isencao": "Pedido de 07 a 09/12/2026, no site do IDESG, para inscritos no CadÚnico ou membros de família de baixa renda, para um único cargo",
+    "observacao": "Inscrições exclusivamente pela internet, no site do IDESG, até as 18h de 21/12/2026 (novo período após a suspensão do certame)."
+  },
+  "prova": {
+    "objetiva": "2027-01-31",
+    "outras_etapas": [
+      "Prova discursiva (Auditor de Controle Interno, Auditor Fiscal Tributário e Procurador Municipal)",
+      "Prova prática (Motorista e Operador de Máquinas Pesadas) em 14/03/2027",
+      "Avaliação biopsicossocial, heteroidentificação e análise documental, conforme a reserva de vaga"
+    ],
+    "observacao": "Prova objetiva em 31/01/2027, preferencialmente em Muqui, de manhã (8h30 às 11h30) ou à tarde (13h30 às 16h30), conforme o cargo."
+  },
+  "banca": "IDESG - Instituto de Desenvolvimento Social, Gestão e Tecnologia",
+  "status": "inscricoes_abertas",
+  "regime": "estatutario",
+  "validade": "2 anos a contar da homologação, prorrogável uma vez por igual período",
+  "links": {
+    "edital": "https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=58",
+    "pagina_oficial": "https://www.muqui.es.gov.br/",
+    "banca": "https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=58"
+  },
+  "fontes": [
+    {
+      "titulo": "A Gazeta - Prefeitura de Muqui retoma concurso com 157 vagas (01/12/2026)",
+      "url": "https://www.agazeta.com.br/concursos/prefeitura-de-muqui-retoma-concurso-com-157-vagas-1226",
+      "tipo": "imprensa",
+      "consultado_em": "2026-12-10"
+    },
+    {
+      "titulo": "A Gazeta - Prefeitura de Muqui suspende edital de concurso com 157 vagas (19/11/2026)",
+      "url": "https://www.agazeta.com.br/concursos/prefeitura-de-muqui-suspende-edital-de-concurso-com-157-vagas-1126",
+      "tipo": "imprensa",
+      "consultado_em": "2026-12-10"
+    },
+    {
+      "titulo": "Folha Dirigida/QConcursos - Prefeitura de Muqui abre concurso com 157 vagas",
+      "url": "https://folha.qconcursos.com/n/prefeitura-de-muqui-es-abre-concurso-com-157-vagas-e-salarios-de-ate-r-4-554",
+      "tipo": "imprensa",
+      "consultado_em": "2026-12-10"
+    },
+    {
+      "titulo": "Concurso Prefeitura de Muqui (ES) abre 157 vagas para todos os níveis",
+      "url": "https://concursosnobrasil.com/concursos/es/2026/11/13/concurso-prefeitura-de-muqui-es-abre-157-vagas-para-todos-os-niveis/",
+      "tipo": "portal_concursos",
+      "consultado_em": "2026-12-10"
+    }
+  ],
+  "historico_status": [
+    {
+      "data": "2026-11-13",
+      "status": "edital_publicado",
+      "observacao": "Edital publicado no DOM/ES (edição de 13/11/2026, a partir da p. 268), segundo o portal. Inscrições previstas inicialmente de 19/11 a 08/12/2026."
+    },
+    {
+      "data": "2026-11-19",
+      "status": "edital_publicado",
+      "observacao": "Certame suspenso pelo IDESG a pedido da Secretaria de Administração e RH, para revisão administrativa, antes da abertura das inscrições."
+    },
+    {
+      "data": "2026-12-01",
+      "status": "edital_publicado",
+      "observacao": "Certame retomado com novo cronograma: inscrições de 07 a 21/12/2026."
+    },
+    {
+      "data": "2026-12-07",
+      "status": "inscricoes_abertas",
+      "observacao": "Abertura das inscrições no site do IDESG."
+    },
+    {
+      "data": "2026-12-10",
+      "status": "inscricoes_abertas",
+      "observacao": "Primeiro registro no repositório, curado em 10/12/2026 a partir do achado da coleta automática (quarentena de descobertas). O portal que gerou o achado ainda mostrava o cronograma antigo (inscrições até 08/12)."
+    }
+  ],
+  "ultima_verificacao": "2026-12-10",
+  "ultima_atualizacao": "2026-12-10",
+  "observacoes": "ATENÇÃO: o cronograma original (inscrições de 19/11 a 08/12/2026) foi substituído após a suspensão; vale o novo período, de 07 a 21/12/2026. 157 vagas imediatas mais cadastro de reserva; Técnico Agrícola e Técnico em Meio Ambiente são só CR. A lista de cargos vem da imprensa e soma 149 vagas; a diferença para as 157 anunciadas não foi localizada (Cuidador Especial aparece citado sem número de vagas). Salários e jornadas por cargo não foram detalhados pelas fontes lidas. Prova objetiva mantida para 31/01/2027 (A Gazeta). CONFERÊNCIA PARCIAL: a página do IDESG carrega os documentos por script e o DOM/ES não foi alcançado nesta curadoria; nenhuma fonte oficial ou de banca foi lida. Conferir no edital e na retificação antes de divulgar."
+}

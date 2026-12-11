@@ -1,0 +1,123 @@
+{
+  "id": "ps-tcees-ti-02-2026",
+  "orgao": "Tribunal de Contas do Estado do Espírito Santo",
+  "orgao_sigla": "TCEES",
+  "esfera": "estadual",
+  "municipio": "Âmbito estadual (ES)",
+  "uf": "ES",
+  "tipo": "processo_seletivo_simplificado",
+  "cargos": [
+    {
+      "nome": "Técnico de Nível Superior - Desenvolvedor C# Full Stack",
+      "area": "Tecnologia da informação",
+      "vagas_imediatas": 15,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Diploma de nível superior reconhecido pelo MEC (Ciência da Computação, Engenharia de Software, Sistemas de Informação, Ciência de Dados, Segurança da Informação, Redes de Computadores ou afins) e pelo menos 1 ano de experiência profissional na área",
+      "remuneracao": "R$ 17.645,21",
+      "jornada": "40 horas semanais (presencial)"
+    },
+    {
+      "nome": "Técnico de Nível Superior - Infraestrutura de Tecnologia da Informação",
+      "area": "Tecnologia da informação",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Diploma de nível superior reconhecido pelo MEC (Ciência da Computação, Engenharia de Software, Sistemas de Informação, Ciência de Dados, Segurança da Informação, Redes de Computadores ou afins) e pelo menos 1 ano de experiência profissional na área",
+      "remuneracao": "R$ 17.645,21",
+      "jornada": "40 horas semanais (presencial)"
+    },
+    {
+      "nome": "Técnico de Nível Superior - Inteligência Artificial",
+      "area": "Tecnologia da informação",
+      "vagas_imediatas": 0,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Diploma de nível superior reconhecido pelo MEC (Ciência da Computação, Engenharia de Software, Sistemas de Informação, Ciência de Dados, Segurança da Informação, Redes de Computadores ou afins) e pelo menos 1 ano de experiência profissional na área",
+      "remuneracao": "R$ 17.645,21",
+      "jornada": "40 horas semanais (presencial)"
+    }
+  ],
+  "vagas_imediatas_total": 16,
+  "cadastro_reserva": true,
+  "escolaridade": "nível superior",
+  "remuneracao": {
+    "minima": 17645.21,
+    "maxima": 17645.21,
+    "descricao": "R$ 17.645,21, mais auxílios"
+  },
+  "beneficios": [
+    "Auxílio-alimentação (R$ 2.217,82)",
+    "Auxílio-creche (R$ 1.194,94)",
+    "Auxílio-saúde (valor conforme a idade)",
+    "Bônus anual de produtividade de até 1,5 remuneração"
+  ],
+  "jornada": "40 horas semanais, presencial",
+  "edital_numero": "Processo Seletivo Simplificado nº 02/2026 - TCE-ES",
+  "publicacao": null,
+  "inscricoes": {
+    "inicio": "2026-11-16",
+    "fim": "2026-12-18",
+    "taxa": "não informado",
+    "local": "https://www.tcees.tc.br/processoseletivo/",
+    "isencao": "não informado",
+    "observacao": "Inscrições pela internet, das 10h de 16/11/2026 às 17h de 18/12/2026 (horário de Brasília), pelo portal Seleção ES. Uma inscrição por CPF. Declarar só experiência e títulos comprováveis: a não comprovação elimina."
+  },
+  "prova": {
+    "objetiva": null,
+    "outras_etapas": [
+      "Análise documental de experiência profissional e títulos (pós-graduação, certificações)"
+    ],
+    "observacao": "Sem prova escrita, segundo a imprensa. Lista de classificados prevista para janeiro de 2027."
+  },
+  "banca": "Comissão do próprio TCE-ES",
+  "status": "inscricoes_abertas",
+  "regime": "designacao_temporaria",
+  "validade": "não informado",
+  "links": {
+    "edital": "https://selecao.es.gov.br/processo-seletivo/0da7e770-8d04-4237-8d04-0071cf41cbe5/processo-seletivo-simplificado-tce-es-022026",
+    "pagina_oficial": "https://www.tcees.tc.br/processoseletivo/",
+    "banca": "não informado"
+  },
+  "fontes": [
+    {
+      "titulo": "TCE-ES - Página do Processo Seletivo Simplificado 02/2026",
+      "url": "https://www.tcees.tc.br/processoseletivo/",
+      "tipo": "oficial",
+      "consultado_em": "2026-12-10"
+    },
+    {
+      "titulo": "Seleção ES - Processo Seletivo Simplificado - TCE-ES 02/2026 (metadados do processo)",
+      "url": "https://selecao.es.gov.br/processo-seletivo/0da7e770-8d04-4237-8d04-0071cf41cbe5/processo-seletivo-simplificado-tce-es-022026",
+      "tipo": "oficial",
+      "consultado_em": "2026-12-10"
+    },
+    {
+      "titulo": "A Gazeta - Tribunal de Contas do ES abre seleção com salário de R$ 17 mil",
+      "url": "https://www.agazeta.com.br/concursos/tribunal-de-contas-do-es-abre-selecao-com-salario-de-r-17-mil-1126",
+      "tipo": "imprensa",
+      "consultado_em": "2026-12-10"
+    },
+    {
+      "titulo": "ES Hoje - TCE-ES abre seleção para TI com salário de R$ 17,6 mil",
+      "url": "https://eshoje.com.br/?p=908404",
+      "tipo": "imprensa",
+      "consultado_em": "2026-12-10"
+    }
+  ],
+  "historico_status": [
+    {
+      "data": "2026-11-16",
+      "status": "inscricoes_abertas",
+      "observacao": "Abertura das inscrições às 10h, pelo portal Seleção ES."
+    },
+    {
+      "data": "2026-12-10",
+      "status": "inscricoes_abertas",
+      "observacao": "Primeiro registro no repositório, curado em 10/12/2026 a partir do achado da coleta automática (quarentena de descobertas). Datas, remuneração e áreas conferidas na página do TCE-ES e no portal Seleção ES; vagas e requisitos vêm da imprensa."
+    }
+  ],
+  "ultima_verificacao": "2026-12-10",
+  "ultima_atualizacao": "2026-12-10",
+  "observacoes": "Contrato inicial de até 36 meses, prorrogável uma vez por igual período (imprensa). Reserva de vagas: 10% PcD, 20% negros, 5% indígenas. Lotação na sede, em Vitória, em projetos da Secretaria-Geral de TI. Inteligência Artificial é só cadastro de reserva. CONFERÊNCIA PARCIAL: a lista de publicações do Seleção ES (onde está o edital em PDF) não pôde ser aberta nesta curadoria; vagas por área (15 + 1), requisitos e etapas vêm de A Gazeta e não foram conferidos no edital. Taxa de inscrição e validade não informadas pelas fontes lidas."
+}

@@ -21,11 +21,11 @@ efetivamente relacionada ao estado.
 | Indicador | Valor |
 | --------- | ----: |
 | Última verificação das fontes | **11/12/2026** |
-| Oportunidades monitoradas | 80 |
-| Com inscrições abertas | 3 |
-| Vagas imediatas em aberto | 0 |
+| Oportunidades monitoradas | 95 |
+| Com inscrições abertas | 13 |
+| Vagas imediatas em aberto | 351 |
 | Concursos previstos / autorizados | 16 |
-| Registros históricos (encerrados ou em andamento) | 61 |
+| Registros históricos (encerrados ou em andamento) | 66 |
 | Descobertas automáticas pendentes de conferência | 11 |
 | Municípios do ES monitorados | 78 |
 | Municípios com registro curado | 21 |
@@ -33,7 +33,12 @@ efetivamente relacionada ao estado.
 
 ## Concursos com inscrições abertas
 
-_Nenhum concurso com inscrições abertas na última verificação._
+| Órgão | Cargo | Vagas | Salário | Inscrições até | Prova |
+| ----- | ----- | ----: | ------: | -------------- | ----- |
+| [Banestes](https://www.concursosfcc.com.br/concursos/banes226/index.html) | Analista Econômico-Financeiro - Gestão Contábil; Analista Econômico-Financeiro - Gestão Financeira e mais 6 cargos | CR | R$ 4.936,44 a R$ 6.393,38 | 11/12/2026 **(encerra em 0 dias)** | 21/02/2027 |
+| [Banescor](https://dhg1h5j42swfq.cloudfront.net/2026/11/11153610/edital-concurso-banestes-2027-nivel-superior.pdf) | Assistente Securitário | CR | R$ 4.444,43 | 11/12/2026 **(encerra em 0 dias)** | 21/02/2027 |
+| [PMSRC](https://www.acheconcursos.com.br/imagens/anexo/65171/edital-sao-roque-do-canaa.pdf) | Agente Comunitário de Saúde (Área 1 - ESF Santa Júlia); Agente Comunitário de Saúde (Área 2 - ESF Vila Verde) e mais 42 cargos | 114 + CR | R$ 1.514,76 a R$ 6.723,72 | 18/12/2026 (encerra em 7 dias) | 21/02/2027 |
+| [PMM](https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=58) | Administrador; Agente Administrativo e mais 73 cargos | 157 + CR | R$ 1.631,00 a R$ 4.554,00 | 21/12/2026 | 31/01/2027 |
 
 ## Próximos concursos
 
@@ -60,6 +65,12 @@ _Nenhum concurso com inscrições abertas na última verificação._
 
 | Órgão | Cargo | Vagas | Inscrições até | Fonte |
 | ----- | ----- | ----: | -------------- | ----- |
+| SEME | Professor - Educação Infantil; Professor - Anos Iniciais e mais 17 cargos | 45 + CR | 11/12/2026 **(encerra em 0 dias)** | [fonte](https://drive.google.com/file/d/1qDl-uwQreLNdUAPeQoU_ZMrRjy2rcPbZ/view?usp=drive_link) |
+| PMM | Professor PEB 1 - Educação Infantil (creche, Pré I e Pré II); Professor PEB 1 - Ensino Fundamental - Anos Iniciais e mais 8 cargos | CR | 14/12/2026 **(encerra em 3 dias)** | [fonte](https://www.mantenopolis.es.gov.br/) |
+| SEAD/SEED | Professor - Programa Alegre Alfabetiza (1º e 2º anos) | 8 + CR | 16/12/2026 (encerra em 5 dias) | [fonte](https://www.alegre.es.gov.br/2026/12/edital-de-processo-seletivo-no-007-2026-sead-seed/) |
+| PMI | Auxiliar de Serviços Gerais; Auxiliar de Obras e Serviços Públicos | CR | 17/12/2026 (encerra em 6 dias) | [fonte](https://www.itarana.es.gov.br/) |
+| TCEES | Técnico de Nível Superior - Desenvolvedor C# Full Stack; Técnico de Nível Superior - Infraestrutura de Tecnologia da Informação e mais 1 cargo | 16 + CR | 18/12/2026 (encerra em 7 dias) | [fonte](https://selecao.es.gov.br/processo-seletivo/0da7e770-8d04-4237-8d04-0071cf41cbe5/processo-seletivo-simplificado-tce-es-022026) |
+| SAAE | Ajudante; Encanador e mais 8 cargos | 11 + CR | 08/01/2027 | [fonte](https://www.saaejn.com.br/transparencia/concursos-e-processos-seletivos/243-processo-seletivo-simplificado-no-003-2026) |
 | SEDU | Coordenador Administrativo, de Secretaria e Financeiro (CASF) | não informado | 02/04/2027 | [fonte](https://classico.selecao.es.gov.br/Arquivo/DownloadArquivo/32217) |
 | SEDU | Coordenador Pedagógico | não informado | 02/04/2027 | [fonte](https://classico.selecao.es.gov.br/Arquivo/DownloadArquivo/32216) |
 | SEDU | Diretor Escolar | não informado | 02/04/2027 | [fonte](https://classico.selecao.es.gov.br/Arquivo/DownloadArquivo/32212) |
@@ -72,6 +83,11 @@ encerradas pode seguir em andamento nas etapas seguintes.
 | Órgão | Cargo | Vagas | Situação | Encerrou em | Fonte |
 | ----- | ----- | ----: | -------- | ----------- | ----- |
 | PMA/SEMGE | Diversos cargos das áreas Administrativa, Saúde, Fiscalização, Enge... | CR | Prova realizada | não informado | [fonte](https://idcap.selecao.net.br/informacoes/227/) |
+| SEDU | Agente de Integração Escolar (bolsista) | CR | Inscrições encerradas | 09/12/2026 | [fonte](https://selecao.es.gov.br/processo-seletivo/ffb61064-2262-4c31-9ab2-0420881b75b8/sedu-edital-382026-processo-seletivo-agente-integracao-escolar) |
+| SEMED | Professor Regente de Classe (Educação Infantil, Ensino Fundamental... | CR | Inscrições encerradas | 08/12/2026 | [fonte](https://www.aguadocedonorte.es.gov.br/concursosView/?id=117) |
+| PMDM | Auxiliar de Atividades Educacionais - Auxiliar de Creche e mais 2 cargos | não informado | Inscrições encerradas | 08/12/2026 | [fonte](https://www.domingosmartins.es.gov.br/) |
+| PMDM | Professor PP e mais 3 cargos | não informado | Inscrições encerradas | 08/12/2026 | [fonte](https://www.domingosmartins.es.gov.br/) |
+| SEDU | Professor de Língua Inglesa - Centros Estaduais de Idiomas e mais 1 cargo | CR | Inscrições encerradas | 26/11/2026 | [fonte](https://selecao.es.gov.br/processo-seletivo/8b0b5b08-6378-43cc-90f8-70c266275160/sedu-edital-372026-professores-lingua-inglesa-lingua-espanhola-centros-estaduais-idiomas) |
 | CRECI-ES | Profissional de Suporte Técnico (PST) - Assistente Administrativo e mais 9 cargos | CR | Inscrições encerradas | 10/11/2026 | [fonte](https://www.in.gov.br/en/web/dou/-/edital-n-1-de-5-de-outubro-de-2026-736203938) |
 | SAAE | Ajudante e mais 8 cargos | 14 + CR | Inscrições encerradas | 10/11/2026 | [fonte](https://www.saaeiconha.com.br/institucional/processos-seletivos-e-concursos/download/file?fid=45.105&file_id=f_8daebc7126eff2c15a4833084488d686) |
 | PMI | Professor A-DT e mais 19 cargos | não informado | Inscrições encerradas | 06/11/2026 | [fonte](https://institutoselecao.selecao.net.br/informacoes/34/) |
@@ -169,9 +185,9 @@ DOM/AMUNES **não** é lacuna: é o canal da maioria dos municípios do estado.
 | Município | Registros curados | Ato detectado | Canal principal |
 | --------- | ----------------: | ------------- | --------------- |
 | Afonso Cláudio | 1 | ✓ | DOM/AMUNES |
-| Água Doce do Norte | 0 | ✓ | DOM/AMUNES |
+| Água Doce do Norte | 1 | ✓ | DOM/AMUNES |
 | Águia Branca | 0 | ✓ | DOM/AMUNES |
-| Alegre | 0 | ✓ | DOM/AMUNES |
+| Alegre | 1 | ✓ | DOM/AMUNES |
 | Alfredo Chaves | 0 | ✓ | DOM/AMUNES |
 | Alto Rio Novo | 0 | ✓ | DOM/AMUNES |
 | Anchieta | 1 | ✓ | DOM/AMUNES |
@@ -190,7 +206,7 @@ DOM/AMUNES **não** é lacuna: é o canal da maioria dos municípios do estado.
 | Conceição da Barra | 0 | ✓ | DOM/AMUNES |
 | Conceição do Castelo | 0 | ✓ | DOM/AMUNES |
 | Divino de São Lourenço | 0 | ✓ | DOM/AMUNES |
-| Domingos Martins | 0 | ✓ | DOM/AMUNES |
+| Domingos Martins | 2 | ✓ | DOM/AMUNES |
 | Dores do Rio Preto | 0 | ✓ | DOM/AMUNES |
 | Ecoporanga | 0 | ✓ | DOM/AMUNES |
 | Fundão | 3 | ✓ | DOM/AMUNES |
@@ -204,22 +220,22 @@ DOM/AMUNES **não** é lacuna: é o canal da maioria dos municípios do estado.
 | Irupi | 1 | ✓ | DOM/AMUNES |
 | Itaguaçu | 0 | ✓ | DOM/AMUNES |
 | Itapemirim | 0 | ✓ | DOM/AMUNES |
-| Itarana | 0 | ✓ | DOM/AMUNES |
+| Itarana | 1 | ✓ | DOM/AMUNES |
 | Iúna | 1 | ✓ | DOM/AMUNES |
 | Jaguaré | 0 | ✓ | DOM/AMUNES |
 | Jerônimo Monteiro | 0 | — | DOM/AMUNES |
-| João Neiva | 1 | ✓ | DOM/AMUNES |
+| João Neiva | 2 | ✓ | DOM/AMUNES |
 | Laranja da Terra | 0 | ✓ | DOM/AMUNES |
 | Linhares | 0 | ✓ | DOM/AMUNES |
-| Mantenópolis | 0 | ✓ | DOM/AMUNES |
+| Mantenópolis | 1 | ✓ | DOM/AMUNES |
 | Marataízes | 0 | ✓ | DOM/AMUNES |
 | Marechal Floriano | 0 | ✓ | DOM/AMUNES |
 | Marilândia | 0 | ✓ | DOM/AMUNES |
 | Mimoso do Sul | 0 | ✓ | DOM/AMUNES |
 | Montanha | 1 | ✓ | DOM/AMUNES |
-| Mucurici | 0 | ✓ | DOM/AMUNES |
+| Mucurici | 1 | ✓ | DOM/AMUNES |
 | Muniz Freire | 0 | ✓ | DOM/AMUNES |
-| Muqui | 0 | ✓ | DOM/AMUNES |
+| Muqui | 1 | ✓ | DOM/AMUNES |
 | Nova Venécia | 1 | ✓ | DOM/AMUNES |
 | Pancas | 0 | ✓ | DOM/AMUNES |
 | Pedro Canário | 0 | ✓ | DOM/AMUNES |
@@ -236,7 +252,7 @@ DOM/AMUNES **não** é lacuna: é o canal da maioria dos municípios do estado.
 | São Gabriel da Palha | 1 | ✓ | DOM/AMUNES |
 | São José do Calçado | 0 | ✓ | DOM/AMUNES |
 | São Mateus | 0 | ✓ | DOM/AMUNES |
-| São Roque do Canaã | 0 | ✓ | DOM/AMUNES |
+| São Roque do Canaã | 1 | ✓ | DOM/AMUNES |
 | Serra | 1 | ✓ | Diário próprio |
 | Sooretama | 0 | ✓ | DOM/AMUNES |
 | Vargem Alta | 0 | ✓ | DOM/AMUNES |

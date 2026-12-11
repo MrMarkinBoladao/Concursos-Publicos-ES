@@ -1,0 +1,87 @@
+{
+  "id": "ps-alegre-es-alegre-alfabetiza-007-2026",
+  "orgao": "Prefeitura Municipal de Alegre - SEAD/SEED",
+  "orgao_sigla": "SEAD/SEED",
+  "esfera": "municipal",
+  "municipio": "Alegre",
+  "uf": "ES",
+  "tipo": "processo_seletivo_simplificado",
+  "cargos": [
+    {
+      "nome": "Professor - Programa Alegre Alfabetiza (1º e 2º anos)",
+      "area": "Educação",
+      "vagas_imediatas": 8,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura plena em Pedagogia e no mínimo 2 anos de experiência em turmas de alfabetização (1º e 2º anos)",
+      "remuneracao": "R$ 3.206,64",
+      "jornada": "não informado"
+    }
+  ],
+  "vagas_imediatas_total": 8,
+  "cadastro_reserva": true,
+  "escolaridade": "nível superior",
+  "remuneracao": {
+    "minima": 3206.64,
+    "maxima": 3206.64,
+    "descricao": "R$ 3.206,64"
+  },
+  "beneficios": [],
+  "jornada": "não informado",
+  "edital_numero": "Edital de Processo Seletivo nº 007/2026 - SEAD/SEED",
+  "publicacao": "2026-12-09",
+  "inscricoes": {
+    "inicio": "2026-12-15",
+    "fim": "2026-12-16",
+    "taxa": "não informado",
+    "local": "Sistema eletrônico da Prefeitura de Alegre",
+    "isencao": "não informado",
+    "observacao": "Inscrições das 7h de 15/12/2026 às 23h59 de 16/12/2026, pela internet, com escolha de uma unidade escolar e impressão da ficha."
+  },
+  "prova": {
+    "objetiva": null,
+    "outras_etapas": [
+      "Chamada, comprovação de requisitos, apresentação de títulos e escolha de vaga",
+      "Formalização do contrato"
+    ],
+    "observacao": "Sem prova escrita; classificação por qualificação profissional e tempo de serviço."
+  },
+  "banca": "não informado",
+  "status": "edital_publicado",
+  "regime": "designacao_temporaria",
+  "validade": "Ano letivo de 2027 (validade exata não informada)",
+  "links": {
+    "edital": "https://www.alegre.es.gov.br/2026/12/edital-de-processo-seletivo-no-007-2026-sead-seed/",
+    "pagina_oficial": "https://www.alegre.es.gov.br/",
+    "banca": "não informado"
+  },
+  "fontes": [
+    {
+      "titulo": "Prefeitura de Alegre - Edital de Processo Seletivo nº 007/2026 - SEAD/SEED (página com edital e anexos I a VI)",
+      "url": "https://www.alegre.es.gov.br/2026/12/edital-de-processo-seletivo-no-007-2026-sead-seed/",
+      "tipo": "oficial",
+      "consultado_em": "2026-12-11"
+    },
+    {
+      "titulo": "Prefeitura de Alegre (ES) oferece 8 vagas em nova seleção",
+      "url": "https://concursosnobrasil.com/concursos/es/2026/12/10/prefeitura-de-alegre-es-oferece-8-vagas-em-nova-selecao/",
+      "tipo": "portal_concursos",
+      "consultado_em": "2026-12-11"
+    }
+  ],
+  "historico_status": [
+    {
+      "data": "2026-12-09",
+      "status": "edital_publicado",
+      "observacao": "Edital e anexos publicados no site da Prefeitura."
+    },
+    {
+      "data": "2026-12-11",
+      "status": "edital_publicado",
+      "observacao": "Primeiro registro no repositório, curado em 11/12/2026 a partir do achado da coleta automática (quarentena de descobertas). Inscrições ainda não iniciadas."
+    }
+  ],
+  "ultima_verificacao": "2026-12-11",
+  "ultima_atualizacao": "2026-12-11",
+  "observacoes": "Programa Alegre Alfabetiza, ano letivo de 2027, escolas de tempo parcial e integral. Há reserva étnico-racial. CONFERÊNCIA PARCIAL: a página oficial confirma edital, data e objeto, mas os anexos (cronograma, vagas, jornada e remuneração) não puderam ser abertos; esses dados vêm do portal Concursos no Brasil."
+}
