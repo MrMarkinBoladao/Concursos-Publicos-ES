@@ -1,0 +1,278 @@
+{
+  "id": "ps-mucurici-es-seme-002-2026",
+  "orgao": "Prefeitura Municipal de Mucurici - Secretaria Municipal de Educação",
+  "orgao_sigla": "SEME",
+  "esfera": "municipal",
+  "municipio": "Mucurici",
+  "uf": "ES",
+  "tipo": "processo_seletivo_simplificado",
+  "cargos": [
+    {
+      "nome": "Professor - Educação Infantil",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área, conforme o edital",
+      "remuneracao": "R$ 3.206,65 (inicial, com vencimentos progressivos conforme a titulação, até R$ 4.411,06)",
+      "jornada": "30 horas semanais (segundo portal)"
+    },
+    {
+      "nome": "Professor - Anos Iniciais",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área, conforme o edital",
+      "remuneracao": "R$ 3.206,65 (inicial, com vencimentos progressivos conforme a titulação, até R$ 4.411,06)",
+      "jornada": "30 horas semanais (segundo portal)"
+    },
+    {
+      "nome": "Professor - Língua Portuguesa",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área, conforme o edital",
+      "remuneracao": "R$ 3.206,65 (inicial, com vencimentos progressivos conforme a titulação, até R$ 4.411,06)",
+      "jornada": "30 horas semanais (segundo portal)"
+    },
+    {
+      "nome": "Professor - Matemática",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área, conforme o edital",
+      "remuneracao": "R$ 3.206,65 (inicial, com vencimentos progressivos conforme a titulação, até R$ 4.411,06)",
+      "jornada": "30 horas semanais (segundo portal)"
+    },
+    {
+      "nome": "Professor - História",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área, conforme o edital",
+      "remuneracao": "R$ 3.206,65 (inicial, com vencimentos progressivos conforme a titulação, até R$ 4.411,06)",
+      "jornada": "30 horas semanais (segundo portal)"
+    },
+    {
+      "nome": "Professor - Geografia",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área, conforme o edital",
+      "remuneracao": "R$ 3.206,65 (inicial, com vencimentos progressivos conforme a titulação, até R$ 4.411,06)",
+      "jornada": "30 horas semanais (segundo portal)"
+    },
+    {
+      "nome": "Professor - Ciências",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área, conforme o edital",
+      "remuneracao": "R$ 3.206,65 (inicial, com vencimentos progressivos conforme a titulação, até R$ 4.411,06)",
+      "jornada": "30 horas semanais (segundo portal)"
+    },
+    {
+      "nome": "Professor - Arte",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área, conforme o edital",
+      "remuneracao": "R$ 3.206,65 (inicial, com vencimentos progressivos conforme a titulação, até R$ 4.411,06)",
+      "jornada": "30 horas semanais (segundo portal)"
+    },
+    {
+      "nome": "Professor - Educação Física",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área, conforme o edital",
+      "remuneracao": "R$ 3.206,65 (inicial, com vencimentos progressivos conforme a titulação, até R$ 4.411,06)",
+      "jornada": "30 horas semanais (segundo portal)"
+    },
+    {
+      "nome": "Professor - Ensino Religioso",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área, conforme o edital",
+      "remuneracao": "R$ 3.206,65 (inicial, com vencimentos progressivos conforme a titulação, até R$ 4.411,06)",
+      "jornada": "30 horas semanais (segundo portal)"
+    },
+    {
+      "nome": "Professor - Inglês",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área, conforme o edital",
+      "remuneracao": "R$ 3.206,65 (inicial, com vencimentos progressivos conforme a titulação, até R$ 4.411,06)",
+      "jornada": "30 horas semanais (segundo portal)"
+    },
+    {
+      "nome": "Professor - Atendimento Educacional Especializado (AEE)",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área, conforme o edital",
+      "remuneracao": "R$ 3.206,65 (inicial, com vencimentos progressivos conforme a titulação, até R$ 4.411,06)",
+      "jornada": "30 horas semanais (segundo portal)"
+    },
+    {
+      "nome": "Professor - Oficineiro Itinerante - Corpo e Movimento",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área, conforme o edital",
+      "remuneracao": "R$ 3.206,65 (inicial, com vencimentos progressivos conforme a titulação, até R$ 4.411,06)",
+      "jornada": "30 horas semanais (segundo portal)"
+    },
+    {
+      "nome": "Professor - Oficineiro Itinerante - Linguagem Artística e Musicalização",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área, conforme o edital",
+      "remuneracao": "R$ 3.206,65 (inicial, com vencimentos progressivos conforme a titulação, até R$ 4.411,06)",
+      "jornada": "30 horas semanais (segundo portal)"
+    },
+    {
+      "nome": "Professor - MAPB - Mediador de Laboratório de Informática",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área, conforme o edital",
+      "remuneracao": "R$ 3.206,65 (inicial, com vencimentos progressivos conforme a titulação, até R$ 4.411,06)",
+      "jornada": "30 horas semanais (segundo portal)"
+    },
+    {
+      "nome": "Professor - P-MAPP - Pedagogo",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Licenciatura na área, conforme o edital",
+      "remuneracao": "R$ 3.206,65 (inicial, com vencimentos progressivos conforme a titulação, até R$ 4.411,06)",
+      "jornada": "30 horas semanais (segundo portal)"
+    },
+    {
+      "nome": "Psicólogo",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Superior em Psicologia e registro ativo no CRP",
+      "remuneracao": "R$ 3.388,00",
+      "jornada": "30 horas semanais (segundo portal)"
+    },
+    {
+      "nome": "Monitor de Creche",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio",
+      "requisitos": "Ensino médio completo",
+      "remuneracao": "R$ 1.669,80",
+      "jornada": "30 horas semanais (segundo portal)"
+    },
+    {
+      "nome": "Cuidador",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio",
+      "requisitos": "Ensino médio completo",
+      "remuneracao": "R$ 1.669,80",
+      "jornada": "30 horas semanais (segundo portal)"
+    }
+  ],
+  "vagas_imediatas_total": 45,
+  "cadastro_reserva": true,
+  "escolaridade": "nível médio e superior",
+  "remuneracao": {
+    "minima": 1669.8,
+    "maxima": 4411.06,
+    "descricao": "R$ 1.669,80 (nível médio) a R$ 4.411,06 (professor, conforme a titulação)"
+  },
+  "beneficios": [],
+  "jornada": "30 horas semanais (segundo portal)",
+  "edital_numero": "Edital de Abertura do Processo Seletivo Simplificado nº 002/2026 - Educação",
+  "publicacao": "2026-12-07",
+  "inscricoes": {
+    "inicio": "2026-12-10",
+    "fim": "2026-12-11",
+    "taxa": "Gratuita",
+    "local": "Presencial, no auditório da Secretaria Municipal de Educação (Rua Rouxinol, nº 02, Planalto, Mucurici)",
+    "isencao": "não informado",
+    "observacao": "Inscrições em 10 e 11/12/2026, das 8h30 às 11h30 e das 13h30 às 15h30, com entrega de envelope lacrado (ficha do cargo, termo de consentimento e documento com foto)."
+  },
+  "prova": {
+    "objetiva": null,
+    "outras_etapas": [
+      "Análise de títulos e experiência profissional",
+      "Comprovação documental na convocação"
+    ],
+    "observacao": "Sem prova escrita. Experiência até 60 pontos (limite de 30 meses); estágio em licenciatura até 10 pontos (primeiro emprego); títulos de pós-graduação e cursos."
+  },
+  "banca": "não informado",
+  "status": "inscricoes_abertas",
+  "regime": "designacao_temporaria",
+  "validade": "Ano letivo de 2027 (validade exata não informada)",
+  "links": {
+    "edital": "https://drive.google.com/file/d/1qDl-uwQreLNdUAPeQoU_ZMrRjy2rcPbZ/view?usp=drive_link",
+    "pagina_oficial": "https://mucurici.es.gov.br/edital-de-abertura-do-processo-seletivo-simplificado-no-002-2026-educacao/",
+    "banca": "não informado"
+  },
+  "fontes": [
+    {
+      "titulo": "Prefeitura de Mucurici - Edital de abertura do PSS nº 002/2026 - Educação (página com edital, errata 001/2026 e portaria da comissão)",
+      "url": "https://mucurici.es.gov.br/edital-de-abertura-do-processo-seletivo-simplificado-no-002-2026-educacao/",
+      "tipo": "oficial",
+      "consultado_em": "2026-12-11"
+    },
+    {
+      "titulo": "Seletivo de Mucurici (ES): prefeitura abre 45 vagas",
+      "url": "https://concursosnobrasil.com/concursos/es/2026/12/09/seletivo-de-mucurici-es-prefeitura-abre-45-vagas/",
+      "tipo": "portal_concursos",
+      "consultado_em": "2026-12-11"
+    },
+    {
+      "titulo": "Processo seletivo de Mucurici (ES) abre vagas na educação",
+      "url": "https://concursosnobrasil.com/concursos/es/2026/12/09/processo-seletivo-de-mucurici-es-abre-vagas-na-educacao/",
+      "tipo": "portal_concursos",
+      "consultado_em": "2026-12-11"
+    }
+  ],
+  "historico_status": [
+    {
+      "data": "2026-12-07",
+      "status": "edital_publicado",
+      "observacao": "Edital publicado no site da Prefeitura."
+    },
+    {
+      "data": "2026-12-10",
+      "status": "inscricoes_abertas",
+      "observacao": "Primeiro dia de inscrições presenciais."
+    },
+    {
+      "data": "2026-12-11",
+      "status": "inscricoes_abertas",
+      "observacao": "Primeiro registro no repositório, curado em 11/12/2026 a partir do achado da coleta automática (quarentena de descobertas). Último dia de inscrições."
+    }
+  ],
+  "ultima_verificacao": "2026-12-11",
+  "ultima_atualizacao": "2026-12-11",
+  "observacoes": "PRAZO: inscrições só em 10 e 11/12/2026. 45 vagas imediatas mais CR; a distribuição por cargo não foi informada pelas fontes lidas. Os dois achados do portal (09/12/2026) tratam do mesmo Edital nº 002/2026. Há uma Errata nº 001/2026 publicada pela Prefeitura cujo conteúdo não foi lido. CONFERÊNCIA PARCIAL: o edital e a errata estão em PDF no Google Drive e não puderam ser lidos; a página oficial só confirma a publicação (07/12/2026). Os dados vêm do portal Concursos no Brasil."
+}

@@ -21,9 +21,9 @@ efetivamente relacionada ao estado.
 | Indicador | Valor |
 | --------- | ----: |
 | Última verificação das fontes | **11/12/2026** |
-| Oportunidades monitoradas | 92 |
-| Com inscrições abertas | 10 |
-| Vagas imediatas em aberto | 287 |
+| Oportunidades monitoradas | 95 |
+| Com inscrições abertas | 13 |
+| Vagas imediatas em aberto | 351 |
 | Concursos previstos / autorizados | 16 |
 | Registros históricos (encerrados ou em andamento) | 66 |
 | Descobertas automáticas pendentes de conferência | 11 |
@@ -65,9 +65,12 @@ efetivamente relacionada ao estado.
 
 | Órgão | Cargo | Vagas | Inscrições até | Fonte |
 | ----- | ----- | ----: | -------------- | ----- |
+| SEME | Professor - Educação Infantil; Professor - Anos Iniciais e mais 17 cargos | 45 + CR | 11/12/2026 **(encerra em 0 dias)** | [fonte](https://drive.google.com/file/d/1qDl-uwQreLNdUAPeQoU_ZMrRjy2rcPbZ/view?usp=drive_link) |
 | PMM | Professor PEB 1 - Educação Infantil (creche, Pré I e Pré II); Professor PEB 1 - Ensino Fundamental - Anos Iniciais e mais 8 cargos | CR | 14/12/2026 **(encerra em 3 dias)** | [fonte](https://www.mantenopolis.es.gov.br/) |
+| SEAD/SEED | Professor - Programa Alegre Alfabetiza (1º e 2º anos) | 8 + CR | 16/12/2026 (encerra em 5 dias) | [fonte](https://www.alegre.es.gov.br/2026/12/edital-de-processo-seletivo-no-007-2026-sead-seed/) |
 | PMI | Auxiliar de Serviços Gerais; Auxiliar de Obras e Serviços Públicos | CR | 17/12/2026 (encerra em 6 dias) | [fonte](https://www.itarana.es.gov.br/) |
 | TCEES | Técnico de Nível Superior - Desenvolvedor C# Full Stack; Técnico de Nível Superior - Infraestrutura de Tecnologia da Informação e mais 1 cargo | 16 + CR | 18/12/2026 (encerra em 7 dias) | [fonte](https://selecao.es.gov.br/processo-seletivo/0da7e770-8d04-4237-8d04-0071cf41cbe5/processo-seletivo-simplificado-tce-es-022026) |
+| SAAE | Ajudante; Encanador e mais 8 cargos | 11 + CR | 08/01/2027 | [fonte](https://www.saaejn.com.br/transparencia/concursos-e-processos-seletivos/243-processo-seletivo-simplificado-no-003-2026) |
 | SEDU | Coordenador Administrativo, de Secretaria e Financeiro (CASF) | não informado | 02/04/2027 | [fonte](https://classico.selecao.es.gov.br/Arquivo/DownloadArquivo/32217) |
 | SEDU | Coordenador Pedagógico | não informado | 02/04/2027 | [fonte](https://classico.selecao.es.gov.br/Arquivo/DownloadArquivo/32216) |
 | SEDU | Diretor Escolar | não informado | 02/04/2027 | [fonte](https://classico.selecao.es.gov.br/Arquivo/DownloadArquivo/32212) |
@@ -184,7 +187,7 @@ DOM/AMUNES **não** é lacuna: é o canal da maioria dos municípios do estado.
 | Afonso Cláudio | 1 | ✓ | DOM/AMUNES |
 | Água Doce do Norte | 1 | ✓ | DOM/AMUNES |
 | Águia Branca | 0 | ✓ | DOM/AMUNES |
-| Alegre | 0 | ✓ | DOM/AMUNES |
+| Alegre | 1 | ✓ | DOM/AMUNES |
 | Alfredo Chaves | 0 | ✓ | DOM/AMUNES |
 | Alto Rio Novo | 0 | ✓ | DOM/AMUNES |
 | Anchieta | 1 | ✓ | DOM/AMUNES |
@@ -221,7 +224,7 @@ DOM/AMUNES **não** é lacuna: é o canal da maioria dos municípios do estado.
 | Iúna | 1 | ✓ | DOM/AMUNES |
 | Jaguaré | 0 | ✓ | DOM/AMUNES |
 | Jerônimo Monteiro | 0 | — | DOM/AMUNES |
-| João Neiva | 1 | ✓ | DOM/AMUNES |
+| João Neiva | 2 | ✓ | DOM/AMUNES |
 | Laranja da Terra | 0 | ✓ | DOM/AMUNES |
 | Linhares | 0 | ✓ | DOM/AMUNES |
 | Mantenópolis | 1 | ✓ | DOM/AMUNES |
@@ -230,7 +233,7 @@ DOM/AMUNES **não** é lacuna: é o canal da maioria dos municípios do estado.
 | Marilândia | 0 | ✓ | DOM/AMUNES |
 | Mimoso do Sul | 0 | ✓ | DOM/AMUNES |
 | Montanha | 1 | ✓ | DOM/AMUNES |
-| Mucurici | 0 | ✓ | DOM/AMUNES |
+| Mucurici | 1 | ✓ | DOM/AMUNES |
 | Muniz Freire | 0 | ✓ | DOM/AMUNES |
 | Muqui | 1 | ✓ | DOM/AMUNES |
 | Nova Venécia | 1 | ✓ | DOM/AMUNES |
