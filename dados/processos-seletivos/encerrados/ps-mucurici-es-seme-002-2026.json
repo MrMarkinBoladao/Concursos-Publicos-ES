@@ -227,7 +227,7 @@
     "observacao": "Sem prova escrita. Experiência até 60 pontos (limite de 30 meses); estágio em licenciatura até 10 pontos (primeiro emprego); títulos de pós-graduação e cursos."
   },
   "banca": "não informado",
-  "status": "inscricoes_abertas",
+  "status": "inscricoes_encerradas",
   "regime": "designacao_temporaria",
   "validade": "Ano letivo de 2027 (validade exata não informada)",
   "links": {
@@ -270,6 +270,11 @@
       "data": "2026-12-11",
       "status": "inscricoes_abertas",
       "observacao": "Primeiro registro no repositório, curado em 11/12/2026 a partir do achado da coleta automática (quarentena de descobertas). Último dia de inscrições."
+    },
+    {
+      "data": "2026-12-11",
+      "status": "inscricoes_encerradas",
+      "observacao": "Encerramento registrado automaticamente em 12/12/2026 pelo prazo do edital (11/12/2026) já constante do registro. A fonte não foi reconsultada nesta transição: confirmar se não houve prorrogação."
     }
   ],
   "ultima_verificacao": "2026-12-11",

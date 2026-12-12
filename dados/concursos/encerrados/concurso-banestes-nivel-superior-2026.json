@@ -125,7 +125,7 @@
     "observacao": "Prova objetiva de 4 horas, no período da manhã, em Vitória, Cachoeiro de Itapemirim e São Mateus: 80 questões (30 de conhecimentos gerais e 50 específicos), eliminatória e classificatória. Resultado final previsto para maio de 2027."
   },
   "banca": "Fundação Carlos Chagas (FCC)",
-  "status": "inscricoes_abertas",
+  "status": "inscricoes_encerradas",
   "regime": "clt",
   "validade": "24 meses a contar da homologação do resultado final, prorrogável uma vez por igual período",
   "links": {
@@ -168,6 +168,11 @@
       "data": "2026-12-10",
       "status": "inscricoes_abertas",
       "observacao": "Primeiro registro no repositório, curado em 10/12/2026 a partir do achado da coleta automática (quarentena de descobertas). Dados da notícia oficial do Governo do ES; o edital íntegro não foi lido nesta curadoria."
+    },
+    {
+      "data": "2026-12-11",
+      "status": "inscricoes_encerradas",
+      "observacao": "Encerramento registrado automaticamente em 12/12/2026 pelo prazo do edital (11/12/2026) já constante do registro. A fonte não foi reconsultada nesta transição: confirmar se não houve prorrogação."
     }
   ],
   "ultima_verificacao": "2026-12-10",

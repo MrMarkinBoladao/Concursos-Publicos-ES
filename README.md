@@ -20,24 +20,22 @@ efetivamente relacionada ao estado.
 
 | Indicador | Valor |
 | --------- | ----: |
-| Última verificação das fontes | **11/12/2026** |
+| Última verificação das fontes | **12/12/2026** |
 | Oportunidades monitoradas | 95 |
-| Com inscrições abertas | 13 |
-| Vagas imediatas em aberto | 351 |
+| Com inscrições abertas | 10 |
+| Vagas imediatas em aberto | 306 |
 | Concursos previstos / autorizados | 16 |
-| Registros históricos (encerrados ou em andamento) | 66 |
-| Descobertas automáticas pendentes de conferência | 11 |
+| Registros históricos (encerrados ou em andamento) | 69 |
+| Descobertas automáticas pendentes de conferência | 2 |
 | Municípios do ES monitorados | 78 |
-| Municípios com registro curado | 21 |
-| Municípios com ato detectado na janela da coleta | 48 |
+| Municípios com registro curado | 29 |
+| Municípios com ato detectado na janela da coleta | 47 |
 
 ## Concursos com inscrições abertas
 
 | Órgão | Cargo | Vagas | Salário | Inscrições até | Prova |
 | ----- | ----- | ----: | ------: | -------------- | ----- |
-| [Banestes](https://www.concursosfcc.com.br/concursos/banes226/index.html) | Analista Econômico-Financeiro - Gestão Contábil; Analista Econômico-Financeiro - Gestão Financeira e mais 6 cargos | CR | R$ 4.936,44 a R$ 6.393,38 | 11/12/2026 **(encerra em 0 dias)** | 21/02/2027 |
-| [Banescor](https://dhg1h5j42swfq.cloudfront.net/2026/11/11153610/edital-concurso-banestes-2027-nivel-superior.pdf) | Assistente Securitário | CR | R$ 4.444,43 | 11/12/2026 **(encerra em 0 dias)** | 21/02/2027 |
-| [PMSRC](https://www.acheconcursos.com.br/imagens/anexo/65171/edital-sao-roque-do-canaa.pdf) | Agente Comunitário de Saúde (Área 1 - ESF Santa Júlia); Agente Comunitário de Saúde (Área 2 - ESF Vila Verde) e mais 42 cargos | 114 + CR | R$ 1.514,76 a R$ 6.723,72 | 18/12/2026 (encerra em 7 dias) | 21/02/2027 |
+| [PMSRC](https://www.acheconcursos.com.br/imagens/anexo/65171/edital-sao-roque-do-canaa.pdf) | Agente Comunitário de Saúde (Área 1 - ESF Santa Júlia); Agente Comunitário de Saúde (Área 2 - ESF Vila Verde) e mais 42 cargos | 114 + CR | R$ 1.514,76 a R$ 6.723,72 | 18/12/2026 (encerra em 6 dias) | 21/02/2027 |
 | [PMM](https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=58) | Administrador; Agente Administrativo e mais 73 cargos | 157 + CR | R$ 1.631,00 a R$ 4.554,00 | 21/12/2026 | 31/01/2027 |
 
 ## Próximos concursos
@@ -65,11 +63,10 @@ efetivamente relacionada ao estado.
 
 | Órgão | Cargo | Vagas | Inscrições até | Fonte |
 | ----- | ----- | ----: | -------------- | ----- |
-| SEME | Professor - Educação Infantil; Professor - Anos Iniciais e mais 17 cargos | 45 + CR | 11/12/2026 **(encerra em 0 dias)** | [fonte](https://drive.google.com/file/d/1qDl-uwQreLNdUAPeQoU_ZMrRjy2rcPbZ/view?usp=drive_link) |
-| PMM | Professor PEB 1 - Educação Infantil (creche, Pré I e Pré II); Professor PEB 1 - Ensino Fundamental - Anos Iniciais e mais 8 cargos | CR | 14/12/2026 **(encerra em 3 dias)** | [fonte](https://www.mantenopolis.es.gov.br/) |
-| SEAD/SEED | Professor - Programa Alegre Alfabetiza (1º e 2º anos) | 8 + CR | 16/12/2026 (encerra em 5 dias) | [fonte](https://www.alegre.es.gov.br/2026/12/edital-de-processo-seletivo-no-007-2026-sead-seed/) |
-| PMI | Auxiliar de Serviços Gerais; Auxiliar de Obras e Serviços Públicos | CR | 17/12/2026 (encerra em 6 dias) | [fonte](https://www.itarana.es.gov.br/) |
-| TCEES | Técnico de Nível Superior - Desenvolvedor C# Full Stack; Técnico de Nível Superior - Infraestrutura de Tecnologia da Informação e mais 1 cargo | 16 + CR | 18/12/2026 (encerra em 7 dias) | [fonte](https://selecao.es.gov.br/processo-seletivo/0da7e770-8d04-4237-8d04-0071cf41cbe5/processo-seletivo-simplificado-tce-es-022026) |
+| PMM | Professor PEB 1 - Educação Infantil (creche, Pré I e Pré II); Professor PEB 1 - Ensino Fundamental - Anos Iniciais e mais 8 cargos | CR | 14/12/2026 **(encerra em 2 dias)** | [fonte](https://www.mantenopolis.es.gov.br/) |
+| SEAD/SEED | Professor - Programa Alegre Alfabetiza (1º e 2º anos) | 8 + CR | 16/12/2026 (encerra em 4 dias) | [fonte](https://www.alegre.es.gov.br/2026/12/edital-de-processo-seletivo-no-007-2026-sead-seed/) |
+| PMI | Auxiliar de Serviços Gerais; Auxiliar de Obras e Serviços Públicos | CR | 17/12/2026 (encerra em 5 dias) | [fonte](https://www.itarana.es.gov.br/) |
+| TCEES | Técnico de Nível Superior - Desenvolvedor C# Full Stack; Técnico de Nível Superior - Infraestrutura de Tecnologia da Informação e mais 1 cargo | 16 + CR | 18/12/2026 (encerra em 6 dias) | [fonte](https://selecao.es.gov.br/processo-seletivo/0da7e770-8d04-4237-8d04-0071cf41cbe5/processo-seletivo-simplificado-tce-es-022026) |
 | SAAE | Ajudante; Encanador e mais 8 cargos | 11 + CR | 08/01/2027 | [fonte](https://www.saaejn.com.br/transparencia/concursos-e-processos-seletivos/243-processo-seletivo-simplificado-no-003-2026) |
 | SEDU | Coordenador Administrativo, de Secretaria e Financeiro (CASF) | não informado | 02/04/2027 | [fonte](https://classico.selecao.es.gov.br/Arquivo/DownloadArquivo/32217) |
 | SEDU | Coordenador Pedagógico | não informado | 02/04/2027 | [fonte](https://classico.selecao.es.gov.br/Arquivo/DownloadArquivo/32216) |
@@ -83,6 +80,9 @@ encerradas pode seguir em andamento nas etapas seguintes.
 | Órgão | Cargo | Vagas | Situação | Encerrou em | Fonte |
 | ----- | ----- | ----: | -------- | ----------- | ----- |
 | PMA/SEMGE | Diversos cargos das áreas Administrativa, Saúde, Fiscalização, Enge... | CR | Prova realizada | não informado | [fonte](https://idcap.selecao.net.br/informacoes/227/) |
+| Banescor | Assistente Securitário | CR | Inscrições encerradas | 11/12/2026 | [fonte](https://dhg1h5j42swfq.cloudfront.net/2026/11/11153610/edital-concurso-banestes-2027-nivel-superior.pdf) |
+| Banestes | Analista Econômico-Financeiro - Gestão Contábil e mais 7 cargos | CR | Inscrições encerradas | 11/12/2026 | [fonte](https://www.concursosfcc.com.br/concursos/banes226/index.html) |
+| SEME | Professor - Educação Infantil e mais 18 cargos | 45 + CR | Inscrições encerradas | 11/12/2026 | [fonte](https://drive.google.com/file/d/1qDl-uwQreLNdUAPeQoU_ZMrRjy2rcPbZ/view?usp=drive_link) |
 | SEDU | Agente de Integração Escolar (bolsista) | CR | Inscrições encerradas | 09/12/2026 | [fonte](https://selecao.es.gov.br/processo-seletivo/ffb61064-2262-4c31-9ab2-0420881b75b8/sedu-edital-382026-processo-seletivo-agente-integracao-escolar) |
 | SEMED | Professor Regente de Classe (Educação Infantil, Ensino Fundamental... | CR | Inscrições encerradas | 08/12/2026 | [fonte](https://www.aguadocedonorte.es.gov.br/concursosView/?id=117) |
 | PMDM | Auxiliar de Atividades Educacionais - Auxiliar de Creche e mais 2 cargos | não informado | Inscrições encerradas | 08/12/2026 | [fonte](https://www.domingosmartins.es.gov.br/) |
@@ -158,17 +158,8 @@ encerradas pode seguir em andamento nas etapas seguintes.
 
 | Órgão | Oportunidade | Situação na fonte | Inscrições até | Fonte |
 | ----- | ------------ | ----------------- | -------------- | ----- |
-| TCEES | [Processo Seletivo Simplificado - TCE-ES 02/2026](https://selecao.es.gov.br/processo-seletivo/0da7e770-8d04-4237-8d04-0071cf41cbe5/processo-seletivo-simplificado-tce-es-022026) | Inscrições abertas | 18/12/2026 | oficial |
-| SEDU | [SEDU - EDITAL 38/2026 - Processo Seletivo - Agente de Integração Escolar](https://selecao.es.gov.br/processo-seletivo/ffb61064-2262-4c31-9ab2-0420881b75b8/sedu-edital-382026-processo-seletivo-agente-integracao-escolar) | Inscrições encerradas | 09/12/2026 | oficial |
-| SEDU | [SEDU - EDITAL 37/2026 - Professores de Língua Inglesa e de Língua Espanhola - Centros Estaduais de Idiomas](https://selecao.es.gov.br/processo-seletivo/8b0b5b08-6378-43cc-90f8-70c266275160/sedu-edital-372026-professores-lingua-inglesa-lingua-espanhola-centros-estaduais-idiomas) | Inscrições encerradas | 26/11/2026 | oficial |
-| Prefeitura de Alegre | [Prefeitura de Alegre](https://concursosnobrasil.com/concursos/es/2026/12/10/prefeitura-de-alegre-es-oferece-8-vagas-em-nova-selecao/) | não informado | não informado | portal_concursos |
-| SAAE de João Neiva | [SAAE de João Neiva](https://concursosnobrasil.com/concursos/es/2026/12/10/saae-de-joao-neiva-es-promove-processo-seletivo/) | não informado | não informado | portal_concursos |
-| Prefeitura de Mucurici | [Prefeitura de Mucurici](https://concursosnobrasil.com/concursos/es/2026/12/09/seletivo-de-mucurici-es-prefeitura-abre-45-vagas/) | não informado | não informado | portal_concursos |
-| Prefeitura de Mucurici | [Prefeitura de Mucurici](https://concursosnobrasil.com/concursos/es/2026/12/09/processo-seletivo-de-mucurici-es-abre-vagas-na-educacao/) | não informado | não informado | portal_concursos |
-| Prefeitura de Itarana | [Prefeitura de Itarana](https://concursosnobrasil.com/concursos/es/2026/12/07/prefeitura-de-itarana-no-espirito-santo-anuncia-selecao/) | não informado | não informado | portal_concursos |
-| Prefeitura de Mantenópolis | [Prefeitura de Mantenópolis](https://concursosnobrasil.com/concursos/es/2026/12/03/processo-seletivo-mantenopolis-es-prefeitura-oferta-cargos/) | não informado | não informado | portal_concursos |
-| BANESTES/BANESCOR | [BANESTES/BANESCOR](https://concursosnobrasil.com/concursos/es/2026/11/11/concurso-banestes-banescor-abre-645-vagas-em-cadastro-de-reserva/) | não informado | não informado | portal_concursos |
-| Prefeitura de São Roque do Canaã | [Prefeitura de São Roque do Canaã](https://concursosnobrasil.com/concursos/es/2026/11/10/es-concurso-prefeitura-de-sao-roque-do-canaa-esta-com-115-vagas-disponiveis/) | não informado | não informado | portal_concursos |
+| Prefeitura de Santa Leopoldina | [Prefeitura de Santa Leopoldina](https://concursosnobrasil.com/concursos/es/2026/12/11/prefeitura-de-santa-leopoldina-espirito-santo-lanca-seletivo/) | não informado | não informado | portal_concursos |
+| Prefeitura de Viana | [Prefeitura de Viana](https://concursosnobrasil.com/concursos/es/2026/12/11/processo-seletivo-prefeitura-de-viana-es-edital-e-inscricoes/) | não informado | não informado | portal_concursos |
 
 ## Cobertura por município
 
@@ -265,7 +256,7 @@ DOM/AMUNES **não** é lacuna: é o canal da maioria dos municípios do estado.
 
 </details>
 
-_Dados atualizados em 11/12/2026. Os valores são um resumo: consulte sempre o edital oficial antes de se inscrever._
+_Dados atualizados em 12/12/2026. Os valores são um resumo: consulte sempre o edital oficial antes de se inscrever._
 <!-- FIM:TABELAS -->
 
 ## Como os dados estão organizados
