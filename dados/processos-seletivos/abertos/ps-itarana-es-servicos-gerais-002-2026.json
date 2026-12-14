@@ -59,7 +59,7 @@
     "observacao": "Sem prova escrita; classificação em duas etapas, até 100 pontos."
   },
   "banca": "não informado",
-  "status": "edital_publicado",
+  "status": "inscricoes_abertas",
   "regime": "designacao_temporaria",
   "validade": "12 meses a contar da homologação do resultado",
   "links": {
@@ -85,6 +85,11 @@
       "data": "2026-12-10",
       "status": "edital_publicado",
       "observacao": "Primeiro registro no repositório, curado em 10/12/2026 a partir do achado da coleta automática (quarentena de descobertas). Inscrições ainda não iniciadas."
+    },
+    {
+      "data": "2026-12-14",
+      "status": "inscricoes_abertas",
+      "observacao": "Abertura registrada automaticamente em 14/12/2026 pela data de início das inscrições (14/12/2026) já constante do registro. A fonte não foi reconsultada nesta transição: confirmar se a abertura não foi adiada."
     }
   ],
   "ultima_verificacao": "2026-12-10",

@@ -20,7 +20,7 @@ efetivamente relacionada ao estado.
 
 | Indicador | Valor |
 | --------- | ----: |
-| Última verificação das fontes | **13/12/2026** |
+| Última verificação das fontes | **14/12/2026** |
 | Oportunidades monitoradas | 95 |
 | Com inscrições abertas | 10 |
 | Vagas imediatas em aberto | 306 |
@@ -35,8 +35,8 @@ efetivamente relacionada ao estado.
 
 | Órgão | Cargo | Vagas | Salário | Inscrições até | Prova |
 | ----- | ----- | ----: | ------: | -------------- | ----- |
-| [PMSRC](https://www.acheconcursos.com.br/imagens/anexo/65171/edital-sao-roque-do-canaa.pdf) | Agente Comunitário de Saúde (Área 1 - ESF Santa Júlia); Agente Comunitário de Saúde (Área 2 - ESF Vila Verde) e mais 42 cargos | 114 + CR | R$ 1.514,76 a R$ 6.723,72 | 18/12/2026 (encerra em 5 dias) | 21/02/2027 |
-| [PMM](https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=58) | Administrador; Agente Administrativo e mais 73 cargos | 157 + CR | R$ 1.631,00 a R$ 4.554,00 | 21/12/2026 | 31/01/2027 |
+| [PMSRC](https://www.acheconcursos.com.br/imagens/anexo/65171/edital-sao-roque-do-canaa.pdf) | Agente Comunitário de Saúde (Área 1 - ESF Santa Júlia); Agente Comunitário de Saúde (Área 2 - ESF Vila Verde) e mais 42 cargos | 114 + CR | R$ 1.514,76 a R$ 6.723,72 | 18/12/2026 (encerra em 4 dias) | 21/02/2027 |
+| [PMM](https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=58) | Administrador; Agente Administrativo e mais 73 cargos | 157 + CR | R$ 1.631,00 a R$ 4.554,00 | 21/12/2026 (encerra em 7 dias) | 31/01/2027 |
 
 ## Próximos concursos
 
@@ -63,10 +63,10 @@ efetivamente relacionada ao estado.
 
 | Órgão | Cargo | Vagas | Inscrições até | Fonte |
 | ----- | ----- | ----: | -------------- | ----- |
-| PMM | Professor PEB 1 - Educação Infantil (creche, Pré I e Pré II); Professor PEB 1 - Ensino Fundamental - Anos Iniciais e mais 8 cargos | CR | 14/12/2026 **(encerra em 1 dia)** | [fonte](https://www.mantenopolis.es.gov.br/) |
-| SEAD/SEED | Professor - Programa Alegre Alfabetiza (1º e 2º anos) | 8 + CR | 16/12/2026 **(encerra em 3 dias)** | [fonte](https://www.alegre.es.gov.br/2026/12/edital-de-processo-seletivo-no-007-2026-sead-seed/) |
-| PMI | Auxiliar de Serviços Gerais; Auxiliar de Obras e Serviços Públicos | CR | 17/12/2026 (encerra em 4 dias) | [fonte](https://www.itarana.es.gov.br/) |
-| TCEES | Técnico de Nível Superior - Desenvolvedor C# Full Stack; Técnico de Nível Superior - Infraestrutura de Tecnologia da Informação e mais 1 cargo | 16 + CR | 18/12/2026 (encerra em 5 dias) | [fonte](https://selecao.es.gov.br/processo-seletivo/0da7e770-8d04-4237-8d04-0071cf41cbe5/processo-seletivo-simplificado-tce-es-022026) |
+| PMM | Professor PEB 1 - Educação Infantil (creche, Pré I e Pré II); Professor PEB 1 - Ensino Fundamental - Anos Iniciais e mais 8 cargos | CR | 14/12/2026 **(encerra em 0 dias)** | [fonte](https://www.mantenopolis.es.gov.br/) |
+| SEAD/SEED | Professor - Programa Alegre Alfabetiza (1º e 2º anos) | 8 + CR | 16/12/2026 **(encerra em 2 dias)** | [fonte](https://www.alegre.es.gov.br/2026/12/edital-de-processo-seletivo-no-007-2026-sead-seed/) |
+| PMI | Auxiliar de Serviços Gerais; Auxiliar de Obras e Serviços Públicos | CR | 17/12/2026 **(encerra em 3 dias)** | [fonte](https://www.itarana.es.gov.br/) |
+| TCEES | Técnico de Nível Superior - Desenvolvedor C# Full Stack; Técnico de Nível Superior - Infraestrutura de Tecnologia da Informação e mais 1 cargo | 16 + CR | 18/12/2026 (encerra em 4 dias) | [fonte](https://selecao.es.gov.br/processo-seletivo/0da7e770-8d04-4237-8d04-0071cf41cbe5/processo-seletivo-simplificado-tce-es-022026) |
 | SAAE | Ajudante; Encanador e mais 8 cargos | 11 + CR | 08/01/2027 | [fonte](https://www.saaejn.com.br/transparencia/concursos-e-processos-seletivos/243-processo-seletivo-simplificado-no-003-2026) |
 | SEDU | Coordenador Administrativo, de Secretaria e Financeiro (CASF) | não informado | 02/04/2027 | [fonte](https://classico.selecao.es.gov.br/Arquivo/DownloadArquivo/32217) |
 | SEDU | Coordenador Pedagógico | não informado | 02/04/2027 | [fonte](https://classico.selecao.es.gov.br/Arquivo/DownloadArquivo/32216) |
@@ -256,7 +256,7 @@ DOM/AMUNES **não** é lacuna: é o canal da maioria dos municípios do estado.
 
 </details>
 
-_Dados atualizados em 13/12/2026. Os valores são um resumo: consulte sempre o edital oficial antes de se inscrever._
+_Dados atualizados em 14/12/2026. Os valores são um resumo: consulte sempre o edital oficial antes de se inscrever._
 <!-- FIM:TABELAS -->
 
 ## Como os dados estão organizados

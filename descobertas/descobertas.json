@@ -1,6 +1,6 @@
 {
   "descricao": "Achados da coleta automatica. AREA DE QUARENTENA: nao e dado curado. Cada achado traz apenas o que a fonte informou. Promover para dados/ exige conferir o edital na fonte oficial.",
-  "gerado_em": "2026-12-13",
+  "gerado_em": "2026-12-14",
   "janela_dias": 90,
   "total_achados": 3155,
   "ja_no_repositorio": 158,
@@ -304,7 +304,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "concurso-camara-cachoeiro-itapemirim-es-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-11-05"
     },
     {
@@ -600,7 +600,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-alegre-es-alegre-alfabetiza-007-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -698,7 +698,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "concurso-anchieta-es-professor-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-11-06"
     },
     {
@@ -961,7 +961,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-consorcio-caparao-es-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -1059,7 +1059,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-fundao-es-semad-002-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -1289,7 +1289,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-itarana-es-servicos-gerais-002-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -1552,7 +1552,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-mantenopolis-es-professores-02-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-04"
     },
     {
@@ -1881,7 +1881,7 @@
       "conteudo_truncado": false,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-12"
     },
     {
@@ -2012,7 +2012,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-santa-teresa-es-magisterio-007-008-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-04"
     },
     {
@@ -2044,7 +2044,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-santa-teresa-es-magisterio-007-008-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-04"
     },
     {
@@ -2175,7 +2175,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "concurso-sao-roque-do-canaa-es-001-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-11-10"
     },
     {
@@ -2207,7 +2207,7 @@
       "conteudo_truncado": false,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-12"
     },
     {
@@ -2239,7 +2239,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "concurso-iss-vila-velha-es-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -2271,7 +2271,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-samu-es-condutor-socorrista-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -2600,7 +2600,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-saae-joao-neiva-es-003-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -3022,7 +3022,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -3593,7 +3593,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -3629,7 +3629,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -4429,7 +4429,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -4871,7 +4871,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -5684,7 +5684,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -6116,7 +6116,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -6154,7 +6154,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -6190,7 +6190,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -6909,7 +6909,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -6945,7 +6945,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -6981,7 +6981,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -7017,7 +7017,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -7053,7 +7053,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -7087,7 +7087,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -7123,7 +7123,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -7159,7 +7159,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -7193,7 +7193,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -7227,7 +7227,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -7261,7 +7261,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -7295,7 +7295,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -7329,7 +7329,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -7363,7 +7363,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -7397,7 +7397,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -7433,7 +7433,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -7469,7 +7469,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -7506,7 +7506,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -7545,7 +7545,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -7579,7 +7579,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -7613,7 +7613,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -7651,7 +7651,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -7689,7 +7689,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -7723,7 +7723,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -7761,7 +7761,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -7795,7 +7795,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -7831,7 +7831,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-07"
     },
     {
@@ -7867,7 +7867,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -7914,7 +7914,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-09"
     },
     {
@@ -7948,7 +7948,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-06"
     },
     {
@@ -7982,7 +7982,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -8016,7 +8016,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -8050,7 +8050,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -8087,7 +8087,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -8125,7 +8125,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -8161,7 +8161,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -8197,7 +8197,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -8234,7 +8234,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -8270,7 +8270,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -8306,7 +8306,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -8340,7 +8340,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -21515,7 +21515,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-29"
     },
     {
@@ -21559,7 +21559,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-29"
     },
     {
@@ -22300,7 +22300,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -22338,7 +22338,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -22379,7 +22379,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -22674,7 +22674,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -22711,7 +22711,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-26"
     },
     {
@@ -23269,7 +23269,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -23763,7 +23763,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -23802,7 +23802,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -24430,7 +24430,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -24467,7 +24467,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-11-05"
     },
     {
@@ -24506,7 +24506,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -24544,7 +24544,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -24584,7 +24584,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -24622,7 +24622,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -24656,7 +24656,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -24690,7 +24690,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -24729,7 +24729,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -27654,7 +27654,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-11-24"
     },
     {
@@ -28307,7 +28307,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -28343,7 +28343,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -28379,7 +28379,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -28416,7 +28416,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -28450,7 +28450,7 @@
       "status_estimado": null,
       "no_repositorio": true,
       "registro_repositorio": "ps-castelo-es-pmc-06-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -28487,7 +28487,7 @@
       "status_estimado": null,
       "no_repositorio": true,
       "registro_repositorio": "ps-castelo-es-pmc-06-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-08"
     },
     {
@@ -28521,7 +28521,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -28558,7 +28558,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -28594,7 +28594,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -28631,7 +28631,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -28667,7 +28667,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -28705,7 +28705,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -28742,7 +28742,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -28779,7 +28779,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -28815,7 +28815,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -28851,7 +28851,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -28889,7 +28889,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -28926,7 +28926,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -28962,7 +28962,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -29000,7 +29000,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -29034,7 +29034,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -29072,7 +29072,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -29112,7 +29112,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -29148,7 +29148,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -29182,7 +29182,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -29218,7 +29218,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -29252,7 +29252,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -29286,7 +29286,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-02"
     },
     {
@@ -29320,7 +29320,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -29358,7 +29358,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -29394,7 +29394,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -29430,7 +29430,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -33849,7 +33849,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -34705,7 +34705,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -34741,7 +34741,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -34777,7 +34777,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -34811,7 +34811,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-02"
     },
     {
@@ -34847,7 +34847,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -34883,7 +34883,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -34919,7 +34919,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -34955,7 +34955,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -34991,7 +34991,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -35027,7 +35027,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -35063,7 +35063,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -35099,7 +35099,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -35135,7 +35135,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -35174,7 +35174,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-08"
     },
     {
@@ -35219,7 +35219,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -38683,7 +38683,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -39141,7 +39141,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -39175,7 +39175,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -39215,7 +39215,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-02"
     },
     {
@@ -39251,7 +39251,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -39285,7 +39285,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -39321,7 +39321,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -39355,7 +39355,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -39389,7 +39389,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -39429,7 +39429,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -39463,7 +39463,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -39497,7 +39497,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-13"
     },
     {
@@ -40495,7 +40495,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -40950,7 +40950,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -40989,7 +40989,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-11-17"
     },
     {
@@ -41029,7 +41029,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -41067,7 +41067,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -41104,7 +41104,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -43276,7 +43276,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -43314,7 +43314,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-16"
     },
     {
@@ -43348,7 +43348,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -43384,7 +43384,7 @@
       "status_estimado": null,
       "no_repositorio": true,
       "registro_repositorio": "ps-ibiracu-es-seme-014-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -43418,7 +43418,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -43897,7 +43897,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -43931,7 +43931,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -43967,7 +43967,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -45477,7 +45477,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-11-24"
     },
     {
@@ -45513,7 +45513,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -46699,7 +46699,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -46736,7 +46736,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -46770,7 +46770,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -49677,7 +49677,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -50269,7 +50269,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -51351,7 +51351,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -52563,7 +52563,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -53394,7 +53394,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -53435,7 +53435,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -53741,7 +53741,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -53775,7 +53775,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -56642,7 +56642,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -57491,7 +57491,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -57530,7 +57530,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -57571,7 +57571,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -57609,7 +57609,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -57648,7 +57648,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-06"
     },
     {
@@ -57684,7 +57684,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -57718,7 +57718,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -60705,7 +60705,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -60741,7 +60741,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -60778,7 +60778,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -60815,7 +60815,7 @@
       "status_estimado": null,
       "no_repositorio": true,
       "registro_repositorio": "ps-santa-teresa-es-magisterio-007-008-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -60849,7 +60849,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-14"
     },
     {
@@ -60886,7 +60886,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-26"
     },
     {
@@ -60924,7 +60924,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -60963,7 +60963,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -60999,7 +60999,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -61035,7 +61035,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -61073,7 +61073,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -65904,7 +65904,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -65943,7 +65943,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -65977,7 +65977,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -66011,7 +66011,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -66048,7 +66048,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -66086,7 +66086,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -70827,7 +70827,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -70865,7 +70865,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -70901,7 +70901,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -70937,7 +70937,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -70971,7 +70971,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -71008,7 +71008,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -71044,7 +71044,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -71080,7 +71080,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -71116,7 +71116,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -71153,7 +71153,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -73190,7 +73190,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -73227,7 +73227,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -73709,7 +73709,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -73747,7 +73747,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -73783,7 +73783,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -73820,7 +73820,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -73854,7 +73854,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -75431,7 +75431,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -75469,7 +75469,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -76628,7 +76628,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -76662,7 +76662,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -76696,7 +76696,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -76732,7 +76732,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -76766,7 +76766,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -76800,7 +76800,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-11-30"
     },
     {
@@ -76838,7 +76838,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -76874,7 +76874,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-11-05"
     },
     {
@@ -76908,7 +76908,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -76944,7 +76944,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -76978,7 +76978,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -77012,7 +77012,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -77050,7 +77050,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-15"
     },
     {
@@ -77086,7 +77086,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -77124,7 +77124,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -77160,7 +77160,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -77197,7 +77197,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-06"
     },
     {
@@ -77234,7 +77234,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -77268,7 +77268,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -77306,7 +77306,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-20"
     },
     {
@@ -77342,7 +77342,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-11-24"
     },
     {
@@ -77378,7 +77378,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-06"
     },
     {
@@ -77412,7 +77412,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-11-27"
     },
     {
@@ -77446,7 +77446,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -77480,7 +77480,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-11-18"
     },
     {
@@ -77514,7 +77514,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -77548,7 +77548,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -77582,7 +77582,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -77616,7 +77616,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -77652,7 +77652,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -77690,7 +77690,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -77726,7 +77726,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-06"
     },
     {
@@ -77762,7 +77762,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -77799,7 +77799,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -77835,7 +77835,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -77875,7 +77875,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -77911,7 +77911,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -77947,7 +77947,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -77983,7 +77983,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -78025,7 +78025,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -78059,7 +78059,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -78093,7 +78093,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -78127,7 +78127,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -78164,7 +78164,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -78198,7 +78198,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -78232,7 +78232,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -78268,7 +78268,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -78304,7 +78304,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -78341,7 +78341,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -78378,7 +78378,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -78415,7 +78415,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -78452,7 +78452,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -78486,7 +78486,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -78525,7 +78525,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -78559,7 +78559,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -78593,7 +78593,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -78627,7 +78627,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -78664,7 +78664,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -78701,7 +78701,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -78735,7 +78735,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-23"
     },
     {
@@ -78769,7 +78769,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -78803,7 +78803,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -78837,7 +78837,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -78873,7 +78873,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -78907,7 +78907,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -78946,7 +78946,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -78982,7 +78982,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -79020,7 +79020,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -79058,7 +79058,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -79094,7 +79094,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-10"
     },
     {
@@ -79132,7 +79132,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-11-10"
     },
     {
@@ -79168,7 +79168,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -79202,7 +79202,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -79238,7 +79238,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -79274,7 +79274,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -79312,7 +79312,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-11-10"
     },
     {
@@ -79350,7 +79350,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -79386,7 +79386,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -79425,7 +79425,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -79464,7 +79464,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-07"
     },
     {
@@ -79498,7 +79498,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -79532,7 +79532,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -79570,7 +79570,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -79606,7 +79606,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -79646,7 +79646,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -79680,7 +79680,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -79716,7 +79716,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -79752,7 +79752,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -79788,7 +79788,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -79825,7 +79825,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -79861,7 +79861,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -79895,7 +79895,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -79929,7 +79929,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -79963,7 +79963,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -79997,7 +79997,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -80045,7 +80045,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -80081,7 +80081,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -80119,7 +80119,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -80156,7 +80156,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -116591,7 +116591,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-sesa-es-emergencial-nivel-medio-008-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-09-28"
     },
     {
@@ -116621,7 +116621,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-sesa-es-emergencial-nivel-superior-007-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-09-28"
     },
     {
@@ -116651,7 +116651,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-sesa-es-emergencial-medico-006-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-09-28"
     },
     {
@@ -116681,7 +116681,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-sesa-es-emergencial-lacen-005-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-09-28"
     },
     {
@@ -116711,7 +116711,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-pmes-es-tecnico-farmacia-004-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -116741,7 +116741,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-pmes-es-tecnico-laboratorio-003-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-09-29"
     },
     {
@@ -116802,7 +116802,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-sedu-es-professores-idiomas-cei-37-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-11-12"
     },
     {
@@ -116832,7 +116832,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-sedu-es-agente-integracao-escolar-38-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-11-26"
     },
     {
@@ -116862,7 +116862,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-tcees-ti-02-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-11-09"
     },
     {
@@ -116892,7 +116892,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-sedu-es-diretor-escolar-34-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-09-28"
     },
     {
@@ -116922,7 +116922,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-sedu-es-coordenador-pedagogico-35-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-09-28"
     },
     {
@@ -116952,7 +116952,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-sedu-es-casf-33-2026",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "primeira_deteccao": "2026-09-28"
     }
   ],
@@ -117241,8 +117241,8 @@
     },
     {
       "nome_detectado": "sao gabriel da palhas",
-      "ocorrencias": 10,
-      "paginas_distintas": 5,
+      "ocorrencias": 12,
+      "paginas_distintas": 6,
       "com_marca_uf": true,
       "fontes": [
         "ioes-busca-dom"
@@ -117255,14 +117255,14 @@
         }
       ],
       "primeira_deteccao": "2026-12-08",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "provavel_alias_de": null,
       "sugestao": "verificar"
     },
     {
       "nome_detectado": "orgao cessionario castelo",
-      "ocorrencias": 3,
-      "paginas_distintas": 3,
+      "ocorrencias": 4,
+      "paginas_distintas": 4,
       "com_marca_uf": true,
       "fontes": [
         "ioes-busca-dom"
@@ -117275,14 +117275,14 @@
         }
       ],
       "primeira_deteccao": "2026-12-11",
-      "ultima_deteccao": "2026-12-13",
+      "ultima_deteccao": "2026-12-14",
       "provavel_alias_de": null,
       "sugestao": "verificar"
     }
   ],
   "reconciliacao_ibge": {
     "status": "ok",
-    "consultado_em": "2026-12-13",
+    "consultado_em": "2026-12-14",
     "total_ibge": 78,
     "total_cadastro": 78,
     "ausentes_no_cadastro": [],
