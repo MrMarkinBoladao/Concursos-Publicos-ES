@@ -32,6 +32,21 @@ import gerar_email  # noqa: E402
 import gerar_readme  # noqa: E402
 import validar  # noqa: E402
 
+# Testes do portal (gerador de dados do site e site montado). Ficam em modulo
+# proprio para que o workflow do site possa roda-los sozinhos; importados aqui,
+# fazem parte da suite que o monitoramento ja executa.
+from testes_site import (  # noqa: E402,F401
+    TesteConsultaOkDoColetor,
+    TesteConversao,
+    TesteDadosReais,
+    TesteDerivados,
+    TesteDescobertasNoSite,
+    TesteEventosEAlertas,
+    TesteIndicadores,
+    TesteSiteMontado,
+    TesteWorkflowDoSite,
+)
+
 # Os 78 municipios do ES com o slug ESPERADO, escritos aqui como literal.
 # A dupla contabilidade e deliberada: comparar o cadastro consigo mesmo
 # (slug == comum.slug(nome) lido do proprio arquivo) e circular e passaria

@@ -23,3 +23,6 @@ venv/
 .DS_Store
 Thumbs.db
 *.swp
+
+# Site montado localmente por ferramentas/gerar_site.py (o GitHub Actions monta o seu)
+_site/

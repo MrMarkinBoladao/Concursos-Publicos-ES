@@ -1,0 +1,14 @@
+{
+  "name": "Concursos ES — concursos e seletivos do Espírito Santo",
+  "short_name": "Concursos ES",
+  "description": "Concursos públicos e processos seletivos do Espírito Santo, atualizados todos os dias a partir de fontes oficiais.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#1d4f91",
+  "icons": [
+    { "src": "assets/icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

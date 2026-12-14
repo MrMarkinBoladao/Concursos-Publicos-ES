@@ -1,0 +1,106 @@
+name: Publicar site
+
+# Monta o portal (site/ + dados gerados por ferramentas/gerar_site.py) e publica
+# no GitHub Pages.
+#
+# Nao existe segunda coleta aqui: o site e montado a partir dos arquivos que o
+# workflow "Monitoramento de concursos ES" acabou de validar e commitar. Por isso
+# o gatilho principal e 'workflow_run': o commit do bot e feito com o
+# GITHUB_TOKEN, e commit feito com esse token NAO dispara 'push' em outro
+# workflow. 'workflow_run' dispara mesmo assim, depois que o monitoramento
+# termina, e o site e republicado todo dia, com ou sem novidade (a data da
+# ultima coleta exibida no site depende disso).
+#
+# SEGURANCA: nenhuma credencial neste arquivo nem no site. O deploy usa o token
+# OIDC efemero da propria execucao (permissao id-token: write).
+#
+# Antes da primeira publicacao, o Pages precisa estar ligado no repositorio:
+# Settings > Pages > Build and deployment > Source: GitHub Actions.
+
+on:
+  workflow_run:
+    workflows: ["Monitoramento de concursos ES"]
+    types: [completed]
+    branches: [main]
+  # Mudanca so no frontend (que o monitoramento nao observa) tambem publica.
+  # dados/** e ferramentas/** ja disparam o monitoramento, e o site sai dele.
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - ".github/workflows/site.yml"
+  # Em PR: monta e testa, sem publicar.
+  pull_request:
+    paths:
+      - "site/**"
+      - "ferramentas/gerar_site.py"
+      - "ferramentas/testes_site.py"
+      - ".github/workflows/site.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Uma publicacao por vez; a mais nova espera a anterior terminar em vez de
+# cancela-la no meio do deploy.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  montar:
+    name: Montar e testar o site
+    # Monitoramento que falhou nao publica: o site seguinte sai da proxima
+    # execucao bem-sucedida, e o que ja esta no ar continua no ar.
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.event != 'pull_request')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # Em workflow_run, o commit que importa e o que o monitoramento
+          # acabou de gravar em main, nao o que disparou a execucao.
+          ref: ${{ github.event_name == 'workflow_run' && 'main' || '' }}
+          # Historico completo: as "alteracoes registradas" saem do git log.
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Testes do frontend (node:test, sem dependencias)
+        run: node --test "site/testes/*.test.mjs"
+
+      - name: Gerar o site
+        run: python3 ferramentas/gerar_site.py --saida _site
+
+      - name: Conferir o site gerado
+        run: python3 ferramentas/testes_site.py
+
+      - name: Configurar Pages
+        if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@v5
+
+      - name: Enviar artefato
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  publicar:
+    name: Publicar no GitHub Pages
+    needs: montar
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Publicar
+        id: deploy
+        uses: actions/deploy-pages@v4

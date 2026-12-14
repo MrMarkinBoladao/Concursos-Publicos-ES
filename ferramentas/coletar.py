@@ -1968,6 +1968,26 @@ def carregar_anterior():
     )
 
 
+def consultas_ok_anteriores(bruto):
+    """Fonte -> data da ultima consulta bem-sucedida, lida do arquivo anterior.
+
+    Preservar essa data entre execucoes e o que permite ao site dizer "esta
+    fonte nao responde desde 10/12" em vez de apenas "erro hoje": sem ela, uma
+    fonte fora do ar por uma semana pareceria identica a uma que falhou uma vez.
+    Arquivo anterior a este campo devolve {} e a data nasce na proxima coleta.
+    """
+    datas = {}
+    for fonte in (bruto or {}).get("fontes_consultadas") or []:
+        if not isinstance(fonte, dict) or not fonte.get("id"):
+            continue
+        data = fonte.get("ultima_consulta_ok")
+        if data is None and fonte.get("status") == "ok":
+            data = (bruto or {}).get("gerado_em")
+        if data:
+            datas[fonte["id"]] = data
+    return datas
+
+
 def gravar_descobertas(saida):
     """Grava descobertas.json no formato do projeto (ensure_ascii=False,
     indent=2, newline final)."""
@@ -2225,6 +2245,7 @@ def main() -> int:
     relatorio_fontes = []
     achados = []
     houve_sucesso = False
+    consultas_ok = consultas_ok_anteriores(bruto_anterior)
     nao_mapeados_brutos = []
     truncado_agregado = False
 
@@ -2259,6 +2280,8 @@ def main() -> int:
                 "tipo": meta.get("tipo", comum.AUSENTE),
                 "status": "ok",
                 "achados": len(brutos),
+                "consultado_em": referencia.isoformat(),
+                "ultima_consulta_ok": referencia.isoformat(),
             }
             # O diagnostico vai inteiro para o relatorio da fonte, menos
             # nao_mapeados: aquela lista precisa ser fundida com a do arquivo
@@ -2288,6 +2311,11 @@ def main() -> int:
                     "status": "erro",
                     "erro": "%s: %s" % (type(erro).__name__, erro),
                     "achados": 0,
+                    "consultado_em": referencia.isoformat(),
+                    # Data da ultima resposta boa, herdada do arquivo anterior:
+                    # o erro de hoje nao apaga a informacao de quando a fonte
+                    # funcionou pela ultima vez.
+                    "ultima_consulta_ok": consultas_ok.get(fonte_id),
                 }
             )
             print("  %-22s FALHOU: %s: %s" % (fonte_id, type(erro).__name__, erro))
