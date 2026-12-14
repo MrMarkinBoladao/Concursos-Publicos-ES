@@ -459,34 +459,53 @@
   "beneficios": [],
   "jornada": "15 a 40 horas semanais, conforme o cargo",
   "edital_numero": "Edital nº 001/2026 - Concurso Público nº 001/2026",
-  "publicacao": null,
+  "publicacao": "2026-11-10",
   "inscricoes": {
     "inicio": "2026-11-18",
     "fim": "2026-12-18",
     "taxa": "R$ 70,00 (fundamental), R$ 85,00 (médio/técnico), R$ 110,00 (superior)",
     "local": "https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=60",
-    "isencao": "Para inscritos no CadÚnico e doadores de medula óssea (Lei Estadual nº 10.607/2016); prazo encerrado em 20/11/2026",
-    "observacao": "Inscrições exclusivamente pela internet, no site do IDESG, até as 18h de 18/12/2026."
+    "isencao": "Para inscritos no CadÚnico e doadores de medula óssea (Lei Estadual nº 10.607/2016); pedidos de 18 a 20/11/2026, resultado final em 04/12/2026 (prazo encerrado)",
+    "observacao": "Inscrições exclusivamente pela internet, no site do IDESG, até as 18h de 18/12/2026. Pagamento do boleto até 22/12/2026; a segunda via pode ser emitida até as 18h de 22/12/2026."
   },
   "prova": {
     "objetiva": "2027-02-21",
     "outras_etapas": [
-      "Prova discursiva (Procurador Municipal) e prova prática (Motorista e Operador de Máquinas Pesadas), previstas para 04/04/2027",
-      "Prova de títulos (nível superior e magistério)",
-      "Avaliação biopsicossocial (PcD) e heteroidentificação (pretos e pardos)"
+      "Prova prática (Motorista e Operador de Máquinas Pesadas) em 04/04/2027",
+      "Prova discursiva (Procurador Municipal) em 04/04/2027",
+      "Prova de títulos (nível superior e magistério): informação dos títulos no site do IDESG de 05 a 13/05/2027 e envio até 14/05/2027",
+      "Heteroidentificação (pretos, pardos e indígenas) e avaliação biopsicossocial (PcD) em 13/06/2027"
     ],
-    "observacao": "Prova objetiva com 40 questões de 4 alternativas, 100 pontos, até 3 horas; habilitação com 50% dos pontos e sem zerar disciplina. Data da prova objetiva informada por portal (FDR), não conferida no cronograma do edital."
+    "observacao": "Prova objetiva em 21/02/2027, de 8h30 às 11h30 ou de 13h30 às 16h30 conforme o cargo (Anexo III do edital); cartão de inscrição a partir de 12/02/2027. 40 questões de 4 alternativas, 100 pontos, até 3 horas; habilitação com 50% dos pontos e sem zerar disciplina."
   },
   "banca": "IDESG - Instituto de Desenvolvimento Social, Gestão e Tecnologia",
   "status": "inscricoes_abertas",
   "regime": "estatutario",
-  "validade": "2 anos, prorrogável por igual período (segundo portal; não conferido no edital)",
+  "validade": "2 anos a contar da homologação, prorrogável uma vez por igual período",
   "links": {
-    "edital": "https://www.acheconcursos.com.br/imagens/anexo/65171/edital-sao-roque-do-canaa.pdf",
+    "edital": "https://ps.idesg.org.br/relatorio/documento.php?f=docs&t=pdf&n=14122026_01292379437_141153",
     "pagina_oficial": "https://www.saoroquedocanaa.es.gov.br/",
     "banca": "https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=60"
   },
   "fontes": [
+    {
+      "titulo": "IDESG - Concurso Público nº 001/2026 da Prefeitura de São Roque do Canaã (página do certame)",
+      "url": "https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=60",
+      "tipo": "banca",
+      "consultado_em": "2026-12-14"
+    },
+    {
+      "titulo": "Edital nº 001/2026, versão atualizada com as Retificações nº 001 (17/11), 002 (30/11) e 003 (14/12/2026) (IDESG)",
+      "url": "https://ps.idesg.org.br/relatorio/documento.php?f=docs&t=pdf&n=14122026_01292379437_141153",
+      "tipo": "banca",
+      "consultado_em": "2026-12-14"
+    },
+    {
+      "titulo": "Retificação nº 003/2026 ao Edital nº 001/2026 (IDESG, 14/12/2026)",
+      "url": "https://ps.idesg.org.br/relatorio/documento.php?f=docs&t=pdf&n=14122026_01364972733_141049",
+      "tipo": "banca",
+      "consultado_em": "2026-12-14"
+    },
     {
       "titulo": "Edital nº 001/2026 - Concurso Público de São Roque do Canaã (PDF, cópia hospedada por portal; Anexo I não lido)",
       "url": "https://www.acheconcursos.com.br/imagens/anexo/65171/edital-sao-roque-do-canaa.pdf",
@@ -521,9 +540,14 @@
       "data": "2026-12-10",
       "status": "inscricoes_abertas",
       "observacao": "Primeiro registro no repositório, curado em 10/12/2026 a partir do achado da coleta automática (quarentena de descobertas). Cargos, vagas, salários e taxas conferidos no texto do edital."
+    },
+    {
+      "data": "2026-12-14",
+      "status": "inscricoes_abertas",
+      "observacao": "Conferido no edital atualizado do IDESG (com a Retificação nº 003/2026, de 14/12/2026, que muda só o texto da classificação final, a numeração da prova de títulos e o conteúdo de Professor PF Geografia): cronograma, validade e regime confirmados."
     }
   ],
-  "ultima_verificacao": "2026-12-10",
-  "ultima_atualizacao": "2026-12-10",
-  "observacoes": "114 vagas imediatas mais cadastro de reserva; o título da notícia do portal fala em 115. ACS Área 1 é só cadastro de reserva. Reserva: 5% PcD, 20% pretos e pardos e 5% indígenas. Código TCE/ES 068E0700001.2026.001. O cronograma (Anexo I) não estava no trecho do edital lido; datas de inscrição, prova e validade vêm de portais e devem ser conferidas no site do IDESG."
+  "ultima_verificacao": "2026-12-14",
+  "ultima_atualizacao": "2026-12-14",
+  "observacoes": "114 vagas imediatas mais cadastro de reserva; o título da notícia do portal fala em 115. ACS Área 1 é só cadastro de reserva. Reserva: 5% PcD, 20% pretos e pardos e 5% indígenas. Código TCE/ES 068E0700001.2026.001. Regime estatutário (preâmbulo do edital). Cronograma conferido em 14/12/2026 no Anexo I do edital atualizado no site do IDESG: a prova objetiva de 21/02/2027 bate com o que o portal FDR informava. Validade de 2 anos a contar da homologação, prorrogável por igual período (item 21.9). Cargos, vagas, salários e taxas foram conferidos em 10/12/2026 numa cópia do edital hospedada por portal; a Retificação nº 003/2026 não altera esses dados."
 }

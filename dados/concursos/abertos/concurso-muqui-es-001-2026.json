@@ -12,750 +12,760 @@
       "area": "não informado",
       "vagas_imediatas": 1,
       "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Administração e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 3.325,50",
+      "jornada": "30 horas semanais"
     },
     {
       "nome": "Agente Administrativo",
       "area": "não informado",
       "vagas_imediatas": 5,
       "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Auditor de Controle Interno",
-      "area": "não informado",
-      "vagas_imediatas": 2,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Auditor Fiscal Tributário",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Contador",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Fiscal de Tributos",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Fiscal Sanitário",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Fiscal Urbano",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Ouvidor",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Procurador Municipal",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Auxiliar de Serviços Gerais",
-      "area": "não informado",
-      "vagas_imediatas": 12,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Bombeiro Hidráulico",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Calceteiro",
-      "area": "não informado",
-      "vagas_imediatas": 2,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Eletricista",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Mecânico",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Motorista",
-      "area": "não informado",
-      "vagas_imediatas": 5,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Operador de Máquinas Pesadas",
-      "area": "não informado",
-      "vagas_imediatas": 2,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Pedreiro",
-      "area": "não informado",
-      "vagas_imediatas": 2,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Trabalhador Braçal",
-      "area": "não informado",
-      "vagas_imediatas": 8,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Coveiro",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Vigia",
-      "area": "não informado",
-      "vagas_imediatas": 4,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Cozinheiro",
-      "area": "não informado",
-      "vagas_imediatas": 2,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Assistente Social",
-      "area": "não informado",
-      "vagas_imediatas": 5,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Atendente",
-      "area": "não informado",
-      "vagas_imediatas": 2,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Auxiliar de Consultório Médico",
-      "area": "não informado",
-      "vagas_imediatas": 2,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Auxiliar de Farmácia",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Auxiliar de Laboratório",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Auxiliar de Saúde Bucal",
-      "area": "não informado",
-      "vagas_imediatas": 3,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Enfermeiro",
-      "area": "não informado",
-      "vagas_imediatas": 5,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Farmacêutico",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Fisioterapeuta",
-      "area": "não informado",
-      "vagas_imediatas": 2,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Fonoaudiólogo",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Psicólogo",
-      "area": "não informado",
-      "vagas_imediatas": 2,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Técnico em Enfermagem",
-      "area": "não informado",
-      "vagas_imediatas": 5,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Técnico em Radiologia",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Técnico em Laboratório",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Médico Veterinário",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Médico Alergista",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Médico Angiologista",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Médico Cardiologista",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Médico Clínico",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Médico do Trabalho",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Médico Endocrinologista",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Médico Epidemiologista",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Médico Generalista",
-      "area": "não informado",
-      "vagas_imediatas": 5,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Médico Ginecologista Obstetra",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Médico Neurologista",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Médico Neuropediatra",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Médico Ortopedista",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Médico Pediatra",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Médico Psiquiatra",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Médico Urologista",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Bibliotecário",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Educador Físico",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Educador Social",
-      "area": "não informado",
-      "vagas_imediatas": 3,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Nutricionista",
-      "area": "não informado",
-      "vagas_imediatas": 2,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Professor BNCC (1º ao 5º ano do Ensino Fundamental)",
-      "area": "não informado",
-      "vagas_imediatas": 10,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Professor de Educação Infantil (creche e pré-escola)",
-      "area": "não informado",
-      "vagas_imediatas": 5,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Professor de Arte",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Professor de Educação Física",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Professor de Ensino Religioso",
-      "area": "não informado",
-      "vagas_imediatas": 1,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Auxiliar de Creche",
-      "area": "não informado",
-      "vagas_imediatas": 3,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
-    },
-    {
-      "nome": "Pedagogo",
-      "area": "não informado",
-      "vagas_imediatas": 2,
-      "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
+      "escolaridade": "nível médio completo",
+      "requisitos": "Ensino Médio Completo e curso básico de informática (40 horas).",
+      "remuneracao": "Vencimento inicial de R$ 1.631,00",
+      "jornada": "40 horas semanais"
     },
     {
       "nome": "Arquiteto e Urbanista",
       "area": "não informado",
       "vagas_imediatas": 1,
       "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Arquitetura e Urbanismo e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 3.695,00",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Assistente Social",
+      "area": "não informado",
+      "vagas_imediatas": 5,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Serviço Social e registro regular e ativo no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 3.159,23",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Atendente",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio completo",
+      "requisitos": "Ensino Médio Completo e curso básico de informática (40 horas).",
+      "remuneracao": "Vencimento inicial de R$ 1.631,00",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Auditor de Controle Interno",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Ciências Contábeis ou Administração ou Direito ou Economia e registro ativo no respectivo conselho de classe.",
+      "remuneracao": "Vencimento inicial de R$ 3.325,50",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Auditor Fiscal Tributário",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Ciências Contábeis ou Administração ou Direito ou Economia e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 3.325,50",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Auxiliar de Consultório Médico",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio completo",
+      "requisitos": "Ensino Médio Completo e curso básico de informática (40 horas).",
+      "remuneracao": "Vencimento inicial de R$ 1.631,00",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Auxiliar de Creche",
+      "area": "não informado",
+      "vagas_imediatas": 3,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio completo",
+      "requisitos": "Ensino Médio Completo e curso básico de informática (40 horas).",
+      "remuneracao": "Vencimento inicial de R$ 1.631,00",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Auxiliar de Farmácia",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio completo",
+      "requisitos": "Ensino Médio Completo e curso básico de informática (40 horas).",
+      "remuneracao": "Vencimento inicial de R$ 1.631,00",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Auxiliar de Laboratório",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio completo",
+      "requisitos": "Ensino Médio Completo e curso básico de informática (40 horas).",
+      "remuneracao": "Vencimento inicial de R$ 1.631,00",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Auxiliar de Saúde Bucal",
+      "area": "não informado",
+      "vagas_imediatas": 3,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio completo",
+      "requisitos": "Ensino Médio Completo, registro ativo e regular no respectivo conselho profissional e curso básico de informática (40 horas).",
+      "remuneracao": "Vencimento inicial de R$ 1.631,00",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Auxiliar de Serviços Gerais",
+      "area": "não informado",
+      "vagas_imediatas": 12,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental completo",
+      "requisitos": "Ensino Fundamental Completo.",
+      "remuneracao": "Vencimento inicial de R$ 1.631,00",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Bibliotecário",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Biblioteconomia e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 3.159,23",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Bombeiro Hidráulico",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental completo",
+      "requisitos": "Ensino Fundamental Completo e curso de qualificação profissional na área de no mínimo (120) horas.",
+      "remuneracao": "Vencimento inicial de R$ 2.100,00",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Calceteiro",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental completo",
+      "requisitos": "Ensino Fundamental Completo",
+      "remuneracao": "Vencimento inicial de R$ 2.100,00",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Contador",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Ciências Contábeis e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 3.325,50",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Coveiro",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental completo",
+      "requisitos": "Ensino Fundamental Completo",
+      "remuneracao": "Vencimento inicial de R$ 1.631,00",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Cozinheiro",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental completo",
+      "requisitos": "Ensino Fundamental Completo e curso de qualificação profissional na área de no mínimo (120) horas.",
+      "remuneracao": "Vencimento inicial de R$ 1.631,00",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Cuidador Especial",
+      "area": "não informado",
+      "vagas_imediatas": 5,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio completo",
+      "requisitos": "Ensino Médio Completo.",
+      "remuneracao": "Vencimento inicial de R$ 1.631,00",
+      "jornada": "40 horas semanais ou escala de 12h x 36h ou de 24h x 72h"
+    },
+    {
+      "nome": "Educador Físico",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Educação Física e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 3.159,23",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Educador Social",
+      "area": "não informado",
+      "vagas_imediatas": 3,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio completo",
+      "requisitos": "Ensino Médio Completo, curso básico de Informática (40 horas) e 06 (seis) meses de experiência prévia comprovada em atividades correlatas.",
+      "remuneracao": "Vencimento inicial de R$ 1.631,00",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Eletricista",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental completo",
+      "requisitos": "Ensino Fundamental Completo e curso de qualificação profissional na área de no mínimo (160) horas.",
+      "remuneracao": "Vencimento inicial de R$ 2.100,00",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Enfermeiro",
+      "area": "não informado",
+      "vagas_imediatas": 5,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Enfermagem e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 3.159,23",
+      "jornada": "30 horas semanais"
     },
     {
       "nome": "Engenheiro Agrônomo",
       "area": "não informado",
       "vagas_imediatas": 1,
       "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Agronomia e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 3.695,00",
+      "jornada": "30 horas semanais"
     },
     {
       "nome": "Engenheiro Civil",
       "area": "não informado",
       "vagas_imediatas": 1,
       "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Engenharia Civil e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 3.695,00",
+      "jornada": "30 horas semanais"
     },
     {
       "nome": "Engenheiro de Segurança do Trabalho",
       "area": "não informado",
       "vagas_imediatas": 1,
       "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Engenharia de Segurança do Trabalho ou Graduação em Engenharia com Especialização em Segurança do Trabalho e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 3.695,00",
+      "jornada": "30 horas semanais"
     },
     {
-      "nome": "Técnico em Administração",
+      "nome": "Farmacêutico",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Farmácia e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 3.159,23",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Fiscal de Tributos",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio completo",
+      "requisitos": "Ensino Médio Completo; CNH Categoria \"B\" e curso Básico de Informática (40 horas).",
+      "remuneracao": "Vencimento inicial de R$ 2.208,90",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Fiscal Sanitário",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio completo",
+      "requisitos": "Ensino Médio Completo; CNH Categoria \"B\" e curso básico de informática (40 horas).",
+      "remuneracao": "Vencimento inicial de R$ 2.429,79",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Fiscal Urbano",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio completo",
+      "requisitos": "Ensino Médio Completo; CNH Categoria \"B\" e curso básico de informática (40 horas).",
+      "remuneracao": "Vencimento inicial de R$ 2.429,79",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Fisioterapeuta",
       "area": "não informado",
       "vagas_imediatas": 2,
       "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Fisioterapia e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 3.159,23",
+      "jornada": "30 horas semanais"
     },
     {
-      "nome": "Técnico em Contabilidade",
+      "nome": "Fonoaudiólogo",
       "area": "não informado",
       "vagas_imediatas": 1,
       "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Fonoaudiologia e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 3.159,23",
+      "jornada": "30 horas semanais"
     },
     {
-      "nome": "Técnico em Edificações",
+      "nome": "Mecânico",
       "area": "não informado",
       "vagas_imediatas": 1,
       "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
+      "escolaridade": "nível fundamental completo",
+      "requisitos": "Ensino Fundamental Completo e curso de qualificação profissional na área de no mínimo (160) horas e CNH categoria \"D\".",
+      "remuneracao": "Vencimento inicial de R$ 2.100,00",
+      "jornada": "40 horas semanais"
     },
     {
-      "nome": "Técnico em Informática",
+      "nome": "Médico Alergista",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Medicina; Residência médica na área de Alergia e Imunologia e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 4.554,00",
+      "jornada": "20 horas semanais"
+    },
+    {
+      "nome": "Médico Angiologista",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Medicina; Residência médica na área de Angiologia e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 4.554,00",
+      "jornada": "20 horas semanais"
+    },
+    {
+      "nome": "Médico Cardiologista",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Medicina; Residência médica na área de Cardiologia e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 4.554,00",
+      "jornada": "20 horas semanais"
+    },
+    {
+      "nome": "Médico Clínica Médica",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Medicina; Residência médica na área de Clínica Médica e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 4.554,00",
+      "jornada": "20 horas semanais"
+    },
+    {
+      "nome": "Médico do Trabalho",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Medicina com Especialização em Medicina do Trabalho e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 4.554,00",
+      "jornada": "20 horas semanais"
+    },
+    {
+      "nome": "Médico Endocrinologista",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Medicina; Residência médica na área de Endocrinologia e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 4.554,00",
+      "jornada": "20 horas semanais"
+    },
+    {
+      "nome": "Médico Epidemiologista",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Medicina; Residência médica na área de Epidemiologia e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 4.554,00",
+      "jornada": "20 horas semanais"
+    },
+    {
+      "nome": "Médico Generalista",
+      "area": "não informado",
+      "vagas_imediatas": 5,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Medicina e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 4.554,00",
+      "jornada": "20 horas semanais"
+    },
+    {
+      "nome": "Médico Ginecologista Obstetra",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Medicina; Residência médica na área de Ginecologia e Obstetrícia e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 4.554,00",
+      "jornada": "20 horas semanais"
+    },
+    {
+      "nome": "Médico Neurologista",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Medicina; Residência médica na área de Neurologia e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 4.554,00",
+      "jornada": "20 horas semanais"
+    },
+    {
+      "nome": "Médico Neuropediatra",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Medicina; Residência médica na área de Neuropediatria e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 4.554,00",
+      "jornada": "20 horas semanais"
+    },
+    {
+      "nome": "Médico Ortopedista",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Medicina; Residência médica na área de Ortopedia e traumatologia e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 4.554,00",
+      "jornada": "20 horas semanais"
+    },
+    {
+      "nome": "Médico Pediatra",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Medicina; Residência médica na área de Pediatria e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 4.554,00",
+      "jornada": "20 horas semanais"
+    },
+    {
+      "nome": "Médico Psiquiatra",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Medicina; Residência médica na área de Psiquiatria e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 4.554,00",
+      "jornada": "20 horas semanais"
+    },
+    {
+      "nome": "Médico Urologista",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Medicina; Residência médica na área de Urologia e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 4.554,00",
+      "jornada": "20 horas semanais"
+    },
+    {
+      "nome": "Médico Veterinário",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Medicina Veterinária e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 3.643,20",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Motorista",
+      "area": "não informado",
+      "vagas_imediatas": 5,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental completo",
+      "requisitos": "Ensino Fundamental Completo, CNH categoria D e Curso especializado para condutores de veículos de transporte coletivo de passageiros, nos termos da legislação de trânsito vigente.",
+      "remuneracao": "Vencimento inicial de R$ 2.100,00",
+      "jornada": "40 horas semanais ou escala de 12h x 36h ou de 24h x 72h"
+    },
+    {
+      "nome": "Nutricionista",
       "area": "não informado",
       "vagas_imediatas": 2,
       "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Nutrição e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 3.159,23",
+      "jornada": "30 horas semanais"
     },
     {
-      "nome": "Técnico em Segurança do Trabalho",
+      "nome": "Odontólogo",
+      "area": "não informado",
+      "vagas_imediatas": 3,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Odontologia e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 3.159,23",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Operador de Máquinas Pesadas",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental completo",
+      "requisitos": "Ensino Fundamental Completo e CNH categoria \"D\" e Curso de qualificação profissional na área de no mínimo (160) horas.",
+      "remuneracao": "Vencimento inicial de R$ 2.100,00",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Ouvidor",
       "area": "não informado",
       "vagas_imediatas": 1,
       "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
+      "escolaridade": "nível médio completo",
+      "requisitos": "Ensino Médio Completo e curso básico de informática (40 horas).",
+      "remuneracao": "Vencimento inicial de R$ 2.208,90",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Pedagogo",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Formação em curso superior de graduação de Licenciatura Plena em Pedagogia ou licenciatura plena acrescida de pós-graduação na área educacional com habilitação em administração, planejamento, inspeção, supervisão ou orientação educacional, garantida a base comum nacional nos termos do art. 64 da Lei Federal nº 9.394/1996, e experiência comprovada em atividades de docência ou suporte pedagógico de, no mínimo, 02 (dois) anos.",
+      "remuneracao": "Vencimento inicial de R$ 3.255,32",
+      "jornada": "25 horas semanais"
+    },
+    {
+      "nome": "Pedreiro",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental completo",
+      "requisitos": "Ensino Fundamental Completo e curso de qualificação profissional na área de no mínimo (120) horas.",
+      "remuneracao": "Vencimento inicial de R$ 2.100,00",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Procurador Municipal",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Direito e registro ativo e regular no respectivo conselho profissional, 03 (três) anos de atividade jurídica.",
+      "remuneracao": "Vencimento inicial de R$ 3.695,00",
+      "jornada": "20 horas semanais"
+    },
+    {
+      "nome": "Professor Base Nacional Comum (1º ao 5º ano do EF)",
+      "area": "não informado",
+      "vagas_imediatas": 10,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Formação em nível superior de graduação, em curso de Licenciatura Plena em Pedagogia, curso Normal Superior ou outra licenciatura plena compatível com a docência na Educação Infantil e nos anos iniciais do Ensino Fundamental.",
+      "remuneracao": "Vencimento inicial de R$ 3.255,32",
+      "jornada": "25 horas semanais"
+    },
+    {
+      "nome": "Professor de Arte",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Formação em nível superior de graduação, em curso de Licenciatura Plena na área específica do componente curricular, ou diploma de graduação correspondente à área de conhecimento específico do currículo acrescido de curso de formação pedagógica para graduados não licenciados ou de segunda licenciatura, regulamentados nos termos das normas do Conselho Nacional de Educação (Resolução CNE/CP nº 4/2024).",
+      "remuneracao": "Vencimento inicial de R$ 3.255,32",
+      "jornada": "25 horas semanais"
+    },
+    {
+      "nome": "Professor de Educação Física",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Formação em nível superior de graduação, em curso de Licenciatura Plena na área específica do componente curricular, ou diploma de graduação correspondente à área de conhecimento específico do currículo acrescido de curso de formação pedagógica para graduados não licenciados ou de segunda licenciatura, regulamentados nos termos das normas do Conselho Nacional de Educação (Resolução CNE/CP nº 4/2024), e registro ativo e regular no respectivo Conselho Regional de Educação Física (CREF).",
+      "remuneracao": "Vencimento inicial de R$ 3.255,32",
+      "jornada": "25 horas semanais"
+    },
+    {
+      "nome": "Professor de Educação Infantil (Creche e Pré-Escola)",
+      "area": "não informado",
+      "vagas_imediatas": 5,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Formação em nível superior de graduação, em curso de Licenciatura Plena em Pedagogia, curso Normal Superior ou outra licenciatura plena compatível com a docência na Educação Infantil e nos anos iniciais do Ensino Fundamental.",
+      "remuneracao": "Vencimento inicial de R$ 3.255,32",
+      "jornada": "25 horas semanais"
+    },
+    {
+      "nome": "Professor de Ensino Religioso",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Formação em nível superior de graduação, em curso de Licenciatura Plena na área específica do componente curricular, ou diploma de graduação correspondente à área de conhecimento específico do currículo acrescido de curso de formação pedagógica para graduados não licenciados ou de segunda licenciatura, regulamentados nos termos das normas do Conselho Nacional de Educação (Resolução CNE/CP nº 4/2024).",
+      "remuneracao": "Vencimento inicial de R$ 3.255,32",
+      "jornada": "25 horas semanais"
+    },
+    {
+      "nome": "Psicólogo",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior",
+      "requisitos": "Ensino Superior Completo em Psicologia e registro ativo e regular no respectivo conselho profissional.",
+      "remuneracao": "Vencimento inicial de R$ 3.159,23",
+      "jornada": "30 horas semanais"
     },
     {
       "nome": "Técnico Agrícola",
       "area": "não informado",
       "vagas_imediatas": 0,
       "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
+      "escolaridade": "nível médio técnico",
+      "requisitos": "Ensino Médio Técnico Completo em Agricultura ou Agropecuária ou Agronegócio; registro ativo e regular no respectivo conselho profissional e curso básico de informática (40 horas) e CNH Categoria \"B\".",
+      "remuneracao": "Vencimento inicial de R$ 2.424,77",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Técnico em Administração",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio técnico",
+      "requisitos": "Ensino Médio Técnico Completo em Administração e registro ativo e regular no respectivo conselho profissional e curso básico de informática (40 horas).",
+      "remuneracao": "Vencimento inicial de R$ 2.424,77",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Técnico em Contabilidade",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio técnico",
+      "requisitos": "Ensino Médio Técnico Completo em Contabilidade e registro ativo e regular no respectivo conselho profissional e curso básico de informática (40 horas).",
+      "remuneracao": "Vencimento inicial de R$ 2.424,77",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Técnico em Edificações",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio técnico",
+      "requisitos": "Ensino Médio Técnico Completo em Edificações e registro ativo e regular no respectivo conselho profissional e curso básico de informática (40 horas) e CNH Categoria \"B\".",
+      "remuneracao": "Vencimento inicial de R$ 2.424,77",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Técnico em Enfermagem",
+      "area": "não informado",
+      "vagas_imediatas": 5,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio técnico",
+      "requisitos": "Ensino Médio Técnico Completo em Enfermagem e registro ativo e regular no respectivo conselho profissional e curso básico de informática (40 horas).",
+      "remuneracao": "Vencimento inicial de R$ 2.424,77",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Técnico em Informática",
+      "area": "não informado",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio técnico",
+      "requisitos": "Ensino Médio Técnico Completo em Informática e CNH Categoria \"B\".",
+      "remuneracao": "Vencimento inicial de R$ 2.424,77",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Técnico em Laboratório",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio técnico",
+      "requisitos": "Ensino Médio Técnico Completo em Laboratório ou Análises Clínicas, registro ativo e regular no respectivo Conselho Profissional e curso básico de Informática (40 horas).",
+      "remuneracao": "Vencimento inicial de R$ 2.424,77",
+      "jornada": "40 horas semanais"
     },
     {
       "nome": "Técnico em Meio Ambiente",
       "area": "não informado",
       "vagas_imediatas": 0,
       "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "não informado"
+      "escolaridade": "nível médio técnico",
+      "requisitos": "Ensino Médio Técnico Completo em Meio Ambiente, curso básico de Informática (40 horas) e CNH categoria \"B\".",
+      "remuneracao": "Vencimento inicial de R$ 2.424,77",
+      "jornada": "40 horas semanais"
     },
     {
-      "nome": "Cuidador Especial",
+      "nome": "Técnico em Radiologia",
       "area": "não informado",
-      "vagas_imediatas": null,
+      "vagas_imediatas": 1,
       "cadastro_reserva": true,
-      "escolaridade": "não informado",
-      "requisitos": "não informado",
-      "remuneracao": "não informado",
-      "jornada": "12x36 ou 24x72, segundo a imprensa"
+      "escolaridade": "nível médio técnico",
+      "requisitos": "Ensino Médio Técnico Completo em Radiologia e registro ativo e regular no respectivo conselho profissional e curso básico de informática (40 horas).",
+      "remuneracao": "Vencimento inicial de R$ 2.424,77",
+      "jornada": "24 horas semanais"
+    },
+    {
+      "nome": "Técnico em Segurança do Trabalho",
+      "area": "não informado",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": true,
+      "escolaridade": "nível médio técnico",
+      "requisitos": "Ensino Médio Técnico Completo em Segurança do Trabalho e registro ativo e regular no respectivo conselho profissional e curso básico de informática (40 horas) e CNH Categoria \"B\".",
+      "remuneracao": "Vencimento inicial de R$ 2.424,77",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Trabalhador Braçal",
+      "area": "não informado",
+      "vagas_imediatas": 8,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental completo",
+      "requisitos": "Ensino Fundamental Completo.",
+      "remuneracao": "Vencimento inicial de R$ 1.631,00",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Vigia",
+      "area": "não informado",
+      "vagas_imediatas": 4,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental completo",
+      "requisitos": "Ensino Fundamental Completo.",
+      "remuneracao": "Vencimento inicial de R$ 1.631,00",
+      "jornada": "40 horas semanais ou escala de 12h x 36h ou de 24h x 72h"
     }
   ],
   "vagas_imediatas_total": 157,
@@ -767,25 +777,26 @@
     "descricao": "R$ 1.631,00 a R$ 4.554,00, conforme o cargo"
   },
   "beneficios": [],
-  "jornada": "20 a 40 horas semanais; Cuidador Especial, Motorista e Vigia podem ter escala 12x36 ou 24x72",
+  "jornada": "20 a 40 horas semanais, conforme o cargo; Cuidador Especial, Motorista e Vigia: 40 horas semanais ou escala de 12h x 36h ou de 24h x 72h",
   "edital_numero": "Edital nº 001/2026 - Concurso Público nº 001/2026",
-  "publicacao": null,
+  "publicacao": "2026-11-13",
   "inscricoes": {
     "inicio": "2026-12-07",
     "fim": "2026-12-21",
     "taxa": "R$ 60,00 (fundamental), R$ 80,00 (médio), R$ 100,00 (técnico), R$ 150,00 (superior e magistério)",
     "local": "https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=58",
-    "isencao": "Pedido de 07 a 09/12/2026, no site do IDESG, para inscritos no CadÚnico ou membros de família de baixa renda, para um único cargo",
-    "observacao": "Inscrições exclusivamente pela internet, no site do IDESG, até as 18h de 21/12/2026 (novo período após a suspensão do certame)."
+    "isencao": "Pedido de 07 a 09/12/2026 no site do IDESG; resultado em 11/12/2026, recursos em 14 e 15/12/2026 e resultado final em 16/12/2026. Público da isenção (inscritos no CadÚnico ou membros de família de baixa renda, para um único cargo) segundo a imprensa.",
+    "observacao": "Inscrições exclusivamente pela internet, no site do IDESG, até as 18h de 21/12/2026 (novo período após a suspensão do certame). Pagamento só por boleto bancário da Caixa, até 23/12/2026; a segunda via do boleto pode ser emitida até as 18h de 23/12/2026."
   },
   "prova": {
     "objetiva": "2027-01-31",
     "outras_etapas": [
-      "Prova discursiva (Auditor de Controle Interno, Auditor Fiscal Tributário e Procurador Municipal)",
+      "Prova discursiva (Procurador Municipal, Auditor Fiscal Tributário e Auditor de Controle Interno) em 14/03/2027",
       "Prova prática (Motorista e Operador de Máquinas Pesadas) em 14/03/2027",
+      "Prova de títulos (cargos de nível superior e magistério): informação dos títulos no site do IDESG de 14 a 22/04/2027 e envio até 23/04/2027",
       "Avaliação biopsicossocial, heteroidentificação e análise documental, conforme a reserva de vaga"
     ],
-    "observacao": "Prova objetiva em 31/01/2027, preferencialmente em Muqui, de manhã (8h30 às 11h30) ou à tarde (13h30 às 16h30), conforme o cargo."
+    "observacao": "Prova objetiva em 31/01/2027, de 8h30 às 11h30 ou de 13h30 às 16h30 conforme o cargo (Anexo III do edital); local e horário no cartão de inscrição, disponível de 20 a 31/01/2027."
   },
   "banca": "IDESG - Instituto de Desenvolvimento Social, Gestão e Tecnologia",
   "status": "inscricoes_abertas",
@@ -797,6 +808,18 @@
     "banca": "https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=58"
   },
   "fontes": [
+    {
+      "titulo": "IDESG - Concurso Público nº 001/2026 da Prefeitura de Muqui (página do certame)",
+      "url": "https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=58",
+      "tipo": "banca",
+      "consultado_em": "2026-12-14"
+    },
+    {
+      "titulo": "Edital nº 001/2026, versão consolidada com as Retificações nº 001, 002 e 003/2026 (IDESG, 10/12/2026)",
+      "url": "https://ps.idesg.org.br/relatorio/documento.php?f=docs&t=pdf&n=10122026_01063520722_142257",
+      "tipo": "banca",
+      "consultado_em": "2026-12-14"
+    },
     {
       "titulo": "A Gazeta - Prefeitura de Muqui retoma concurso com 157 vagas (01/12/2026)",
       "url": "https://www.agazeta.com.br/concursos/prefeitura-de-muqui-retoma-concurso-com-157-vagas-1226",
@@ -847,9 +870,14 @@
       "data": "2026-12-10",
       "status": "inscricoes_abertas",
       "observacao": "Primeiro registro no repositório, curado em 10/12/2026 a partir do achado da coleta automática (quarentena de descobertas). O portal que gerou o achado ainda mostrava o cronograma antigo (inscrições até 08/12)."
+    },
+    {
+      "data": "2026-12-14",
+      "status": "inscricoes_abertas",
+      "observacao": "Conferido no edital consolidado do IDESG (versão de 10/12/2026): lista completa de 76 cargos, vagas, vencimentos, jornadas, requisitos e cronograma."
     }
   ],
-  "ultima_verificacao": "2026-12-10",
-  "ultima_atualizacao": "2026-12-10",
-  "observacoes": "ATENÇÃO: o cronograma original (inscrições de 19/11 a 08/12/2026) foi substituído após a suspensão; vale o novo período, de 07 a 21/12/2026. 157 vagas imediatas mais cadastro de reserva; Técnico Agrícola e Técnico em Meio Ambiente são só CR. A lista de cargos vem da imprensa e soma 149 vagas; a diferença para as 157 anunciadas não foi localizada (Cuidador Especial aparece citado sem número de vagas). Salários e jornadas por cargo não foram detalhados pelas fontes lidas. Prova objetiva mantida para 31/01/2027 (A Gazeta). CONFERÊNCIA PARCIAL: a página do IDESG carrega os documentos por script e o DOM/ES não foi alcançado nesta curadoria; nenhuma fonte oficial ou de banca foi lida. Conferir no edital e na retificação antes de divulgar."
+  "ultima_verificacao": "2026-12-14",
+  "ultima_atualizacao": "2026-12-14",
+  "observacoes": "ATENÇÃO: o cronograma original (inscrições de 19/11 a 08/12/2026) foi substituído após a suspensão; vale o novo período, de 07 a 21/12/2026. Dados conferidos em 14/12/2026 no edital consolidado do IDESG (Retificações nº 001/2026 de 30/11, nº 002/2026 de 04/12 e nº 003/2026 de 10/12): 76 cargos que somam as 157 vagas imediatas, mais cadastro de reserva; Técnico Agrícola e Técnico em Meio Ambiente são só cadastro de reserva. A lista anterior, vinda da imprensa, somava 149 vagas: faltavam Odontólogo (3 vagas) e as 5 vagas de Cuidador Especial. Os nomes de três cargos foram ajustados para a grafia do edital. A remuneração por cargo é o vencimento inicial do quadro do item 3.1. Validade de 2 anos a partir da homologação, prorrogável por igual período (item 21.9). O regime estatutário vem da imprensa; o trecho lido do edital cita a Lei Complementar Municipal nº 01/2026 sem nomear o regime."
 }

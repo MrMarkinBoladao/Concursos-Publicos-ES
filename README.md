@@ -39,8 +39,8 @@ das fontes, atualizado sozinho a cada coleta. Veja [Portal web](#portal-web).
 
 | Órgão | Cargo | Vagas | Salário | Inscrições até | Prova |
 | ----- | ----- | ----: | ------: | -------------- | ----- |
-| [PMSRC](https://www.acheconcursos.com.br/imagens/anexo/65171/edital-sao-roque-do-canaa.pdf) | Agente Comunitário de Saúde (Área 1 - ESF Santa Júlia); Agente Comunitário de Saúde (Área 2 - ESF Vila Verde) e mais 42 cargos | 114 + CR | R$ 1.514,76 a R$ 6.723,72 | 18/12/2026 (encerra em 4 dias) | 21/02/2027 |
-| [PMM](https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=58) | Administrador; Agente Administrativo e mais 73 cargos | 157 + CR | R$ 1.631,00 a R$ 4.554,00 | 21/12/2026 (encerra em 7 dias) | 31/01/2027 |
+| [PMSRC](https://ps.idesg.org.br/relatorio/documento.php?f=docs&t=pdf&n=14122026_01292379437_141153) | Agente Comunitário de Saúde (Área 1 - ESF Santa Júlia); Agente Comunitário de Saúde (Área 2 - ESF Vila Verde) e mais 42 cargos | 114 + CR | R$ 1.514,76 a R$ 6.723,72 | 18/12/2026 (encerra em 4 dias) | 21/02/2027 |
+| [PMM](https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=58) | Administrador; Agente Administrativo e mais 74 cargos | 157 + CR | R$ 1.631,00 a R$ 4.554,00 | 21/12/2026 (encerra em 7 dias) | 31/01/2027 |
 
 ## Próximos concursos
 

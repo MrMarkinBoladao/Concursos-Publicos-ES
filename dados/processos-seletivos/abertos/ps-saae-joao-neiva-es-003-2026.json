@@ -12,9 +12,9 @@
       "area": "Saneamento",
       "vagas_imediatas": 2,
       "cadastro_reserva": true,
-      "escolaridade": "nível fundamental",
-      "requisitos": "Formação compatível com o cargo; alguns cargos exigem registro profissional e CNH A/B (detalhes no edital)",
-      "remuneracao": "De 1 salário mínimo a R$ 2.296,12, conforme o cargo",
+      "escolaridade": "nível fundamental incompleto",
+      "requisitos": "5º Ano do Ensino Fundamental Completo",
+      "remuneracao": "R$ 1.134,06 + 40% de insalubridade + R$ 650,00 de auxílio-alimentação + auxílio-transporte; complementada até o salário mínimo vigente (Lei Municipal nº 3.903/2026)",
       "jornada": "40 horas semanais"
     },
     {
@@ -22,9 +22,9 @@
       "area": "Saneamento",
       "vagas_imediatas": 1,
       "cadastro_reserva": true,
-      "escolaridade": "nível fundamental",
-      "requisitos": "Formação compatível com o cargo; alguns cargos exigem registro profissional e CNH A/B (detalhes no edital)",
-      "remuneracao": "De 1 salário mínimo a R$ 2.296,12, conforme o cargo",
+      "escolaridade": "nível fundamental completo",
+      "requisitos": "Ensino Fundamental Completo",
+      "remuneracao": "R$ 1.250,30 + 40% de insalubridade + R$ 650,00 de auxílio-alimentação + auxílio-transporte; complementada até o salário mínimo vigente (Lei Municipal nº 3.903/2026)",
       "jornada": "40 horas semanais"
     },
     {
@@ -32,9 +32,9 @@
       "area": "Obras",
       "vagas_imediatas": 0,
       "cadastro_reserva": true,
-      "escolaridade": "nível fundamental",
-      "requisitos": "Formação compatível com o cargo; alguns cargos exigem registro profissional e CNH A/B (detalhes no edital)",
-      "remuneracao": "De 1 salário mínimo a R$ 2.296,12, conforme o cargo",
+      "escolaridade": "nível fundamental incompleto",
+      "requisitos": "5º Ano do Ensino Fundamental Incompleto",
+      "remuneracao": "R$ 1.312,81 + 40% de insalubridade + R$ 650,00 de auxílio-alimentação + auxílio-transporte",
       "jornada": "40 horas semanais"
     },
     {
@@ -42,9 +42,9 @@
       "area": "Saneamento",
       "vagas_imediatas": 1,
       "cadastro_reserva": true,
-      "escolaridade": "nível médio",
-      "requisitos": "Formação compatível com o cargo; alguns cargos exigem registro profissional e CNH A/B (detalhes no edital)",
-      "remuneracao": "De 1 salário mínimo a R$ 2.296,12, conforme o cargo",
+      "escolaridade": "nível médio completo",
+      "requisitos": "Ensino Médio Completo",
+      "remuneracao": "R$ 1.312,81 + R$ 650,00 de auxílio-alimentação + auxílio-transporte; complementada até o salário mínimo vigente",
       "jornada": "40 horas semanais"
     },
     {
@@ -52,9 +52,9 @@
       "area": "Manutenção",
       "vagas_imediatas": 1,
       "cadastro_reserva": true,
-      "escolaridade": "nível médio/técnico",
-      "requisitos": "Formação compatível com o cargo; alguns cargos exigem registro profissional e CNH A/B (detalhes no edital)",
-      "remuneracao": "De 1 salário mínimo a R$ 2.296,12, conforme o cargo",
+      "escolaridade": "nível médio técnico",
+      "requisitos": "Ensino Médio Completo; Curso Técnico na Área; CRC (Registro no Conselho de Classe)",
+      "remuneracao": "R$ 1.312,81 + R$ 650,00 de auxílio-alimentação + auxílio-transporte; complementada até o salário mínimo vigente",
       "jornada": "40 horas semanais"
     },
     {
@@ -62,9 +62,9 @@
       "area": "Fiscalização",
       "vagas_imediatas": 1,
       "cadastro_reserva": true,
-      "escolaridade": "nível médio",
-      "requisitos": "Formação compatível com o cargo; alguns cargos exigem registro profissional e CNH A/B (detalhes no edital)",
-      "remuneracao": "De 1 salário mínimo a R$ 2.296,12, conforme o cargo",
+      "escolaridade": "nível médio completo",
+      "requisitos": "Ensino Médio Completo + CNH \"A\" ou \"B\"",
+      "remuneracao": "R$ 1.509,73 + 30% de periculosidade + R$ 650,00 de auxílio-alimentação + auxílio-transporte",
       "jornada": "40 horas semanais"
     },
     {
@@ -72,9 +72,9 @@
       "area": "Saneamento",
       "vagas_imediatas": 1,
       "cadastro_reserva": true,
-      "escolaridade": "nível médio",
-      "requisitos": "Formação compatível com o cargo; alguns cargos exigem registro profissional e CNH A/B (detalhes no edital)",
-      "remuneracao": "De 1 salário mínimo a R$ 2.296,12, conforme o cargo",
+      "escolaridade": "nível médio completo",
+      "requisitos": "Ensino Médio Completo + CNH \"A\" ou \"B\"",
+      "remuneracao": "R$ 1.509,73 + 20% de insalubridade + R$ 650,00 de auxílio-alimentação + auxílio-transporte",
       "jornada": "40 horas semanais"
     },
     {
@@ -82,9 +82,9 @@
       "area": "Saneamento",
       "vagas_imediatas": 2,
       "cadastro_reserva": true,
-      "escolaridade": "nível médio",
-      "requisitos": "Formação compatível com o cargo; alguns cargos exigem registro profissional e CNH A/B (detalhes no edital)",
-      "remuneracao": "De 1 salário mínimo a R$ 2.296,12, conforme o cargo",
+      "escolaridade": "nível médio completo",
+      "requisitos": "Ensino Médio Completo + CNH \"A\" ou \"B\"",
+      "remuneracao": "R$ 1.509,73 + 20% de insalubridade + R$ 650,00 de auxílio-alimentação + auxílio-transporte",
       "jornada": "40 horas semanais"
     },
     {
@@ -92,9 +92,9 @@
       "area": "Saneamento",
       "vagas_imediatas": 1,
       "cadastro_reserva": true,
-      "escolaridade": "nível médio",
-      "requisitos": "Formação compatível com o cargo; alguns cargos exigem registro profissional e CNH A/B (detalhes no edital)",
-      "remuneracao": "De 1 salário mínimo a R$ 2.296,12, conforme o cargo",
+      "escolaridade": "nível médio completo",
+      "requisitos": "Ensino Médio Completo + CNH \"A\" ou \"B\"",
+      "remuneracao": "R$ 1.509,73 + 40% de insalubridade + R$ 650,00 de auxílio-alimentação + auxílio-transporte",
       "jornada": "40 horas semanais"
     },
     {
@@ -102,9 +102,9 @@
       "area": "Administrativa",
       "vagas_imediatas": 1,
       "cadastro_reserva": true,
-      "escolaridade": "nível técnico",
-      "requisitos": "Formação compatível com o cargo; alguns cargos exigem registro profissional e CNH A/B (detalhes no edital)",
-      "remuneracao": "De 1 salário mínimo a R$ 2.296,12, conforme o cargo",
+      "escolaridade": "nível médio técnico",
+      "requisitos": "Ensino Médio Completo; Curso Técnico na Área; CRC (Registro no Conselho de Classe)",
+      "remuneracao": "R$ 2.296,12 + R$ 650,00 de auxílio-alimentação + auxílio-transporte",
       "jornada": "40 horas semanais"
     }
   ],
@@ -123,13 +123,13 @@
   ],
   "jornada": "40 horas semanais",
   "edital_numero": "Edital de Processo Seletivo Público Simplificado nº 003/2026",
-  "publicacao": null,
+  "publicacao": "2026-12-03",
   "inscricoes": {
     "inicio": "2026-12-21",
     "fim": "2027-01-08",
     "taxa": "Gratuita",
     "local": "Presencial, no escritório do SAAE (Av. Presidente Vargas, nº 343, sala 202, Centro, João Neiva)",
-    "isencao": "não informado",
+    "isencao": "Inscrição gratuita (item 3.1 do edital).",
     "observacao": "Inscrições das 8h às 11h e das 13h às 15h, com ficha do Anexo I e documentos em envelope lacrado. Uma inscrição por CPF: inscrição duplicada desclassifica. Telefone (27) 99905-8740."
   },
   "prova": {
@@ -150,6 +150,12 @@
   },
   "fontes": [
     {
+      "titulo": "SAAE de João Neiva - Processo Seletivo Simplificado nº 003/2026 (página oficial, publicado em 03/12/2026)",
+      "url": "https://www.saaejn.com.br/transparencia/concursos-e-processos-seletivos/243-processo-seletivo-simplificado-no-003-2026",
+      "tipo": "oficial",
+      "consultado_em": "2026-12-14"
+    },
+    {
       "titulo": "SAAE de João Neiva (ES) promove processo seletivo",
       "url": "https://concursosnobrasil.com/concursos/es/2026/12/10/saae-de-joao-neiva-es-promove-processo-seletivo/",
       "tipo": "portal_concursos",
@@ -161,9 +167,14 @@
       "data": "2026-12-11",
       "status": "edital_publicado",
       "observacao": "Primeiro registro no repositório, curado em 11/12/2026 a partir do achado da coleta automática (quarentena de descobertas). Inscrições ainda não iniciadas."
+    },
+    {
+      "data": "2026-12-14",
+      "status": "edital_publicado",
+      "observacao": "Conferido na página oficial do SAAE e no edital (PDF): data de publicação, período de inscrição, vagas, salários e requisitos por cargo."
     }
   ],
-  "ultima_verificacao": "2026-12-11",
-  "ultima_atualizacao": "2026-12-11",
-  "observacoes": "11 vagas imediatas mais CR; Pedreiro é só cadastro de reserva. Data de publicação do edital não informada. CONFERÊNCIA PARCIAL: o site do SAAE bloqueia leitura automatizada; dados apenas do portal Concursos no Brasil, que dá teto salarial divergente no resumo (até R$ 2,2 mil) e no texto (R$ 2.296,12); adotado o do texto."
+  "ultima_verificacao": "2026-12-14",
+  "ultima_atualizacao": "2026-12-14",
+  "observacoes": "11 vagas imediatas mais CR; Pedreiro é só cadastro de reserva. Conferido em 14/12/2026 na página oficial do SAAE e no edital: publicado em 03/12/2026, inscrições presenciais de 21/12/2026 a 08/01/2027. Os vencimentos vão de R$ 1.134,06 (Ajudante) a R$ 2.296,12 (Técnico em Contabilidade); o que ficar abaixo do salário mínimo é complementado até ele. Somam-se auxílio-alimentação de R$ 650,00, auxílio-transporte e, conforme o cargo, insalubridade (20% ou 40%) ou periculosidade (30%, Fiscal). Pedreiro exige só o 5º ano do ensino fundamental incompleto, e Ajudante o 5º ano completo. Prazo de validade não localizado no trecho lido do edital."
 }
