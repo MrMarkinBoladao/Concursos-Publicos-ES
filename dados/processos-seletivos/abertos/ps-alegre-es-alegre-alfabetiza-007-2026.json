@@ -14,8 +14,8 @@
       "cadastro_reserva": true,
       "escolaridade": "nível superior",
       "requisitos": "Licenciatura plena em Pedagogia e no mínimo 2 anos de experiência em turmas de alfabetização (1º e 2º anos)",
-      "remuneracao": "R$ 3.206,64",
-      "jornada": "não informado"
+      "remuneracao": "R$ 3.206,64 (nível IV, referência para 25 horas semanais)",
+      "jornada": "25 horas semanais (tempo parcial) ou 44 horas semanais (escolas de tempo integral)"
     }
   ],
   "vagas_imediatas_total": 8,
@@ -24,10 +24,10 @@
   "remuneracao": {
     "minima": 3206.64,
     "maxima": 3206.64,
-    "descricao": "R$ 3.206,64"
+    "descricao": "R$ 3.206,64 (nível IV) para 25 horas semanais; em tempo integral (44 horas) segue a legislação municipal"
   },
   "beneficios": [],
-  "jornada": "não informado",
+  "jornada": "25 horas semanais (tempo parcial) ou 44 horas semanais (escolas de tempo integral)",
   "edital_numero": "Edital de Processo Seletivo nº 007/2026 - SEAD/SEED",
   "publicacao": "2026-12-09",
   "inscricoes": {
@@ -44,7 +44,7 @@
       "Chamada, comprovação de requisitos, apresentação de títulos e escolha de vaga",
       "Formalização do contrato"
     ],
-    "observacao": "Sem prova escrita; classificação por qualificação profissional e tempo de serviço."
+    "observacao": "Sem prova escrita; classificação por qualificação profissional e tempo de serviço. Cronograma (Anexo I): resultado preliminar 18/12/2026, recursos 21/12/2026, resultado após recurso 23/12/2026, resultado final 28/12/2026 e homologação 29/12/2026."
   },
   "banca": "não informado",
   "status": "edital_publicado",
@@ -56,6 +56,18 @@
     "banca": "não informado"
   },
   "fontes": [
+    {
+      "titulo": "Prefeitura de Alegre - PS 007/2026, Anexo I (Cronograma)",
+      "url": "https://alegre.es.gov.br/arquivos/editais/2026/SEAD/007/ANEXO%20I%20-%20CRONOGRAMA%20(4).pdf",
+      "tipo": "oficial",
+      "consultado_em": "2026-12-14"
+    },
+    {
+      "titulo": "Prefeitura de Alegre - PS 007/2026, Anexo III (Vagas, requisitos, carga horária e remuneração)",
+      "url": "https://alegre.es.gov.br/arquivos/editais/2026/SEAD/007/ANEXO%20III%20-%20QUANTITATIVO%20DE%20VAGAS%2C%20REQUISITOS%20M%C3%8DNIMOS%2C%20CARGA%20HOR%C3%81RIA%20E%20REMUNERA%C3%87%C3%83O.pdf",
+      "tipo": "oficial",
+      "consultado_em": "2026-12-14"
+    },
     {
       "titulo": "Prefeitura de Alegre - Edital de Processo Seletivo nº 007/2026 - SEAD/SEED (página com edital e anexos I a VI)",
       "url": "https://www.alegre.es.gov.br/2026/12/edital-de-processo-seletivo-no-007-2026-sead-seed/",
@@ -79,9 +91,14 @@
       "data": "2026-12-11",
       "status": "edital_publicado",
       "observacao": "Primeiro registro no repositório, curado em 11/12/2026 a partir do achado da coleta automática (quarentena de descobertas). Inscrições ainda não iniciadas."
+    },
+    {
+      "data": "2026-12-14",
+      "status": "edital_publicado",
+      "observacao": "Conferidos os Anexos I e III no site da Prefeitura: datas, vagas, carga horária e remuneração."
     }
   ],
-  "ultima_verificacao": "2026-12-11",
-  "ultima_atualizacao": "2026-12-11",
-  "observacoes": "Programa Alegre Alfabetiza, ano letivo de 2027, escolas de tempo parcial e integral. Há reserva étnico-racial. CONFERÊNCIA PARCIAL: a página oficial confirma edital, data e objeto, mas os anexos (cronograma, vagas, jornada e remuneração) não puderam ser abertos; esses dados vêm do portal Concursos no Brasil."
+  "ultima_verificacao": "2026-12-14",
+  "ultima_atualizacao": "2026-12-14",
+  "observacoes": "Programa Alegre Alfabetiza, ano letivo de 2027, escolas de tempo parcial e integral. Conferido em 14/12/2026 nos Anexos I e III publicados pela Prefeitura: 8 vagas (6 ampla concorrência e 2 para candidatos negros), carga de 25 h ou 44 h e R$ 3.206,64 para 25 h. Requisito: licenciatura plena em Pedagogia e 2 anos de experiência em turmas de alfabetização (1º e 2º anos). O corpo do edital não foi lido nesta conferência; banca e taxa não informadas."
 }

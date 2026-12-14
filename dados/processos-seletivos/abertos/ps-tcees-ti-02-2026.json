@@ -13,7 +13,7 @@
       "vagas_imediatas": 15,
       "cadastro_reserva": true,
       "escolaridade": "nível superior",
-      "requisitos": "Diploma de nível superior reconhecido pelo MEC (Ciência da Computação, Engenharia de Software, Sistemas de Informação, Ciência de Dados, Segurança da Informação, Redes de Computadores ou afins) e pelo menos 1 ano de experiência profissional na área",
+      "requisitos": "Graduação (nível superior) na área de Tecnologia da Informação e Comunicação ou área correlata (entre outros: Análise e Desenvolvimento de Sistemas, Ciência da Computação, Engenharia de Computação, Engenharia de Software, Sistemas de Informação, Banco de Dados, Redes de Computadores, Segurança da Informação, Ciência de Dados), ou graduação em área diversa com pós-graduação em TIC; e experiência profissional mínima de 1 ano na área de atuação da inscrição (item 6.5 e Anexo II, conforme Errata 01)",
       "remuneracao": "R$ 17.645,21",
       "jornada": "40 horas semanais (presencial)"
     },
@@ -23,7 +23,7 @@
       "vagas_imediatas": 1,
       "cadastro_reserva": true,
       "escolaridade": "nível superior",
-      "requisitos": "Diploma de nível superior reconhecido pelo MEC (Ciência da Computação, Engenharia de Software, Sistemas de Informação, Ciência de Dados, Segurança da Informação, Redes de Computadores ou afins) e pelo menos 1 ano de experiência profissional na área",
+      "requisitos": "Graduação (nível superior) na área de Tecnologia da Informação e Comunicação ou área correlata (entre outros: Análise e Desenvolvimento de Sistemas, Ciência da Computação, Engenharia de Computação, Engenharia de Software, Sistemas de Informação, Banco de Dados, Redes de Computadores, Segurança da Informação, Ciência de Dados), ou graduação em área diversa com pós-graduação em TIC; e experiência profissional mínima de 1 ano na área de atuação da inscrição (item 6.5 e Anexo II, conforme Errata 01)",
       "remuneracao": "R$ 17.645,21",
       "jornada": "40 horas semanais (presencial)"
     },
@@ -33,7 +33,7 @@
       "vagas_imediatas": 0,
       "cadastro_reserva": true,
       "escolaridade": "nível superior",
-      "requisitos": "Diploma de nível superior reconhecido pelo MEC (Ciência da Computação, Engenharia de Software, Sistemas de Informação, Ciência de Dados, Segurança da Informação, Redes de Computadores ou afins) e pelo menos 1 ano de experiência profissional na área",
+      "requisitos": "Graduação (nível superior) na área de Tecnologia da Informação e Comunicação ou área correlata (entre outros: Análise e Desenvolvimento de Sistemas, Ciência da Computação, Engenharia de Computação, Engenharia de Software, Sistemas de Informação, Banco de Dados, Redes de Computadores, Segurança da Informação, Ciência de Dados), ou graduação em área diversa com pós-graduação em TIC; e experiência profissional mínima de 1 ano na área de atuação da inscrição (item 6.5 e Anexo II, conforme Errata 01)",
       "remuneracao": "R$ 17.645,21",
       "jornada": "40 horas semanais (presencial)"
     }
@@ -54,32 +54,44 @@
   ],
   "jornada": "40 horas semanais, presencial",
   "edital_numero": "Processo Seletivo Simplificado nº 02/2026 - TCE-ES",
-  "publicacao": null,
+  "publicacao": "2026-11-09",
   "inscricoes": {
     "inicio": "2026-11-16",
     "fim": "2026-12-18",
     "taxa": "não informado",
     "local": "https://www.tcees.tc.br/processoseletivo/",
     "isencao": "não informado",
-    "observacao": "Inscrições pela internet, das 10h de 16/11/2026 às 17h de 18/12/2026 (horário de Brasília), pelo portal Seleção ES. Uma inscrição por CPF. Declarar só experiência e títulos comprováveis: a não comprovação elimina."
+    "observacao": "Inscrições pela internet, das 10h de 16/11/2026 às 17h de 18/12/2026 (horário de Brasília), pelo portal Seleção ES. Uma inscrição por CPF por área de atuação (item 2.3). Declarar só experiência e títulos comprováveis: a não comprovação elimina."
   },
   "prova": {
     "objetiva": null,
     "outras_etapas": [
-      "Análise documental de experiência profissional e títulos (pós-graduação, certificações)"
+      "Classificação pelas informações declaradas na inscrição (experiência e qualificação, Anexo III), seguida de comprovação documental e pedido de reconsideração"
     ],
-    "observacao": "Sem prova escrita, segundo a imprensa. Lista de classificados prevista para janeiro de 2027."
+    "observacao": "Sem prova escrita (item 1.3). O TCE-ES divulga a lista de classificação em janeiro de 2027 (item 5.3)."
   },
   "banca": "Comissão do próprio TCE-ES",
   "status": "inscricoes_abertas",
   "regime": "designacao_temporaria",
-  "validade": "não informado",
+  "validade": "24 meses a partir da divulgação do resultado, prorrogável por igual período (item 10.1)",
   "links": {
     "edital": "https://selecao.es.gov.br/processo-seletivo/0da7e770-8d04-4237-8d04-0071cf41cbe5/processo-seletivo-simplificado-tce-es-022026",
     "pagina_oficial": "https://www.tcees.tc.br/processoseletivo/",
     "banca": "não informado"
   },
   "fontes": [
+    {
+      "titulo": "TCE-ES - Edital de Abertura do Processo Seletivo Simplificado 02/2026 (PDF, publicado no Seleção ES em 09/11/2026)",
+      "url": "https://classico.selecao.es.gov.br/Arquivo/DownloadArquivo/32495",
+      "tipo": "oficial",
+      "consultado_em": "2026-12-14"
+    },
+    {
+      "titulo": "TCE-ES - Errata 01 do Edital de Abertura (PDF, de 23/11/2026)",
+      "url": "https://classico.selecao.es.gov.br/Arquivo/DownloadArquivo/32567",
+      "tipo": "oficial",
+      "consultado_em": "2026-12-14"
+    },
     {
       "titulo": "TCE-ES - Página do Processo Seletivo Simplificado 02/2026",
       "url": "https://www.tcees.tc.br/processoseletivo/",
@@ -115,9 +127,14 @@
       "data": "2026-12-10",
       "status": "inscricoes_abertas",
       "observacao": "Primeiro registro no repositório, curado em 10/12/2026 a partir do achado da coleta automática (quarentena de descobertas). Datas, remuneração e áreas conferidas na página do TCE-ES e no portal Seleção ES; vagas e requisitos vêm da imprensa."
+    },
+    {
+      "data": "2026-12-14",
+      "status": "inscricoes_abertas",
+      "observacao": "Conferido no edital de abertura e na Errata 01 (PDFs do Seleção ES): vagas por área, requisitos, jornada, remuneração, validade e prazo de contrato."
     }
   ],
-  "ultima_verificacao": "2026-12-10",
-  "ultima_atualizacao": "2026-12-10",
-  "observacoes": "Contrato inicial de até 36 meses, prorrogável uma vez por igual período (imprensa). Reserva de vagas: 10% PcD, 20% negros, 5% indígenas. Lotação na sede, em Vitória, em projetos da Secretaria-Geral de TI. Inteligência Artificial é só cadastro de reserva. CONFERÊNCIA PARCIAL: a lista de publicações do Seleção ES (onde está o edital em PDF) não pôde ser aberta nesta curadoria; vagas por área (15 + 1), requisitos e etapas vêm de A Gazeta e não foram conferidos no edital. Taxa de inscrição e validade não informadas pelas fontes lidas."
+  "ultima_verificacao": "2026-12-14",
+  "ultima_atualizacao": "2026-12-14",
+  "observacoes": "Conferido em 14/12/2026 no edital de abertura e na Errata 01. Vagas (Anexo I): Desenvolvedor C# Full Stack 15 + CR (9 ampla concorrência, 2 PcD, 3 negros, 1 indígena), Infraestrutura de TI 1 + CR e Inteligência Artificial só CR. Contrato de até 36 meses, prorrogável por igual período (item 8.8). Lotação na Secretaria-Geral de TI, em projetos (item 1.1). Remuneração de R$ 17.645,21 com auxílio-alimentação de R$ 2.217,82, auxílio-saúde por idade e auxílio-creche de R$ 1.194,94 (Anexo II). O bônus anual de produtividade vem da imprensa e não aparece no trecho lido do edital. A Errata 01 ampliou os cursos aceitos e a forma de comprovar a experiência; quem já se inscreveu e quiser se ajustar precisa excluir e refazer a inscrição. O edital não fala em taxa de inscrição."
 }
