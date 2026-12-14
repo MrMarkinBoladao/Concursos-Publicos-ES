@@ -12,7 +12,8 @@ import { debounce, normalizar, plural } from '../util.js';
 export async function renderizar(alvo, ctx) {
   const hoje = ctx.hoje;
   const areas = [...new Set(ctx.registros.flatMap((r) => r.area_grupos || []))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
-  const municipios = [{ slug: 'estadual', nome: 'Aceito lotação em todo o estado' }, ...ctx.municipios];
+  const municipios = ctx.municipios;
+  const nomeMun = new Map(municipios.map((m) => [m.slug, m.nome]));
 
   const p = { ...PERFIL_VAZIO, ...store.estado.perfil };
   alvo.innerHTML = `
@@ -39,10 +40,16 @@ export async function renderizar(alvo, ctx) {
         </fieldset>
 
         <fieldset class="cartao" style="margin:0">
-          <legend class="sr">Municípios</legend>
+          <legend class="sr">Onde quer trabalhar</legend>
           <div class="cartao__titulo"><h2>${icone('local')} Onde quer trabalhar</h2><span class="discreto" id="n-mun"></span></div>
-          <input type="search" class="entrada filtro__busca" placeholder="Filtrar municípios" id="filtrar-mun" aria-label="Filtrar municípios">
-          <div class="filtro__lista" style="max-height:260px">${municipios.map((m) => `<label class="marcador"><input type="checkbox" name="municipios" value="${escapar(m.slug)}" ${p.municipios.includes(m.slug) ? 'checked' : ''}><span>${escapar(m.nome)}</span></label>`).join('')}</div>
+          <div class="opcoes">
+            <label class="opcao"><input type="checkbox" name="municipios" value="estadual" ${p.municipios.includes('estadual') ? 'checked' : ''}><span>Aceito lotação em qualquer cidade do estado</span></label>
+          </div>
+          <p class="discreto" style="margin:8px 0 14px">Vale para órgãos estaduais e federais que lotam em vários municípios. Sem nenhum município marcado, a cidade não conta na comparação.</p>
+          <div class="chips chips--escolhidos" id="mun-escolhidos" aria-live="polite"></div>
+          <input type="search" class="entrada filtro__busca" placeholder="Filtrar os ${municipios.length} municípios" id="filtrar-mun" aria-label="Filtrar municípios">
+          <div class="filtro__lista filtro__lista--colunas" style="max-height:248px">${municipios.map((m) => `<label class="marcador"><input type="checkbox" name="municipios" value="${escapar(m.slug)}" ${p.municipios.includes(m.slug) ? 'checked' : ''}><span title="${escapar(m.nome)}">${escapar(m.nome)}</span></label>`).join('')}</div>
+          <p class="discreto" id="mun-nenhum" style="margin:8px 0 0" hidden>Nenhum município com esse nome.</p>
         </fieldset>
 
         <div class="cartao">
@@ -90,7 +97,9 @@ export async function renderizar(alvo, ctx) {
 
   function resultados() {
     const perfil = store.estado.perfil;
-    alvo.querySelector('#n-mun').textContent = perfil.municipios.length ? plural(perfil.municipios.length, 'selecionado', 'selecionados') : '';
+    const cidades = perfil.municipios.filter((m) => m !== 'estadual');
+    alvo.querySelector('#n-mun').textContent = cidades.length ? plural(cidades.length, 'município', 'municípios') : '';
+    alvo.querySelector('#mun-escolhidos').innerHTML = cidades.map((m) => `<span class="chip">${escapar(nomeMun.get(m) || m)}<button type="button" data-tirar-mun="${escapar(m)}" aria-label="Tirar ${escapar(nomeMun.get(m) || m)}">${icone('fechar')}</button></span>`).join('');
     const resumo = alvo.querySelector('#resumo-perfil');
     const lista = alvo.querySelector('#perfil-lista');
     if (!perfilPreenchido(perfil)) {
@@ -121,12 +130,23 @@ export async function renderizar(alvo, ctx) {
   form.addEventListener('input', (e) => {
     if (e.target.id === 'filtrar-mun') {
       const termo = normalizar(e.target.value);
-      form.querySelectorAll('.filtro__lista .marcador').forEach((l) => { l.hidden = termo && !normalizar(l.textContent).includes(termo); });
+      let visiveis = 0;
+      form.querySelectorAll('.filtro__lista .marcador').forEach((l) => {
+        l.hidden = Boolean(termo) && !normalizar(l.textContent).includes(termo);
+        if (!l.hidden) visiveis += 1;
+      });
+      form.querySelector('#mun-nenhum').hidden = visiveis > 0;
       return;
     }
     if (e.target.type === 'number') salvar();
   });
   form.addEventListener('submit', (e) => e.preventDefault());
+  form.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-tirar-mun]');
+    if (!b) return;
+    const caixa = [...form.querySelectorAll('.filtro__lista input[name="municipios"]')].find((c) => c.value === b.dataset.tirarMun);
+    if (caixa) { caixa.checked = false; salvar(); }
+  });
   alvo.querySelector('[data-limpar-perfil]').addEventListener('click', () => {
     store.salvarPerfil({ ...PERFIL_VAZIO });
     form.reset();
