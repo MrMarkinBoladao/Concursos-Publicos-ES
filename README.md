@@ -13,6 +13,10 @@ efetivamente relacionada ao estado.
 > edital oficial** antes de se inscrever. Quando um dado não consta da fonte, o
 > registro traz `não informado` — nunca um valor presumido.
 
+**Portal web:** https://mrmarkinboladao.github.io/Concursos-Publicos-ES/ — busca,
+filtros, página de cada oportunidade, favoritos, comparador, calendário e o estado
+das fontes, atualizado sozinho a cada coleta. Veja [Portal web](#portal-web).
+
 <!-- INICIO:TABELAS -->
 <!-- Bloco gerado automaticamente por ferramentas/gerar_readme.py. Nao edite a mao: as alteracoes serao sobrescritas. -->
 
@@ -285,6 +289,7 @@ _Dados atualizados em 14/12/2026. Os valores são um resumo: consulte sempre o e
 │   └── descobertas.json          # achados das fontes, com data de detecção
 ├── fontes/
 │   └── fontes.json               # fontes monitoradas, com tipo e prioridade
+├── site/                         # código do portal web (HTML, CSS e JavaScript, sem build)
 └── ferramentas/                  # coleta, validação e geração (Python 3, sem dependências)
 ```
 
@@ -342,6 +347,12 @@ python3 ferramentas/gerar_relatorio.py --tipo mensal    # último mês fechado
 
 # Envia por SMTP o resumo já gerado (credenciais só por variável de ambiente)
 python3 ferramentas/enviar_email.py
+
+# Monta o portal web em _site/ (dados derivados + cópia de site/)
+python3 ferramentas/gerar_site.py
+python3 ferramentas/gerar_site.py --somente-dados   # só os JSON de _site/dados/
+python3 ferramentas/testes_site.py                  # testes do gerador e do site montado
+node --test "site/testes/*.test.mjs"               # testes do JavaScript (Node 20+)
 ```
 
 O validador distingue **erros** (reprovam: JSON inválido, status incoerente com o
@@ -359,6 +370,43 @@ que o prazo de inscrição não tenha vencido.
 O gerador de relatórios nunca sobrescreve um relatório escrito à mão: ele
 reconhece os arquivos que ele mesmo produziu por uma marca no rodapé. Detalhes em
 [`relatorios/README.md`](relatorios/README.md).
+
+## Portal web
+
+O portal é um site estático publicado no **GitHub Pages**. Não tem servidor, banco
+de dados nem login: tudo o que ele mostra sai dos mesmos arquivos de `dados/`,
+`descobertas/` e `fontes/` que alimentam este README.
+
+**Como ele se mantém atualizado.** O workflow `.github/workflows/site.yml`
+(*Publicar site*) roda sempre que o *Monitoramento de concursos ES* termina com
+sucesso — com ou sem novidade —, além de em push no `main` que mexa em `site/`.
+Ele não coleta nada de novo: roda `ferramentas/gerar_site.py`, que lê os dados já
+conferidos, calcula os campos derivados (situação efetiva pelo prazo, indicadores,
+eventos do calendário, alertas, histórico do Git) e grava JSON prontos em
+`_site/dados/`; depois roda os testes e publica com o deploy oficial do Pages. Se
+a coleta falhar, o site não é publicado de novo e continua mostrando os últimos
+dados bons, com o aviso de que a coleta está atrasada.
+
+**O que tem no portal.** Painel com indicadores calculados na hora; busca sem
+acento e sem diferença de maiúsculas (cargo, órgão, município, banca, nº do
+edital, requisitos, faixa de salário como "R$ 5.000"); filtros combináveis que
+ficam no endereço da página; página de cada oportunidade com cargos, prazos,
+provas, fontes por ordem de precedência e linha do tempo; favoritos, anotações,
+buscas salvas e "inscrição feita"; "Meu perfil", que explica por que uma vaga
+combina ou não; comparador de até quatro oportunidades; calendário por mês,
+semana e lista, com exportação `.ics`; achados da coleta ainda não conferidos,
+separados do que já foi conferido; e a página *Fontes e atualização*, com o
+resultado de cada fonte na última coleta.
+
+**Privacidade.** Favoritos, perfil e anotações ficam só no navegador de quem usa
+(`localStorage`). Nada é enviado a servidor; dá para exportar e importar um
+arquivo de backup. Os alertas por e-mail continuam como antes, com as
+credenciais só nos Secrets do GitHub.
+
+**Ligar o Pages (uma vez só).** Em **Settings > Pages > Build and deployment >
+Source**, escolha **GitHub Actions**. Depois rode **Actions > Publicar site > Run
+workflow** (ou espere a próxima coleta). Detalhes de desenvolvimento em
+[`site/README.md`](site/README.md).
 
 ## Automação
 

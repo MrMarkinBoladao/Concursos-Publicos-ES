@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Concursos ES · Concursos e processos seletivos do Espírito Santo</title>
+  <meta name="description" content="Painel atualizado todos os dias com concursos públicos e processos seletivos do Espírito Santo: inscrições abertas, prazos, provas, vagas e remunerações, com as fontes de cada informação.">
+  <meta name="theme-color" content="#f5f7fb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0d1420" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' __HASHES_SCRIPTS__; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none'">
+  <meta property="og:title" content="Concursos ES">
+  <meta property="og:description" content="Concursos e processos seletivos do Espírito Santo, com prazos, vagas e fontes oficiais.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/icone.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icone.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="assets/css/app.css?v=__VERSAO__">
+  <script id="tema-inicial">(function(){try{var t=JSON.parse(localStorage.getItem('concursos-es:tema')||'null');var e=t==='escuro'||t==='claro'?t:(matchMedia('(prefers-color-scheme: dark)').matches?'escuro':'claro');document.documentElement.dataset.tema=e;}catch(_){}})();</script>
+  <script type="importmap">__IMPORTMAP__</script>
+  <script type="module" src="assets/js/app.js?v=__VERSAO__"></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <div class="app" id="app">
+    <aside class="lateral" id="lateral" aria-label="Navegação principal">
+      <div class="lateral__topo">
+        <a class="marca" href="#/" aria-label="Concursos ES, página inicial">
+          <span class="marca__logo" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="marca__nome">Concursos <b>ES</b></span>
+        </a>
+        <button class="botao-icone lateral__fechar" type="button" data-acao="fechar-menu" aria-label="Fechar menu"></button>
+      </div>
+      <nav id="navegacao" class="nav"></nav>
+      <div class="lateral__rodape" id="lateral-rodape"></div>
+    </aside>
+    <div class="veu" id="veu" data-acao="fechar-menu" hidden></div>
+
+    <div class="principal">
+      <header class="topo" id="topo">
+        <button class="botao-icone topo__menu" type="button" data-acao="abrir-menu" aria-label="Abrir menu" aria-controls="lateral" aria-expanded="false"></button>
+        <a class="marca marca--topo" href="#/" aria-label="Concursos ES, página inicial">
+          <span class="marca__logo" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="marca__nome">Concursos <b>ES</b></span>
+        </a>
+        <form class="busca-global" id="busca-global" role="search" autocomplete="off">
+          <label class="sr" for="busca-global-campo">Buscar concursos e processos seletivos</label>
+          <span class="busca-global__icone" aria-hidden="true"></span>
+          <input id="busca-global-campo" name="q" type="search" enterkeyhint="search"
+                 placeholder="Buscar cargo, órgão, cidade, banca, nível…"
+                 role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sugestoes">
+          <kbd class="busca-global__atalho" aria-hidden="true">/</kbd>
+          <ul class="sugestoes" id="sugestoes" role="listbox" aria-label="Sugestões" hidden></ul>
+        </form>
+        <div class="topo__acoes">
+          <a class="botao-icone topo__comparar" href="#/comparar" id="topo-comparar" aria-label="Comparador" hidden></a>
+          <button class="botao-icone" type="button" data-acao="tema" id="botao-tema" aria-label="Alternar tema claro e escuro"></button>
+        </div>
+      </header>
+
+      <div class="faixa-aviso" id="faixa-aviso" hidden></div>
+
+      <main id="conteudo" class="conteudo" tabindex="-1">
+        <div class="carregando-tela" role="status">
+          <span class="giro" aria-hidden="true"></span>
+          <span>Carregando oportunidades…</span>
+        </div>
+        <noscript>
+          <div class="cartao aviso">
+            <p><strong>Este painel precisa de JavaScript.</strong> Os mesmos dados estão nas tabelas do
+              <a href="https://github.com/MrMarkinBoladao/Concursos-Publicos-ES#readme">README do repositório</a>.</p>
+          </div>
+        </noscript>
+      </main>
+
+      <footer class="rodape" id="rodape"></footer>
+    </div>
+  </div>
+
+  <nav class="barra-inferior" id="barra-inferior" aria-label="Atalhos"></nav>
+  <div class="avisos" id="avisos" role="status" aria-live="polite"></div>
+  <div class="anuncio sr" id="anuncio" aria-live="polite"></div>
+</body>
+</html>
