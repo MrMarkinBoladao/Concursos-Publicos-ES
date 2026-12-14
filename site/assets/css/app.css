@@ -48,6 +48,7 @@
   --sombra-3: 0 18px 48px -12px rgba(16, 24, 40, .25);
   --foco: 0 0 0 3px rgba(29, 79, 145, .35);
   --mark: #ffe7a3;
+  --marca-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E");
   color-scheme: light;
 }
 
@@ -66,6 +67,7 @@
   --primaria-forte: #a8c4f2;
   --primaria-suave: #1b2b47;
   --primaria-texto: #0b1424;
+  --marca-check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230b1424' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E");
   --rosa: #ee7fa6;
   --rosa-suave: #3a1d2a;
   --ok: #5fcf96;
@@ -329,9 +331,30 @@ select.entrada { appearance: none; padding-right: 34px; background-image: linear
 .opcao input:focus-visible + span { box-shadow: var(--foco); }
 .opcao input:disabled + span { opacity: .45; cursor: default; }
 
-.marcador { display: flex; align-items: center; gap: 10px; padding: 6px 0; cursor: pointer; font-size: 14px; }
-.marcador input { width: 18px; height: 18px; accent-color: var(--primaria); margin: 0; flex: none; }
-.marcador small { color: var(--texto-3); margin-left: auto; }
+/* Caixas de selecao e botoes de radio desenhados no estilo do painel (o padrao
+   do sistema destoa dos chips e do tema escuro). */
+.marcador { display: flex; align-items: center; gap: 10px; padding: 6px 0; cursor: pointer; font-size: 14px; color: var(--texto-2); }
+.marcador input {
+  -webkit-appearance: none; appearance: none; width: 18px; height: 18px; margin: 0; flex: none; cursor: pointer;
+  border: 1.5px solid var(--borda-forte); border-radius: 5px; background: var(--superficie) center / 13px no-repeat;
+  transition: background-color var(--transicao), border-color var(--transicao), box-shadow var(--transicao);
+}
+.marcador input[type="radio"] { border-radius: 50%; }
+.marcador:hover input:not(:disabled) { border-color: var(--primaria); }
+.marcador input:checked { background-color: var(--primaria); border-color: var(--primaria); }
+.marcador input[type="checkbox"]:checked { background-image: var(--marca-check); }
+.marcador input[type="radio"]:checked { box-shadow: inset 0 0 0 3.5px var(--superficie); }
+.marcador input:focus-visible { outline: none; box-shadow: var(--foco); }
+.marcador input[type="radio"]:checked:focus-visible { box-shadow: inset 0 0 0 3.5px var(--superficie), var(--foco); }
+.marcador input:checked + span { color: var(--texto); font-weight: 550; }
+.marcador:has(input:disabled) { cursor: default; opacity: .55; }
+.marcador input:disabled { cursor: default; }
+.marcador small { color: var(--texto-3); margin-left: auto; font-variant-numeric: tabular-nums; }
+.filtro__lista .marcador { padding: 6px 8px; margin: 0; border-radius: var(--raio-p); transition: background var(--transicao); }
+.filtro__lista .marcador:hover { background: var(--superficie-3); }
+.filtro__lista--colunas { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 170px), 1fr)); column-gap: 18px; align-content: start; }
+.chips--escolhidos:not(:empty) { margin-bottom: 12px; }
+.filtro__lista--colunas .marcador span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 
 .chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .chip {
@@ -509,7 +532,7 @@ details.filtro > summary::after { content: ""; width: 7px; height: 7px; border-r
 details.filtro[open] > summary::after { transform: rotate(-135deg); }
 details.filtro[open] > summary { margin-bottom: 8px; }
 details.filtro summary .contador { margin-left: auto; margin-right: 10px; font-size: 12px; background: var(--primaria-suave); color: var(--primaria); border-radius: 999px; padding: 0 7px; }
-.filtro__lista { max-height: 220px; overflow-y: auto; padding-right: 4px; scrollbar-width: thin; }
+.filtro__lista { max-height: 220px; overflow-y: auto; padding-right: 4px; scrollbar-width: thin; scrollbar-color: var(--borda-forte) transparent; margin-inline: -8px; overflow-x: hidden; }
 .filtro__busca { margin-bottom: 6px; min-height: 34px; font-size: 13.5px; }
 .filtro__par { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .filtro__par .entrada { min-height: 36px; font-size: 13.5px; padding: 6px 10px; }
