@@ -81,6 +81,7 @@
     "concursosnobrasil-es:prefeitura-de-marechal-floriano-es-abre-seletivo-com-100-vagas": "2026-10-30",
     "concursosnobrasil-es:prefeitura-de-ponto-belo-promove-edital-de-processo-seletivo-no-es": "2026-11-23",
     "concursosnobrasil-es:prefeitura-de-santa-leopoldina-espirito-santo-lanca-seletivo": "2026-12-12",
+    "concursosnobrasil-es:prefeitura-de-sao-domingos-do-norte-es-abre-192-vagas-em-selecao": "2026-12-15",
     "concursosnobrasil-es:processo-seletivo-prefeitura-de-viana-es-edital-e-inscricoes": "2026-12-12",
     "concursosnobrasil-es:santa-casa-de-iuna-es-abre-processo-seletivo-com-salarios-de-ate-r-35-mil": "2026-10-15",
     "concursosnobrasil-es:selecao-da-camara-de-marilandia-no-es-paga-r-53-mil-mais-beneficio": "2026-11-11",
@@ -116,14 +117,14 @@
     "concurso-procon-es-2026": "a5c77bee548a7315",
     "concurso-saae-iconha-es-01-2026": "020f43785a59e1a4",
     "concurso-santa-maria-jetiba-es-guarda-municipal-2026": "ef69f9bf41858fa3",
-    "concurso-sao-roque-do-canaa-es-001-2026": "9d9d83d9b23aad78",
+    "concurso-sao-roque-do-canaa-es-001-2026": "2684c3abfa1164eb",
     "concurso-seger-es-analista-executivo-2026": "0df8e235533c41b8",
     "concurso-sesa-es-2026": "d70d75b312757641",
     "concurso-tjes-tic-2026": "1e4508e88aea92ea",
     "concurso-vila-velha-es-2026": "f6e32ffaf7e6e17c",
     "ps-afonso-claudio-es-merendeira-001-2026": "eb2d94ab887f5ff6",
     "ps-agua-doce-do-norte-es-semed-02-2026": "589893ba4f5bbd1f",
-    "ps-alegre-es-alegre-alfabetiza-007-2026": "c70bb9bdc611ead6",
+    "ps-alegre-es-alegre-alfabetiza-007-2026": "6f0b762a5cab909a",
     "ps-aries-es-analista-fiscalizacao-001-2026": "5a312011cbed9f4f",
     "ps-aries-es-analista-fiscalizacao-003-2026": "59e2cf1805bd83d2",
     "ps-cariacica-es-ipc-previdenciario-2026": "d7caec1069dae902",
@@ -145,7 +146,7 @@
     "ps-itarana-es-servicos-gerais-002-2026": "b878a9e52977d333",
     "ps-iuna-es-001-2026": "2aad71eff55b7972",
     "ps-joao-neiva-es-semsa-003-2026": "4f871470e77ec394",
-    "ps-mantenopolis-es-professores-02-2026": "3904bb59d36650d8",
+    "ps-mantenopolis-es-professores-02-2026": "8d5b9b69d3479242",
     "ps-montanha-es-semect-01-2026": "3cd6b3a802f95037",
     "ps-mucurici-es-seme-002-2026": "6b8da89611545135",
     "ps-nova-venecia-es-nivel-superior-030-2026": "840b7e6bdfe2c404",
@@ -186,5 +187,5 @@
     "ps-vitoria-es-professores-007-008-2026": "b1d98cee8588202a",
     "ps-vitoria-es-psicologo-025-2026": "21f12a598df18797"
   },
-  "ultima_geracao": "2026-12-14"
+  "ultima_geracao": "2026-12-15"
 }

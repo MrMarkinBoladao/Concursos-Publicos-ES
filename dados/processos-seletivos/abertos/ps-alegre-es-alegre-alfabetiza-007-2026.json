@@ -47,7 +47,7 @@
     "observacao": "Sem prova escrita; classificação por qualificação profissional e tempo de serviço. Cronograma (Anexo I): resultado preliminar 18/12/2026, recursos 21/12/2026, resultado após recurso 23/12/2026, resultado final 28/12/2026 e homologação 29/12/2026."
   },
   "banca": "não informado",
-  "status": "edital_publicado",
+  "status": "inscricoes_abertas",
   "regime": "designacao_temporaria",
   "validade": "Ano letivo de 2027 (validade exata não informada)",
   "links": {
@@ -96,6 +96,11 @@
       "data": "2026-12-14",
       "status": "edital_publicado",
       "observacao": "Conferidos os Anexos I e III no site da Prefeitura: datas, vagas, carga horária e remuneração."
+    },
+    {
+      "data": "2026-12-15",
+      "status": "inscricoes_abertas",
+      "observacao": "Abertura registrada automaticamente em 15/12/2026 pela data de início das inscrições (15/12/2026) já constante do registro. A fonte não foi reconsultada nesta transição: confirmar se a abertura não foi adiada."
     }
   ],
   "ultima_verificacao": "2026-12-14",

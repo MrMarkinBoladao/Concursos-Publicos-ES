@@ -24,23 +24,23 @@ das fontes, atualizado sozinho a cada coleta. Veja [Portal web](#portal-web).
 
 | Indicador | Valor |
 | --------- | ----: |
-| Última verificação das fontes | **14/12/2026** |
+| Última verificação das fontes | **15/12/2026** |
 | Oportunidades monitoradas | 95 |
-| Com inscrições abertas | 10 |
+| Com inscrições abertas | 9 |
 | Vagas imediatas em aberto | 306 |
 | Concursos previstos / autorizados | 16 |
-| Registros históricos (encerrados ou em andamento) | 69 |
-| Descobertas automáticas pendentes de conferência | 2 |
+| Registros históricos (encerrados ou em andamento) | 70 |
+| Descobertas automáticas pendentes de conferência | 3 |
 | Municípios do ES monitorados | 78 |
 | Municípios com registro curado | 29 |
-| Municípios com ato detectado na janela da coleta | 47 |
+| Municípios com ato detectado na janela da coleta | 50 |
 
 ## Concursos com inscrições abertas
 
 | Órgão | Cargo | Vagas | Salário | Inscrições até | Prova |
 | ----- | ----- | ----: | ------: | -------------- | ----- |
-| [PMSRC](https://ps.idesg.org.br/relatorio/documento.php?f=docs&t=pdf&n=14122026_01292379437_141153) | Agente Comunitário de Saúde (Área 1 - ESF Santa Júlia); Agente Comunitário de Saúde (Área 2 - ESF Vila Verde) e mais 42 cargos | 114 + CR | R$ 1.514,76 a R$ 6.723,72 | 18/12/2026 (encerra em 4 dias) | 21/02/2027 |
-| [PMM](https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=58) | Administrador; Agente Administrativo e mais 74 cargos | 157 + CR | R$ 1.631,00 a R$ 4.554,00 | 21/12/2026 (encerra em 7 dias) | 31/01/2027 |
+| [PMSRC](https://ps.idesg.org.br/relatorio/documento.php?f=docs&t=pdf&n=14122026_01292379437_141153) | Agente Comunitário de Saúde (Área 1 - ESF Santa Júlia); Agente Comunitário de Saúde (Área 2 - ESF Vila Verde) e mais 42 cargos | 114 + CR | R$ 1.514,76 a R$ 6.723,72 | 18/12/2026 **(encerra em 3 dias)** | 21/02/2027 |
+| [PMM](https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=58) | Administrador; Agente Administrativo e mais 74 cargos | 157 + CR | R$ 1.631,00 a R$ 4.554,00 | 21/12/2026 (encerra em 6 dias) | 31/01/2027 |
 
 ## Próximos concursos
 
@@ -67,10 +67,9 @@ das fontes, atualizado sozinho a cada coleta. Veja [Portal web](#portal-web).
 
 | Órgão | Cargo | Vagas | Inscrições até | Fonte |
 | ----- | ----- | ----: | -------------- | ----- |
-| PMM | Professor PEB 1 - Educação Infantil (creche, Pré I e Pré II); Professor PEB 1 - Ensino Fundamental - Anos Iniciais e mais 8 cargos | CR | 14/12/2026 **(encerra em 0 dias)** | [fonte](https://www.mantenopolis.es.gov.br/) |
-| SEAD/SEED | Professor - Programa Alegre Alfabetiza (1º e 2º anos) | 8 + CR | 16/12/2026 **(encerra em 2 dias)** | [fonte](https://www.alegre.es.gov.br/2026/12/edital-de-processo-seletivo-no-007-2026-sead-seed/) |
-| PMI | Auxiliar de Serviços Gerais; Auxiliar de Obras e Serviços Públicos | CR | 17/12/2026 **(encerra em 3 dias)** | [fonte](https://www.itarana.es.gov.br/) |
-| TCEES | Técnico de Nível Superior - Desenvolvedor C# Full Stack; Técnico de Nível Superior - Infraestrutura de Tecnologia da Informação e mais 1 cargo | 16 + CR | 18/12/2026 (encerra em 4 dias) | [fonte](https://selecao.es.gov.br/processo-seletivo/0da7e770-8d04-4237-8d04-0071cf41cbe5/processo-seletivo-simplificado-tce-es-022026) |
+| SEAD/SEED | Professor - Programa Alegre Alfabetiza (1º e 2º anos) | 8 + CR | 16/12/2026 **(encerra em 1 dia)** | [fonte](https://www.alegre.es.gov.br/2026/12/edital-de-processo-seletivo-no-007-2026-sead-seed/) |
+| PMI | Auxiliar de Serviços Gerais; Auxiliar de Obras e Serviços Públicos | CR | 17/12/2026 **(encerra em 2 dias)** | [fonte](https://www.itarana.es.gov.br/) |
+| TCEES | Técnico de Nível Superior - Desenvolvedor C# Full Stack; Técnico de Nível Superior - Infraestrutura de Tecnologia da Informação e mais 1 cargo | 16 + CR | 18/12/2026 **(encerra em 3 dias)** | [fonte](https://selecao.es.gov.br/processo-seletivo/0da7e770-8d04-4237-8d04-0071cf41cbe5/processo-seletivo-simplificado-tce-es-022026) |
 | SAAE | Ajudante; Encanador e mais 8 cargos | 11 + CR | 08/01/2027 | [fonte](https://www.saaejn.com.br/transparencia/concursos-e-processos-seletivos/243-processo-seletivo-simplificado-no-003-2026) |
 | SEDU | Coordenador Administrativo, de Secretaria e Financeiro (CASF) | não informado | 02/04/2027 | [fonte](https://classico.selecao.es.gov.br/Arquivo/DownloadArquivo/32217) |
 | SEDU | Coordenador Pedagógico | não informado | 02/04/2027 | [fonte](https://classico.selecao.es.gov.br/Arquivo/DownloadArquivo/32216) |
@@ -84,6 +83,7 @@ encerradas pode seguir em andamento nas etapas seguintes.
 | Órgão | Cargo | Vagas | Situação | Encerrou em | Fonte |
 | ----- | ----- | ----: | -------- | ----------- | ----- |
 | PMA/SEMGE | Diversos cargos das áreas Administrativa, Saúde, Fiscalização, Enge... | CR | Prova realizada | não informado | [fonte](https://idcap.selecao.net.br/informacoes/227/) |
+| PMM | Professor PEB 1 - Educação Infantil (creche, Pré I e Pré II) e mais 9 cargos | CR | Inscrições encerradas | 14/12/2026 | [fonte](https://www.mantenopolis.es.gov.br/) |
 | Banescor | Assistente Securitário | CR | Inscrições encerradas | 11/12/2026 | [fonte](https://dhg1h5j42swfq.cloudfront.net/2026/11/11153610/edital-concurso-banestes-2027-nivel-superior.pdf) |
 | Banestes | Analista Econômico-Financeiro - Gestão Contábil e mais 7 cargos | CR | Inscrições encerradas | 11/12/2026 | [fonte](https://www.concursosfcc.com.br/concursos/banes226/index.html) |
 | SEME | Professor - Educação Infantil e mais 18 cargos | 45 + CR | Inscrições encerradas | 11/12/2026 | [fonte](https://drive.google.com/file/d/1qDl-uwQreLNdUAPeQoU_ZMrRjy2rcPbZ/view?usp=drive_link) |
@@ -162,6 +162,7 @@ encerradas pode seguir em andamento nas etapas seguintes.
 
 | Órgão | Oportunidade | Situação na fonte | Inscrições até | Fonte |
 | ----- | ------------ | ----------------- | -------------- | ----- |
+| Prefeitura de São Domingos do Norte | [Prefeitura de São Domingos do Norte](https://concursosnobrasil.com/concursos/es/2026/12/14/prefeitura-de-sao-domingos-do-norte-es-abre-192-vagas-em-selecao/) | não informado | não informado | portal_concursos |
 | Prefeitura de Santa Leopoldina | [Prefeitura de Santa Leopoldina](https://concursosnobrasil.com/concursos/es/2026/12/11/prefeitura-de-santa-leopoldina-espirito-santo-lanca-seletivo/) | não informado | não informado | portal_concursos |
 | Prefeitura de Viana | [Prefeitura de Viana](https://concursosnobrasil.com/concursos/es/2026/12/11/processo-seletivo-prefeitura-de-viana-es-edital-e-inscricoes/) | não informado | não informado | portal_concursos |
 
@@ -260,7 +261,7 @@ DOM/AMUNES **não** é lacuna: é o canal da maioria dos municípios do estado.
 
 </details>
 
-_Dados atualizados em 14/12/2026. Os valores são um resumo: consulte sempre o edital oficial antes de se inscrever._
+_Dados atualizados em 15/12/2026. Os valores são um resumo: consulte sempre o edital oficial antes de se inscrever._
 <!-- FIM:TABELAS -->
 
 ## Como os dados estão organizados

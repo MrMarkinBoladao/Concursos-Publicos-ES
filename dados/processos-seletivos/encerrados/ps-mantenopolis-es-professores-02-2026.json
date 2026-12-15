@@ -136,7 +136,7 @@
     "observacao": "Sem prova escrita."
   },
   "banca": "não informado",
-  "status": "inscricoes_abertas",
+  "status": "inscricoes_encerradas",
   "regime": "designacao_temporaria",
   "validade": "Ano de 2027 (convocações durante a vigência do processo)",
   "links": {
@@ -167,6 +167,11 @@
       "data": "2026-12-10",
       "status": "inscricoes_abertas",
       "observacao": "Primeiro registro no repositório, curado em 10/12/2026 a partir do achado da coleta automática (quarentena de descobertas). "
+    },
+    {
+      "data": "2026-12-14",
+      "status": "inscricoes_encerradas",
+      "observacao": "Encerramento registrado automaticamente em 15/12/2026 pelo prazo do edital (14/12/2026) já constante do registro. A fonte não foi reconsultada nesta transição: confirmar se não houve prorrogação."
     }
   ],
   "ultima_verificacao": "2026-12-14",
