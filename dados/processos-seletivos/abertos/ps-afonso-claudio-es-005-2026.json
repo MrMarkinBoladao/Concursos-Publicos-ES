@@ -1,0 +1,154 @@
+{
+  "id": "ps-afonso-claudio-es-005-2026",
+  "orgao": "Prefeitura Municipal de Afonso Cláudio",
+  "orgao_sigla": "PMAC",
+  "esfera": "municipal",
+  "municipio": "Afonso Cláudio",
+  "uf": "ES",
+  "tipo": "processo_seletivo_simplificado",
+  "cargos": [
+    {
+      "nome": "Serviçal I",
+      "area": "Serviços gerais",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "alfabetizado",
+      "requisitos": "Alfabetizado",
+      "remuneracao": "R$ 1.466,73",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Trabalhador Braçal I",
+      "area": "Obras e serviços urbanos",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "alfabetizado",
+      "requisitos": "Alfabetizado",
+      "remuneracao": "R$ 1.466,73",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Auxiliar de Serviços Gerais II",
+      "area": "Serviços gerais",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental",
+      "requisitos": "Ensino fundamental",
+      "remuneracao": "R$ 1.496,07",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Motorista V",
+      "area": "Transporte",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental",
+      "requisitos": "Ensino fundamental e CNH categoria mínima D; prova prática",
+      "remuneracao": "R$ 2.018,12",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Operador de Máquina VIII",
+      "area": "Máquinas e veículos",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental",
+      "requisitos": "Ensino fundamental e CNH categoria mínima D; prova prática",
+      "remuneracao": "R$ 2.762,49",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Operador de Trator Agrícola VIII",
+      "area": "Máquinas e veículos",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível fundamental",
+      "requisitos": "Ensino fundamental e CNH categoria mínima D; prova prática",
+      "remuneracao": "R$ 2.762,49",
+      "jornada": "40 horas semanais"
+    },
+    {
+      "nome": "Coveiro II",
+      "area": "Serviços funerários",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "alfabetizado",
+      "requisitos": "Alfabetizado",
+      "remuneracao": "R$ 1.496,07",
+      "jornada": "40 horas semanais"
+    }
+  ],
+  "vagas_imediatas_total": null,
+  "cadastro_reserva": true,
+  "escolaridade": "Alfabetizado a ensino fundamental",
+  "remuneracao": {
+    "minima": 1466.73,
+    "maxima": 2762.49,
+    "descricao": "R$ 1.466,73 a R$ 2.762,49, conforme o cargo (Anexo II)"
+  },
+  "beneficios": [],
+  "jornada": "40 horas semanais",
+  "edital_numero": "Edital nº 005/2026 - Processo Seletivo Simplificado",
+  "publicacao": "2026-12-15",
+  "inscricoes": {
+    "inicio": "2026-12-15",
+    "fim": "2026-12-23",
+    "taxa": "Gratuita",
+    "local": "https://www.afonsoclaudio.es.gov.br/",
+    "isencao": "Inscrição gratuita (item 4.2)",
+    "observacao": "Inscrição on-line no site da Prefeitura (endereço \"www.afonsoclaudio.es.gov.br/seleção\", item 4.2), das 9h de 15/12/2026 às 16h de 23/12/2026 (item 3.2). Uma inscrição por CPF (item 1.5). O cronograma do Anexo I traz o período de 17 a 23/12/2026."
+  },
+  "prova": {
+    "objetiva": null,
+    "outras_etapas": [
+      "Análise de títulos e tempo de serviço",
+      "Prova prática para Motorista, Operador de Máquina e Operador de Trator Agrícola"
+    ],
+    "observacao": "Cronograma (Anexo I): resultado preliminar em 30/12/2026; recurso em 04/01/2027; datas da prova prática divulgadas em 08/01/2027; resultado da prova prática em 25/01/2027; resultado final em 01/02/2027."
+  },
+  "banca": "não informado",
+  "status": "inscricoes_abertas",
+  "regime": "designacao_temporaria",
+  "validade": "12 meses a partir da divulgação do resultado final, prorrogável por igual período (item 1.14)",
+  "links": {
+    "edital": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11730/9",
+    "pagina_oficial": "http://www.afonsoclaudio.es.gov.br/site/",
+    "banca": "não informado"
+  },
+  "fontes": [
+    {
+      "titulo": "DOM/ES nº 3.148 (15/12/2026), p. 9 - Edital nº 005/2026, Afonso Cláudio",
+      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11730/9",
+      "tipo": "diario_oficial",
+      "consultado_em": "2026-12-16"
+    },
+    {
+      "titulo": "DOM/ES nº 3.148 (15/12/2026), p. 10 - inscrições, taxa e validade",
+      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11730/10",
+      "tipo": "diario_oficial",
+      "consultado_em": "2026-12-16"
+    },
+    {
+      "titulo": "DOM/ES nº 3.148 (15/12/2026), p. 14 - Anexo I (cronograma) e Anexo II (cargos)",
+      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11730/14",
+      "tipo": "diario_oficial",
+      "consultado_em": "2026-12-16"
+    },
+    {
+      "titulo": "DOM/ES nº 3.148 (15/12/2026), p. 16 - tabelas de pontuação",
+      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11730/16",
+      "tipo": "diario_oficial",
+      "consultado_em": "2026-12-16"
+    }
+  ],
+  "historico_status": [
+    {
+      "data": "2026-12-16",
+      "status": "inscricoes_abertas",
+      "observacao": "Primeiro registro no repositório, curado em 16/12/2026 a partir da descoberta da coleta (DOM/ES de 15/12/2026) e conferido no edital publicado no DOM/ES nº 3.148."
+    }
+  ],
+  "ultima_verificacao": "2026-12-16",
+  "ultima_atualizacao": "2026-12-16",
+  "observacoes": "Cadastro de reserva para contratação temporária (Leis Municipais nº 1.448/1997 e nº 2.437/2022). DIVERGÊNCIA NO EDITAL: o item 3.2 fixa as inscrições de 15/12 (9h) a 23/12/2026 (16h), e o cronograma do Anexo I indica 17 a 23/12/2026; o registro segue o item 3.2. Na tabela do Anexo II o número 40 aparece junto com \"CR*\"; foi lido como carga horária de 40 horas, já que todas as linhas indicam cadastro de reserva. Duração do contrato não informada nas páginas lidas."
+}

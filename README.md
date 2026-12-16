@@ -25,9 +25,9 @@ das fontes, atualizado sozinho a cada coleta. Veja [Portal web](#portal-web).
 | Indicador | Valor |
 | --------- | ----: |
 | Última verificação das fontes | **16/12/2026** |
-| Oportunidades monitoradas | 95 |
-| Com inscrições abertas | 9 |
-| Vagas imediatas em aberto | 306 |
+| Oportunidades monitoradas | 98 |
+| Com inscrições abertas | 12 |
+| Vagas imediatas em aberto | 341 |
 | Concursos previstos / autorizados | 16 |
 | Registros históricos (encerrados ou em andamento) | 70 |
 | Descobertas automáticas pendentes de conferência | 3 |
@@ -68,8 +68,11 @@ das fontes, atualizado sozinho a cada coleta. Veja [Portal web](#portal-web).
 | Órgão | Cargo | Vagas | Inscrições até | Fonte |
 | ----- | ----- | ----: | -------------- | ----- |
 | SEAD/SEED | Professor - Programa Alegre Alfabetiza (1º e 2º anos) | 8 + CR | 16/12/2026 **(encerra em 0 dias)** | [fonte](https://www.alegre.es.gov.br/2026/12/edital-de-processo-seletivo-no-007-2026-sead-seed/) |
-| PMI | Auxiliar de Serviços Gerais; Auxiliar de Obras e Serviços Públicos | CR | 17/12/2026 **(encerra em 1 dia)** | [fonte](https://www.itarana.es.gov.br/) |
+| PMC | Pedreiro - Limoeiro; Serralheiro e mais 10 cargos | CR | 17/12/2026 **(encerra em 1 dia)** | [fonte](https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11735/61) |
+| PMI | Auxiliar de Serviços Gerais; Auxiliar de Obras e Serviços Públicos | CR | 17/12/2026 **(encerra em 1 dia)** | [fonte](https://www.itarana.es.gov.br/concursos_view/18) |
 | TCEES | Técnico de Nível Superior - Desenvolvedor C# Full Stack; Técnico de Nível Superior - Infraestrutura de Tecnologia da Informação e mais 1 cargo | 16 + CR | 18/12/2026 **(encerra em 2 dias)** | [fonte](https://selecao.es.gov.br/processo-seletivo/0da7e770-8d04-4237-8d04-0071cf41cbe5/processo-seletivo-simplificado-tce-es-022026) |
+| PMA | Guarda-Vidas | 35 + CR | 21/12/2026 (encerra em 5 dias) | [fonte](https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11735/24) |
+| PMAC | Serviçal I; Trabalhador Braçal I e mais 5 cargos | CR | 23/12/2026 (encerra em 7 dias) | [fonte](https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11730/9) |
 | SAAE | Ajudante; Encanador e mais 8 cargos | 11 + CR | 08/01/2027 | [fonte](https://www.saaejn.com.br/transparencia/concursos-e-processos-seletivos/243-processo-seletivo-simplificado-no-003-2026) |
 | SEDU | Coordenador Administrativo, de Secretaria e Financeiro (CASF) | não informado | 02/04/2027 | [fonte](https://classico.selecao.es.gov.br/Arquivo/DownloadArquivo/32217) |
 | SEDU | Coordenador Pedagógico | não informado | 02/04/2027 | [fonte](https://classico.selecao.es.gov.br/Arquivo/DownloadArquivo/32216) |
@@ -83,7 +86,7 @@ encerradas pode seguir em andamento nas etapas seguintes.
 | Órgão | Cargo | Vagas | Situação | Encerrou em | Fonte |
 | ----- | ----- | ----: | -------- | ----------- | ----- |
 | PMA/SEMGE | Diversos cargos das áreas Administrativa, Saúde, Fiscalização, Enge... | CR | Prova realizada | não informado | [fonte](https://idcap.selecao.net.br/informacoes/227/) |
-| PMM | Professor PEB 1 - Educação Infantil (creche, Pré I e Pré II) e mais 9 cargos | CR | Inscrições encerradas | 14/12/2026 | [fonte](https://www.mantenopolis.es.gov.br/) |
+| PMM | Professor PEB 1 - Educação Infantil (creche, Pré I e Pré II) e mais 13 cargos | CR | Inscrições encerradas | 14/12/2026 | [fonte](https://www.mantenopolis.es.gov.br/) |
 | Banescor | Assistente Securitário | CR | Inscrições encerradas | 11/12/2026 | [fonte](https://dhg1h5j42swfq.cloudfront.net/2026/11/11153610/edital-concurso-banestes-2027-nivel-superior.pdf) |
 | Banestes | Analista Econômico-Financeiro - Gestão Contábil e mais 7 cargos | CR | Inscrições encerradas | 11/12/2026 | [fonte](https://www.concursosfcc.com.br/concursos/banes226/index.html) |
 | SEME | Professor - Educação Infantil e mais 18 cargos | 45 + CR | Inscrições encerradas | 11/12/2026 | [fonte](https://drive.google.com/file/d/1qDl-uwQreLNdUAPeQoU_ZMrRjy2rcPbZ/view?usp=drive_link) |
@@ -180,7 +183,7 @@ DOM/AMUNES **não** é lacuna: é o canal da maioria dos municípios do estado.
 
 | Município | Registros curados | Ato detectado | Canal principal |
 | --------- | ----------------: | ------------- | --------------- |
-| Afonso Cláudio | 1 | ✓ | DOM/AMUNES |
+| Afonso Cláudio | 2 | ✓ | DOM/AMUNES |
 | Água Doce do Norte | 1 | ✓ | DOM/AMUNES |
 | Águia Branca | 0 | ✓ | DOM/AMUNES |
 | Alegre | 1 | ✓ | DOM/AMUNES |
@@ -188,7 +191,7 @@ DOM/AMUNES **não** é lacuna: é o canal da maioria dos municípios do estado.
 | Alto Rio Novo | 0 | ✓ | DOM/AMUNES |
 | Anchieta | 1 | ✓ | DOM/AMUNES |
 | Apiacá | 0 | ✓ | DOM/AMUNES |
-| Aracruz | 2 | ✓ | DOM/AMUNES |
+| Aracruz | 3 | ✓ | DOM/AMUNES |
 | Atílio Vivácqua | 0 | ✓ | DOM/AMUNES |
 | Baixo Guandu | 0 | ✓ | DOM/AMUNES |
 | Barra de São Francisco | 0 | ✓ | DOM/AMUNES |
@@ -197,7 +200,7 @@ DOM/AMUNES **não** é lacuna: é o canal da maioria dos municípios do estado.
 | Brejetuba | 0 | ✓ | DOM/AMUNES |
 | Cachoeiro de Itapemirim | 1 | ✓ | DOM/AMUNES |
 | Cariacica | 1 | ✓ | DOM/AMUNES |
-| Castelo | 3 | ✓ | DOM/AMUNES |
+| Castelo | 4 | ✓ | DOM/AMUNES |
 | Colatina | 0 | ✓ | DOM/AMUNES |
 | Conceição da Barra | 0 | ✓ | DOM/AMUNES |
 | Conceição do Castelo | 0 | ✓ | DOM/AMUNES |
