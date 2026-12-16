@@ -12,8 +12,8 @@
       "area": "Educação",
       "vagas_imediatas": null,
       "cadastro_reserva": true,
-      "escolaridade": "nível superior",
-      "requisitos": "não informado",
+      "escolaridade": "nível superior (licenciatura plena)",
+      "requisitos": "Diploma de Licenciatura Plena na área correspondente à função pretendida (item 4.2, II)",
       "remuneracao": "não informado",
       "jornada": "não informado"
     },
@@ -22,8 +22,8 @@
       "area": "Educação",
       "vagas_imediatas": null,
       "cadastro_reserva": true,
-      "escolaridade": "nível superior",
-      "requisitos": "não informado",
+      "escolaridade": "nível superior (licenciatura plena)",
+      "requisitos": "Diploma de Licenciatura Plena na área correspondente à função pretendida (item 4.2, II)",
       "remuneracao": "não informado",
       "jornada": "não informado"
     },
@@ -32,8 +32,8 @@
       "area": "Educação",
       "vagas_imediatas": null,
       "cadastro_reserva": true,
-      "escolaridade": "nível superior",
-      "requisitos": "não informado",
+      "escolaridade": "nível superior (licenciatura plena)",
+      "requisitos": "Diploma de Licenciatura Plena na área correspondente à função pretendida (item 4.2, II)",
       "remuneracao": "não informado",
       "jornada": "não informado"
     },
@@ -42,8 +42,8 @@
       "area": "Educação",
       "vagas_imediatas": null,
       "cadastro_reserva": true,
-      "escolaridade": "nível superior",
-      "requisitos": "não informado",
+      "escolaridade": "nível superior (licenciatura plena)",
+      "requisitos": "Diploma de Licenciatura Plena na área correspondente à função pretendida (item 4.2, II)",
       "remuneracao": "não informado",
       "jornada": "não informado"
     },
@@ -52,8 +52,8 @@
       "area": "Educação",
       "vagas_imediatas": null,
       "cadastro_reserva": true,
-      "escolaridade": "nível superior",
-      "requisitos": "não informado",
+      "escolaridade": "nível superior (licenciatura plena)",
+      "requisitos": "Diploma de Licenciatura Plena na área correspondente à função pretendida (item 4.2, II)",
       "remuneracao": "não informado",
       "jornada": "não informado"
     },
@@ -62,8 +62,8 @@
       "area": "Educação",
       "vagas_imediatas": null,
       "cadastro_reserva": true,
-      "escolaridade": "nível superior",
-      "requisitos": "não informado",
+      "escolaridade": "nível superior (licenciatura plena)",
+      "requisitos": "Diploma de Licenciatura Plena na área correspondente à função pretendida (item 4.2, II)",
       "remuneracao": "não informado",
       "jornada": "não informado"
     },
@@ -72,8 +72,8 @@
       "area": "Educação",
       "vagas_imediatas": null,
       "cadastro_reserva": true,
-      "escolaridade": "nível superior",
-      "requisitos": "não informado",
+      "escolaridade": "nível superior (licenciatura plena)",
+      "requisitos": "Diploma de Licenciatura Plena na área correspondente à função pretendida (item 4.2, II)",
       "remuneracao": "não informado",
       "jornada": "não informado"
     },
@@ -82,8 +82,8 @@
       "area": "Educação",
       "vagas_imediatas": null,
       "cadastro_reserva": true,
-      "escolaridade": "nível superior",
-      "requisitos": "não informado",
+      "escolaridade": "nível superior (licenciatura plena)",
+      "requisitos": "Diploma de Licenciatura Plena na área correspondente à função pretendida (item 4.2, II)",
       "remuneracao": "não informado",
       "jornada": "não informado"
     },
@@ -92,8 +92,8 @@
       "area": "Educação",
       "vagas_imediatas": null,
       "cadastro_reserva": true,
-      "escolaridade": "nível superior",
-      "requisitos": "não informado",
+      "escolaridade": "nível superior (licenciatura plena)",
+      "requisitos": "Diploma de Licenciatura Plena na área correspondente à função pretendida (item 4.2, II)",
       "remuneracao": "não informado",
       "jornada": "não informado"
     },
@@ -102,15 +102,55 @@
       "area": "Educação",
       "vagas_imediatas": null,
       "cadastro_reserva": true,
-      "escolaridade": "nível superior",
-      "requisitos": "não informado",
+      "escolaridade": "nível superior (licenciatura plena)",
+      "requisitos": "Diploma de Licenciatura Plena na área correspondente à função pretendida (item 4.2, II)",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Professor PEB 2 - Matemática",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior (licenciatura plena)",
+      "requisitos": "Diploma de Licenciatura Plena na área correspondente à função pretendida (item 4.2, II). Área incluída pela retificação Edital/SEED nº 05/2026",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Professor PEB 2 - Geografia",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior (licenciatura plena)",
+      "requisitos": "Diploma de Licenciatura Plena na área correspondente à função pretendida (item 4.2, II). Área incluída pela retificação Edital/SEED nº 05/2026",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Professor PEB 2 - Arte",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior (licenciatura plena)",
+      "requisitos": "Diploma de Licenciatura Plena na área correspondente à função pretendida (item 4.2, II). Área incluída pela retificação Edital/SEED nº 05/2026",
+      "remuneracao": "não informado",
+      "jornada": "não informado"
+    },
+    {
+      "nome": "Professor PEB 3 - Pedagogo",
+      "area": "Educação",
+      "vagas_imediatas": null,
+      "cadastro_reserva": true,
+      "escolaridade": "nível superior (licenciatura plena)",
+      "requisitos": "Incluído pela retificação Edital/SEED nº 05/2026; requisito específico não informado no trecho lido",
       "remuneracao": "não informado",
       "jornada": "não informado"
     }
   ],
   "vagas_imediatas_total": null,
   "cadastro_reserva": true,
-  "escolaridade": "nível superior",
+  "escolaridade": "nível superior (licenciatura plena na área)",
   "remuneracao": {
     "minima": null,
     "maxima": null,
@@ -118,7 +158,7 @@
   },
   "beneficios": [],
   "jornada": "não informado",
-  "edital_numero": "Edital nº 02/2026 - Processo Seletivo Simplificado (Educação)",
+  "edital_numero": "Edital/SEED nº 02/2026 - Processo Seletivo Simplificado (professores habilitados, ano letivo de 2027), retificado pelo Edital/SEED nº 05/2026",
   "publicacao": "2026-12-02",
   "inscricoes": {
     "inicio": "2026-12-08",
@@ -126,25 +166,44 @@
     "taxa": "não informado",
     "local": "https://educacao.cloud.el.com.br/es-mantenopolis-pm-processo-seletivo/paginas/candidato/index.xhtml",
     "isencao": "não informado",
-    "observacao": "Inscrições pela plataforma E&L. No máximo duas inscrições por candidato."
+    "observacao": "Inscrições de 08 a 14/12/2026, exclusivamente pela plataforma E&L (item 4.1). No máximo duas inscrições por candidato (item 2.3)."
   },
   "prova": {
     "objetiva": null,
     "outras_etapas": [
-      "Análise de títulos e experiência profissional"
+      "Análise e classificação, com avaliação de títulos e documentos comprobatórios",
+      "Convocação para conferência da documentação e contrato"
     ],
-    "observacao": "Sem prova escrita."
+    "observacao": "Sem prova escrita (item 1.3). A classificação não garante contratação; convocação pela ordem e conforme a necessidade da SEED (itens 1.4 e 1.5)."
   },
   "banca": "não informado",
   "status": "inscricoes_encerradas",
   "regime": "designacao_temporaria",
-  "validade": "Ano de 2027 (convocações durante a vigência do processo)",
+  "validade": "Ano letivo de 2027 (item 1.7)",
   "links": {
     "edital": "não informado",
     "pagina_oficial": "https://www.mantenopolis.es.gov.br/",
     "banca": "não informado"
   },
   "fontes": [
+    {
+      "titulo": "DOM/ES nº 3.139 (02/12/2026), p. 206 - Edital/SEED nº 02/2026, Mantenópolis",
+      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11696/206",
+      "tipo": "diario_oficial",
+      "consultado_em": "2026-12-16"
+    },
+    {
+      "titulo": "DOM/ES nº 3.139 (02/12/2026), p. 207 - funções, inscrição e etapas",
+      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11696/207",
+      "tipo": "diario_oficial",
+      "consultado_em": "2026-12-16"
+    },
+    {
+      "titulo": "DOM/ES nº 3.142 (07/12/2026), p. 204 - Edital/SEED nº 05/2026, retificação do Edital nº 02/2026",
+      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11711/204",
+      "tipo": "diario_oficial",
+      "consultado_em": "2026-12-16"
+    },
     {
       "titulo": "Processo seletivo Mantenópolis (ES): prefeitura oferta cargos (03/12/2026)",
       "url": "https://concursosnobrasil.com/concursos/es/2026/12/03/processo-seletivo-mantenopolis-es-prefeitura-oferta-cargos/",
@@ -172,9 +231,14 @@
       "data": "2026-12-14",
       "status": "inscricoes_encerradas",
       "observacao": "Encerramento registrado automaticamente em 15/12/2026 pelo prazo do edital (14/12/2026) já constante do registro. A fonte não foi reconsultada nesta transição: confirmar se não houve prorrogação."
+    },
+    {
+      "data": "2026-12-16",
+      "status": "inscricoes_encerradas",
+      "observacao": "Conferido em 16/12/2026 no DOM/ES (02/12 e 07/12/2026). Período de 08 a 14/12/2026 confirmado no edital (item 4.1), sem prorrogação nas páginas lidas. A retificação nº 05/2026 incluiu PEB 2 Matemática, Geografia e Arte e PEB 3 Pedagogo."
     }
   ],
-  "ultima_verificacao": "2026-12-14",
-  "ultima_atualizacao": "2026-12-10",
-  "observacoes": "Cadastro de reserva de professores, contratação temporária. Remuneração e jornada não informadas pelo portal. CONFERÊNCIA PARCIAL: edital no DOM/ES (02/12/2026, p. 206) não alcançado nesta curadoria; dados apenas do portal Concursos no Brasil. Em 14/12/2026 a página de processos seletivos do site da Prefeitura (mantenopolis.es.gov.br/processos-seletivos) não listava nenhum processo, então nada pôde ser confirmado lá."
+  "ultima_verificacao": "2026-12-16",
+  "ultima_atualizacao": "2026-12-16",
+  "observacoes": "Contratação temporária de professores habilitados para 2027, sem número de vagas no edital. Remuneração, carga horária e taxa não aparecem nas páginas lidas do DOM/ES. Conferido no DOM/ES em 16/12/2026; a página de processos seletivos do site da Prefeitura não listava o processo em 14/12/2026."
 }
