@@ -122,13 +122,16 @@
     "concurso-sesa-es-2026": "d70d75b312757641",
     "concurso-tjes-tic-2026": "1e4508e88aea92ea",
     "concurso-vila-velha-es-2026": "f6e32ffaf7e6e17c",
+    "ps-afonso-claudio-es-005-2026": "1e828abd64dc15e3",
     "ps-afonso-claudio-es-merendeira-001-2026": "eb2d94ab887f5ff6",
     "ps-agua-doce-do-norte-es-semed-02-2026": "589893ba4f5bbd1f",
     "ps-alegre-es-alegre-alfabetiza-007-2026": "6f0b762a5cab909a",
+    "ps-aracruz-es-guarda-vidas-006-2026": "9941b654e5708e08",
     "ps-aries-es-analista-fiscalizacao-001-2026": "5a312011cbed9f4f",
     "ps-aries-es-analista-fiscalizacao-003-2026": "59e2cf1805bd83d2",
     "ps-cariacica-es-ipc-previdenciario-2026": "d7caec1069dae902",
     "ps-castelo-es-pmc-06-2026": "66522d828a402cff",
+    "ps-castelo-es-pmc-07-2026": "ce81d6f28f8b6e45",
     "ps-castelo-es-seme-01-2026": "4ffbb62631cfd2e6",
     "ps-castelo-es-seme-02-2026": "dad23301f218caad",
     "ps-cim-polinorte-es-2026": "71f1eca45cd3a357",
@@ -143,10 +146,10 @@
     "ps-ibiracu-es-professor-2026": "e1c06af3eb76492a",
     "ps-ibiracu-es-seme-014-2026": "e16af7f597cbc8bf",
     "ps-irupi-es-cuidador-escolar-029-2026": "f3c2f491da472444",
-    "ps-itarana-es-servicos-gerais-002-2026": "b878a9e52977d333",
+    "ps-itarana-es-servicos-gerais-002-2026": "c48240474863117e",
     "ps-iuna-es-001-2026": "2aad71eff55b7972",
     "ps-joao-neiva-es-semsa-003-2026": "4f871470e77ec394",
-    "ps-mantenopolis-es-professores-02-2026": "8d5b9b69d3479242",
+    "ps-mantenopolis-es-professores-02-2026": "ffe142d8ea1f64b7",
     "ps-montanha-es-semect-01-2026": "3cd6b3a802f95037",
     "ps-mucurici-es-seme-002-2026": "6b8da89611545135",
     "ps-nova-venecia-es-nivel-superior-030-2026": "840b7e6bdfe2c404",
@@ -187,5 +190,5 @@
     "ps-vitoria-es-professores-007-008-2026": "b1d98cee8588202a",
     "ps-vitoria-es-psicologo-025-2026": "21f12a598df18797"
   },
-  "ultima_geracao": "2026-12-15"
+  "ultima_geracao": "2026-12-16"
 }
