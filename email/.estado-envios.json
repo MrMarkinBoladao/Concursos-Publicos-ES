@@ -82,6 +82,7 @@
     "concursosnobrasil-es:prefeitura-de-ponto-belo-promove-edital-de-processo-seletivo-no-es": "2026-11-23",
     "concursosnobrasil-es:prefeitura-de-santa-leopoldina-espirito-santo-lanca-seletivo": "2026-12-12",
     "concursosnobrasil-es:prefeitura-de-sao-domingos-do-norte-es-abre-192-vagas-em-selecao": "2026-12-15",
+    "concursosnobrasil-es:prefeitura-de-sooretama-es-anuncia-inscricoes-em-seletivo": "2026-12-17",
     "concursosnobrasil-es:processo-seletivo-prefeitura-de-viana-es-edital-e-inscricoes": "2026-12-12",
     "concursosnobrasil-es:santa-casa-de-iuna-es-abre-processo-seletivo-com-salarios-de-ate-r-35-mil": "2026-10-15",
     "concursosnobrasil-es:selecao-da-camara-de-marilandia-no-es-paga-r-53-mil-mais-beneficio": "2026-11-11",
@@ -97,7 +98,7 @@
     "concurso-banestes-2026": "2892b84e46d4155f",
     "concurso-banestes-nivel-superior-2026": "6394e7db78f6e79e",
     "concurso-camara-aracruz-es-2026": "56e2f4b352e7523e",
-    "concurso-camara-cachoeiro-itapemirim-es-2026": "f8d688ff454fe557",
+    "concurso-camara-cachoeiro-itapemirim-es-2026": "a9713a72da51b298",
     "concurso-cbmes-soldado-2026": "5c8c110322d92296",
     "concurso-codeg-guarapari-es-2026": "44d0383c78c4d87a",
     "concurso-creci-es-01-2026": "5140fbfe544ec9c2",
@@ -125,7 +126,7 @@
     "ps-afonso-claudio-es-005-2026": "1e828abd64dc15e3",
     "ps-afonso-claudio-es-merendeira-001-2026": "eb2d94ab887f5ff6",
     "ps-agua-doce-do-norte-es-semed-02-2026": "589893ba4f5bbd1f",
-    "ps-alegre-es-alegre-alfabetiza-007-2026": "6f0b762a5cab909a",
+    "ps-alegre-es-alegre-alfabetiza-007-2026": "effcf49d9a94bd76",
     "ps-aracruz-es-guarda-vidas-006-2026": "9941b654e5708e08",
     "ps-aries-es-analista-fiscalizacao-001-2026": "5a312011cbed9f4f",
     "ps-aries-es-analista-fiscalizacao-003-2026": "59e2cf1805bd83d2",
@@ -190,5 +191,5 @@
     "ps-vitoria-es-professores-007-008-2026": "b1d98cee8588202a",
     "ps-vitoria-es-psicologo-025-2026": "21f12a598df18797"
   },
-  "ultima_geracao": "2026-12-16"
+  "ultima_geracao": "2026-12-17"
 }

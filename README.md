@@ -30,10 +30,10 @@ das fontes, atualizado sozinho a cada coleta. Veja [Portal web](#portal-web).
 | Vagas imediatas em aberto | 348 |
 | Concursos previstos / autorizados | 15 |
 | Registros históricos (encerrados ou em andamento) | 71 |
-| Descobertas automáticas pendentes de conferência | 3 |
+| Descobertas automáticas pendentes de conferência | 4 |
 | Municípios do ES monitorados | 78 |
 | Municípios com registro curado | 29 |
-| Municípios com ato detectado na janela da coleta | 53 |
+| Municípios com ato detectado na janela da coleta | 56 |
 
 ## Concursos com inscrições abertas
 
@@ -165,6 +165,7 @@ encerradas pode seguir em andamento nas etapas seguintes.
 
 | Órgão | Oportunidade | Situação na fonte | Inscrições até | Fonte |
 | ----- | ------------ | ----------------- | -------------- | ----- |
+| Prefeitura de Sooretama | [Prefeitura de Sooretama](https://concursosnobrasil.com/concursos/es/2026/12/17/prefeitura-de-sooretama-es-anuncia-inscricoes-em-seletivo/) | não informado | não informado | portal_concursos |
 | Prefeitura de São Domingos do Norte | [Prefeitura de São Domingos do Norte](https://concursosnobrasil.com/concursos/es/2026/12/14/prefeitura-de-sao-domingos-do-norte-es-abre-192-vagas-em-selecao/) | não informado | não informado | portal_concursos |
 | Prefeitura de Santa Leopoldina | [Prefeitura de Santa Leopoldina](https://concursosnobrasil.com/concursos/es/2026/12/11/prefeitura-de-santa-leopoldina-espirito-santo-lanca-seletivo/) | não informado | não informado | portal_concursos |
 | Prefeitura de Viana | [Prefeitura de Viana](https://concursosnobrasil.com/concursos/es/2026/12/11/processo-seletivo-prefeitura-de-viana-es-edital-e-inscricoes/) | não informado | não informado | portal_concursos |
