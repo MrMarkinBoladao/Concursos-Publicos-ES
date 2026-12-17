@@ -1,0 +1,209 @@
+{
+  "id": "concurso-camara-cachoeiro-itapemirim-es-2026",
+  "orgao": "Câmara Municipal de Cachoeiro de Itapemirim",
+  "orgao_sigla": "não informado",
+  "esfera": "municipal",
+  "municipio": "Cachoeiro de Itapemirim",
+  "uf": "ES",
+  "tipo": "concurso_publico",
+  "cargos": [
+    {
+      "nome": "Procurador Legislativo",
+      "area": "Jurídica",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": null,
+      "escolaridade": "nível superior",
+      "requisitos": "Graduação em Direito e inscrição na OAB.",
+      "remuneracao": "Vencimento inicial de R$ 7.046,62",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Auditor Interno Público",
+      "area": "Controle interno",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": null,
+      "escolaridade": "nível superior",
+      "requisitos": "Graduação em Ciências Contábeis e registro no CRC.",
+      "remuneracao": "Vencimento inicial de R$ 3.675,00",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Analista Legislativo – Contabilidade",
+      "area": "Contabilidade",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": null,
+      "escolaridade": "nível superior",
+      "requisitos": "Graduação em Ciências Contábeis e registro no CRC.",
+      "remuneracao": "Vencimento inicial de R$ 3.675,00",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Analista Legislativo – Financeiro",
+      "area": "Finanças",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": null,
+      "escolaridade": "nível superior",
+      "requisitos": "Graduação em Ciências Contábeis, Administração, Economia ou Engenharia.",
+      "remuneracao": "Vencimento inicial de R$ 3.412,50",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Analista Legislativo – Recursos Humanos",
+      "area": "Recursos humanos",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": null,
+      "escolaridade": "nível superior",
+      "requisitos": "Graduação em Ciências Contábeis, Administração ou tecnólogo em Gestão de Recursos Humanos.",
+      "remuneracao": "Vencimento inicial de R$ 3.412,50",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Analista Legislativo – Comunicação",
+      "area": "Comunicação",
+      "vagas_imediatas": 1,
+      "cadastro_reserva": null,
+      "escolaridade": "nível superior",
+      "requisitos": "Graduação em Jornalismo, Publicidade e Propaganda, Marketing ou Relações Públicas.",
+      "remuneracao": "Vencimento inicial de R$ 3.412,50",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Analista Legislativo – Direito",
+      "area": "Direito",
+      "vagas_imediatas": 2,
+      "cadastro_reserva": null,
+      "escolaridade": "nível superior",
+      "requisitos": "Graduação em Direito.",
+      "remuneracao": "Vencimento inicial de R$ 3.412,50",
+      "jornada": "30 horas semanais"
+    },
+    {
+      "nome": "Analista Legislativo – Geral",
+      "area": "Geral",
+      "vagas_imediatas": 5,
+      "cadastro_reserva": null,
+      "escolaridade": "nível superior",
+      "requisitos": "Qualquer curso superior.",
+      "remuneracao": "Vencimento inicial de R$ 3.412,50",
+      "jornada": "30 horas semanais"
+    }
+  ],
+  "vagas_imediatas_total": 15,
+  "cadastro_reserva": null,
+  "escolaridade": "nível superior",
+  "remuneracao": {
+    "minima": 3412.5,
+    "maxima": 7046.62,
+    "descricao": "R$ 3.412,50 a R$ 7.046,62, conforme o cargo, mais auxílio-alimentação de R$ 1.314,82"
+  },
+  "beneficios": [
+    "Auxílio-alimentação de R$ 1.314,82 (Lei Municipal nº 8.100/2023)"
+  ],
+  "jornada": "30 horas semanais",
+  "edital_numero": "001/2026",
+  "publicacao": "2026-11-05",
+  "inscricoes": {
+    "inicio": "2026-11-10",
+    "fim": "2026-12-17",
+    "taxa": "R$ 100,00 (Procurador Legislativo); R$ 60,00 (demais cargos)",
+    "local": "Somente pelo site do Instituto ACCESS (www.access.org.br)",
+    "isencao": "Pedidos em 10 e 11/11/2026, para quem se enquadra na Lei Estadual nº 9.652/2011 ou na Lei Municipal nº 5.937/2007 (prazo encerrado)",
+    "observacao": "Inscrições das 14h de 10/11/2026 até as 23h59 de 17/12/2026."
+  },
+  "prova": {
+    "objetiva": "2027-02-28",
+    "outras_etapas": [
+      "Prova discursiva (eliminatória e classificatória), no mesmo dia da objetiva",
+      "Avaliação de títulos (classificatória, até 4,0 pontos)"
+    ],
+    "observacao": "Data provável. Manhã (8h às 12h): Auditor Interno e Analistas de Direito, Financeiro e Comunicação. Tarde (14h às 18h): Procurador e Analistas de Contabilidade, Geral e Recursos Humanos. Em Cachoeiro de Itapemirim e, se necessário, cidades vizinhas."
+  },
+  "banca": "Instituto ACCESS",
+  "status": "inscricoes_abertas",
+  "regime": "estatutario",
+  "validade": "2 anos a partir da homologação, prorrogável uma vez por igual período",
+  "links": {
+    "edital": "https://dhg1h5j42swfq.cloudfront.net/2026/11/05115526/edital-concurso-cachoeiro-de-itapemirim-2026-estrategia-concursos.pdf",
+    "pagina_oficial": "https://concursos.access.org.br/informacoes/184/",
+    "banca": "https://www.access.org.br/"
+  },
+  "fontes": [
+    {
+      "titulo": "Concurso Câmara Cachoeiro de Itapemirim (Estratégia Concursos)",
+      "url": "https://www.estrategiaconcursos.com.br/blog/concurso-camara-de-cachoeiro-de-itapemirim-es/",
+      "tipo": "imprensa",
+      "consultado_em": "2026-09-22"
+    },
+    {
+      "titulo": "Concurso da Câmara de Cachoeiro avança e banca é contratada",
+      "url": "https://folhadoes.com/concurso-da-camara-de-cachoeiro-avanca-e-banca-e-contratada/",
+      "tipo": "imprensa",
+      "consultado_em": "2026-09-22"
+    },
+    {
+      "titulo": "Concursos ES: editais previstos para 2026 (tabela de concursos com banca definida)",
+      "url": "https://www.estrategiaconcursos.com.br/blog/concursos-es/",
+      "tipo": "imprensa",
+      "consultado_em": "2026-09-22"
+    },
+    {
+      "titulo": "Edital nº 001/2026 da Câmara Municipal de Cachoeiro de Itapemirim (cópia do Estratégia Concursos)",
+      "url": "https://dhg1h5j42swfq.cloudfront.net/2026/11/05115526/edital-concurso-cachoeiro-de-itapemirim-2026-estrategia-concursos.pdf",
+      "tipo": "oficial",
+      "consultado_em": "2026-12-17"
+    },
+    {
+      "titulo": "Câmara de Cachoeiro de Itapemirim abre concurso com salário de até R$ 7 mil (A Gazeta)",
+      "url": "https://www.agazeta.com.br/concursos/camara-de-cachoeiro-de-itapemirim-abre-concurso-com-salario-de-ate-r-7-mil-1126",
+      "tipo": "imprensa",
+      "consultado_em": "2026-12-17"
+    },
+    {
+      "titulo": "Câmara Municipal de Cachoeiro de Itapemirim ES publica concurso com 15 vagas (Folha Dirigida/Qconcursos)",
+      "url": "https://folha.qconcursos.com/n/camara-municipal-de-cachoeiro-de-itapemirim-es-publica-concurso-com-15-vagas-para-nivel-superior",
+      "tipo": "portal_concursos",
+      "consultado_em": "2026-12-17"
+    },
+    {
+      "titulo": "Publicação do Instituto ACCESS no Instagram sobre o fim das inscrições",
+      "url": "https://www.instagram.com/institutoaccess/",
+      "tipo": "banca",
+      "consultado_em": "2026-12-17"
+    }
+  ],
+  "historico_status": [
+    {
+      "data": "2026-09-03",
+      "status": "autorizado",
+      "observacao": "Instituto ACCESS definido oficialmente como banca organizadora do certame."
+    },
+    {
+      "data": "2026-09-10",
+      "status": "autorizado",
+      "observacao": "Conclusão do planejamento e contratação da banca noticiadas pela imprensa local."
+    },
+    {
+      "data": "2026-09-22",
+      "status": "autorizado",
+      "observacao": "Primeiro registro no repositório. Edital ainda não publicado."
+    },
+    {
+      "data": "2026-11-05",
+      "status": "edital_publicado",
+      "observacao": "Edital nº 001/2026 publicado (datado de 04/11/2026). Registrado retroativamente em 17/12/2026."
+    },
+    {
+      "data": "2026-11-10",
+      "status": "inscricoes_abertas",
+      "observacao": "Início das inscrições às 14h. Registrado retroativamente em 17/12/2026."
+    },
+    {
+      "data": "2026-12-17",
+      "status": "inscricoes_abertas",
+      "observacao": "Registro atualizado com os dados do edital, no último dia de inscrições (até 23h59)."
+    }
+  ],
+  "ultima_verificacao": "2026-12-17",
+  "ultima_atualizacao": "2026-12-17",
+  "observacoes": "15 vagas imediatas (13 de ampla concorrência, 1 PcD, 1 para pessoas negras). O edital não fala em cadastro de reserva, mas prevê o preenchimento de vagas que surgirem na validade (item 1.4) e lista de classificados para cargos com menos de 3 vagas (item 6.1.3); por isso cadastro_reserva fica null. DIVERGÊNCIA: a divulgação do Instituto ACCESS no Instagram anuncia remuneração 'de até R$ 7.466,62', mas o edital e a imprensa indicam vencimento máximo de R$ 7.046,62 (Procurador Legislativo); vale o edital, e não foi localizada retificação que altere o valor. A divergência de vagas registrada em 22/09 (15 x 32) fica resolvida: o edital tem 15 vagas."
+}
