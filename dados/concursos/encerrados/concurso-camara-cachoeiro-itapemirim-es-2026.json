@@ -119,7 +119,7 @@
     "observacao": "Data provável. Manhã (8h às 12h): Auditor Interno e Analistas de Direito, Financeiro e Comunicação. Tarde (14h às 18h): Procurador e Analistas de Contabilidade, Geral e Recursos Humanos. Em Cachoeiro de Itapemirim e, se necessário, cidades vizinhas."
   },
   "banca": "Instituto ACCESS",
-  "status": "inscricoes_abertas",
+  "status": "inscricoes_encerradas",
   "regime": "estatutario",
   "validade": "2 anos a partir da homologação, prorrogável uma vez por igual período",
   "links": {
@@ -201,6 +201,11 @@
       "data": "2026-12-17",
       "status": "inscricoes_abertas",
       "observacao": "Registro atualizado com os dados do edital, no último dia de inscrições (até 23h59)."
+    },
+    {
+      "data": "2026-12-17",
+      "status": "inscricoes_encerradas",
+      "observacao": "Encerramento registrado automaticamente em 18/12/2026 pelo prazo do edital (17/12/2026) já constante do registro. A fonte não foi reconsultada nesta transição: confirmar se não houve prorrogação."
     }
   ],
   "ultima_verificacao": "2026-12-17",

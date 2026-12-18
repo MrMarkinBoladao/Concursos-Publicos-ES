@@ -158,7 +158,7 @@
     "observacao": "Sem prova escrita (item 4.1). Cronograma (Anexo III): resultado provisório em 21/12/2026; convocação para o TAF em 23/12/2026, das 17h às 18h, no Castelão; resultado do TAF em 28/12; recurso do resultado provisório em 29/12; resultado final em 04/01/2027 e homologação em 05/01/2027."
   },
   "banca": "não informado",
-  "status": "inscricoes_abertas",
+  "status": "inscricoes_encerradas",
   "regime": "designacao_temporaria",
   "validade": "3 meses a partir da homologação do resultado final, prorrogável por mais 21 meses",
   "links": {
@@ -203,6 +203,11 @@
       "data": "2026-12-16",
       "status": "inscricoes_abertas",
       "observacao": "Primeiro registro no repositório, curado em 16/12/2026 a partir das descobertas da coleta (DOM/ES de 15 e 16/12/2026) e conferido no DOM/ES nº 3.149. Inscrições em 16 e 17/12/2026."
+    },
+    {
+      "data": "2026-12-17",
+      "status": "inscricoes_encerradas",
+      "observacao": "Encerramento registrado automaticamente em 18/12/2026 pelo prazo do edital (17/12/2026) já constante do registro. A fonte não foi reconsultada nesta transição: confirmar se não houve prorrogação."
     }
   ],
   "ultima_verificacao": "2026-12-16",

@@ -59,7 +59,7 @@
     "observacao": "Sem prova escrita; classificação em duas etapas, até 100 pontos (item 1.7). A falta dos documentos obrigatórios elimina o candidato (item 1.6)."
   },
   "banca": "não informado",
-  "status": "inscricoes_abertas",
+  "status": "inscricoes_encerradas",
   "regime": "designacao_temporaria",
   "validade": "12 meses a contar da homologação do resultado (item XI)",
   "links": {
@@ -119,6 +119,11 @@
       "data": "2026-12-16",
       "status": "inscricoes_abertas",
       "observacao": "Conferido em 16/12/2026 no DOM/ES de 04/12/2026 (p. 167, 168 e 172) e no site da Prefeitura, que voltou a responder. Inscrições de 14 a 17/12/2026 confirmadas; jornada, etapas e reserva PcD completadas pelo edital."
+    },
+    {
+      "data": "2026-12-17",
+      "status": "inscricoes_encerradas",
+      "observacao": "Encerramento registrado automaticamente em 18/12/2026 pelo prazo do edital (17/12/2026) já constante do registro. A fonte não foi reconsultada nesta transição: confirmar se não houve prorrogação."
     }
   ],
   "ultima_verificacao": "2026-12-16",
