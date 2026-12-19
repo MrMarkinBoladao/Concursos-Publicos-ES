@@ -479,7 +479,7 @@
     "observacao": "Prova objetiva em 21/02/2027, de 8h30 às 11h30 ou de 13h30 às 16h30 conforme o cargo (Anexo III do edital); cartão de inscrição a partir de 12/02/2027. 40 questões de 4 alternativas, 100 pontos, até 3 horas; habilitação com 50% dos pontos e sem zerar disciplina."
   },
   "banca": "IDESG - Instituto de Desenvolvimento Social, Gestão e Tecnologia",
-  "status": "inscricoes_abertas",
+  "status": "inscricoes_encerradas",
   "regime": "estatutario",
   "validade": "2 anos a contar da homologação, prorrogável uma vez por igual período",
   "links": {
@@ -545,6 +545,11 @@
       "data": "2026-12-14",
       "status": "inscricoes_abertas",
       "observacao": "Conferido no edital atualizado do IDESG (com a Retificação nº 003/2026, de 14/12/2026, que muda só o texto da classificação final, a numeração da prova de títulos e o conteúdo de Professor PF Geografia): cronograma, validade e regime confirmados."
+    },
+    {
+      "data": "2026-12-18",
+      "status": "inscricoes_encerradas",
+      "observacao": "Encerramento registrado automaticamente em 19/12/2026 pelo prazo do edital (18/12/2026) já constante do registro. A fonte não foi reconsultada nesta transição: confirmar se não houve prorrogação."
     }
   ],
   "ultima_verificacao": "2026-12-14",
