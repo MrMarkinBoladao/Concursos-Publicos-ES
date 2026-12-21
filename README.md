@@ -24,13 +24,13 @@ das fontes, atualizado sozinho a cada coleta. Veja [Portal web](#portal-web).
 
 | Indicador | Valor |
 | --------- | ----: |
-| Última verificação das fontes | **20/12/2026** |
+| Última verificação das fontes | **21/12/2026** |
 | Oportunidades monitoradas | 98 |
 | Com inscrições abertas | 7 |
 | Vagas imediatas em aberto | 203 |
 | Concursos previstos / autorizados | 15 |
 | Registros históricos (encerrados ou em andamento) | 76 |
-| Descobertas automáticas pendentes de conferência | 5 |
+| Descobertas automáticas pendentes de conferência | 7 |
 | Municípios do ES monitorados | 78 |
 | Municípios com registro curado | 29 |
 | Municípios com ato detectado na janela da coleta | 49 |
@@ -39,7 +39,7 @@ das fontes, atualizado sozinho a cada coleta. Veja [Portal web](#portal-web).
 
 | Órgão | Cargo | Vagas | Salário | Inscrições até | Prova |
 | ----- | ----- | ----: | ------: | -------------- | ----- |
-| [PMM](https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=58) | Administrador; Agente Administrativo e mais 74 cargos | 157 + CR | R$ 1.631,00 a R$ 4.554,00 | 21/12/2026 **(encerra em 1 dia)** | 31/01/2027 |
+| [PMM](https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=58) | Administrador; Agente Administrativo e mais 74 cargos | 157 + CR | R$ 1.631,00 a R$ 4.554,00 | 21/12/2026 **(encerra em 0 dias)** | 31/01/2027 |
 
 ## Próximos concursos
 
@@ -65,8 +65,8 @@ das fontes, atualizado sozinho a cada coleta. Veja [Portal web](#portal-web).
 
 | Órgão | Cargo | Vagas | Inscrições até | Fonte |
 | ----- | ----- | ----: | -------------- | ----- |
-| PMA | Guarda-Vidas | 35 + CR | 21/12/2026 **(encerra em 1 dia)** | [fonte](https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11735/24) |
-| PMAC | Serviçal I; Trabalhador Braçal I e mais 5 cargos | CR | 23/12/2026 **(encerra em 3 dias)** | [fonte](https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11730/9) |
+| PMA | Guarda-Vidas | 35 + CR | 21/12/2026 **(encerra em 0 dias)** | [fonte](https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11735/24) |
+| PMAC | Serviçal I; Trabalhador Braçal I e mais 5 cargos | CR | 23/12/2026 **(encerra em 2 dias)** | [fonte](https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11730/9) |
 | SAAE | Ajudante; Encanador e mais 8 cargos | 11 + CR | 08/01/2027 | [fonte](https://www.saaejn.com.br/transparencia/concursos-e-processos-seletivos/243-processo-seletivo-simplificado-no-003-2026) |
 | SEDU | Coordenador Administrativo, de Secretaria e Financeiro (CASF) | não informado | 02/04/2027 | [fonte](https://classico.selecao.es.gov.br/Arquivo/DownloadArquivo/32217) |
 | SEDU | Coordenador Pedagógico | não informado | 02/04/2027 | [fonte](https://classico.selecao.es.gov.br/Arquivo/DownloadArquivo/32216) |
@@ -165,6 +165,8 @@ encerradas pode seguir em andamento nas etapas seguintes.
 
 | Órgão | Oportunidade | Situação na fonte | Inscrições até | Fonte |
 | ----- | ------------ | ----------------- | -------------- | ----- |
+| Prefeitura de Viana | [Prefeitura de Viana](https://concursosnobrasil.com/concursos/es/2026/12/21/processo-seletivo-prefeitura-de-viana-es-abre-novas-vagas/) | não informado | não informado | portal_concursos |
+| Prefeitura de Viana | [Prefeitura de Viana](https://concursosnobrasil.com/concursos/es/2026/12/21/processo-seletivo-prefeitura-de-viana-es-tem-edital-publicado/) | não informado | não informado | portal_concursos |
 | TJ ES | [TJ ES](https://concursosnobrasil.com/concursos/es/2026/12/18/tribunal-de-justica-do-espirito-santo-anuncia-processo-seletivo/) | não informado | não informado | portal_concursos |
 | Prefeitura de Sooretama | [Prefeitura de Sooretama](https://concursosnobrasil.com/concursos/es/2026/12/17/prefeitura-de-sooretama-es-anuncia-inscricoes-em-seletivo/) | não informado | não informado | portal_concursos |
 | Prefeitura de São Domingos do Norte | [Prefeitura de São Domingos do Norte](https://concursosnobrasil.com/concursos/es/2026/12/14/prefeitura-de-sao-domingos-do-norte-es-abre-192-vagas-em-selecao/) | não informado | não informado | portal_concursos |
@@ -266,7 +268,7 @@ DOM/AMUNES **não** é lacuna: é o canal da maioria dos municípios do estado.
 
 </details>
 
-_Dados atualizados em 20/12/2026. Os valores são um resumo: consulte sempre o edital oficial antes de se inscrever._
+_Dados atualizados em 21/12/2026. Os valores são um resumo: consulte sempre o edital oficial antes de se inscrever._
 <!-- FIM:TABELAS -->
 
 ## Como os dados estão organizados

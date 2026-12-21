@@ -83,7 +83,9 @@
     "concursosnobrasil-es:prefeitura-de-santa-leopoldina-espirito-santo-lanca-seletivo": "2026-12-12",
     "concursosnobrasil-es:prefeitura-de-sao-domingos-do-norte-es-abre-192-vagas-em-selecao": "2026-12-15",
     "concursosnobrasil-es:prefeitura-de-sooretama-es-anuncia-inscricoes-em-seletivo": "2026-12-17",
+    "concursosnobrasil-es:processo-seletivo-prefeitura-de-viana-es-abre-novas-vagas": "2026-12-21",
     "concursosnobrasil-es:processo-seletivo-prefeitura-de-viana-es-edital-e-inscricoes": "2026-12-12",
+    "concursosnobrasil-es:processo-seletivo-prefeitura-de-viana-es-tem-edital-publicado": "2026-12-21",
     "concursosnobrasil-es:santa-casa-de-iuna-es-abre-processo-seletivo-com-salarios-de-ate-r-35-mil": "2026-10-15",
     "concursosnobrasil-es:selecao-da-camara-de-marilandia-no-es-paga-r-53-mil-mais-beneficio": "2026-11-11",
     "concursosnobrasil-es:seletivo-da-prefeitura-de-rio-bananal-es-tem-mensais-de-ate-r-5-879": "2026-11-16",
@@ -158,7 +160,7 @@
     "ps-pmes-es-medico-psiquiatra-002-2026": "54c47dfc92aa127e",
     "ps-pmes-es-tecnico-farmacia-004-2026": "5285ee01317d9d0d",
     "ps-pmes-es-tecnico-laboratorio-003-2026": "eae60fe0d5d34720",
-    "ps-saae-joao-neiva-es-003-2026": "8b350b9769e33afa",
+    "ps-saae-joao-neiva-es-003-2026": "e71c7cc62af0efab",
     "ps-samu-es-condutor-socorrista-2026": "337e289808e501d3",
     "ps-santa-maria-jetiba-es-secadm-66-2026": "459da40befb0e361",
     "ps-santa-teresa-es-magisterio-007-008-2026": "b94bb8386037621d",
@@ -192,5 +194,5 @@
     "ps-vitoria-es-professores-007-008-2026": "b1d98cee8588202a",
     "ps-vitoria-es-psicologo-025-2026": "21f12a598df18797"
   },
-  "ultima_geracao": "2026-12-19"
+  "ultima_geracao": "2026-12-21"
 }

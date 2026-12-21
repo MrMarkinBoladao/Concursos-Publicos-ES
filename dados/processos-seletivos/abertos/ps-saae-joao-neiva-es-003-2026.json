@@ -140,7 +140,7 @@
     "observacao": "Sem prova escrita."
   },
   "banca": "não informado",
-  "status": "edital_publicado",
+  "status": "inscricoes_abertas",
   "regime": "designacao_temporaria",
   "validade": "não informado",
   "links": {
@@ -172,6 +172,11 @@
       "data": "2026-12-14",
       "status": "edital_publicado",
       "observacao": "Conferido na página oficial do SAAE e no edital (PDF): data de publicação, período de inscrição, vagas, salários e requisitos por cargo."
+    },
+    {
+      "data": "2026-12-21",
+      "status": "inscricoes_abertas",
+      "observacao": "Abertura registrada automaticamente em 21/12/2026 pela data de início das inscrições (21/12/2026) já constante do registro. A fonte não foi reconsultada nesta transição: confirmar se a abertura não foi adiada."
     }
   ],
   "ultima_verificacao": "2026-12-14",
