@@ -799,7 +799,7 @@
     "observacao": "Prova objetiva em 31/01/2027, de 8h30 às 11h30 ou de 13h30 às 16h30 conforme o cargo (Anexo III do edital); local e horário no cartão de inscrição, disponível de 20 a 31/01/2027."
   },
   "banca": "IDESG - Instituto de Desenvolvimento Social, Gestão e Tecnologia",
-  "status": "inscricoes_abertas",
+  "status": "inscricoes_encerradas",
   "regime": "estatutario",
   "validade": "2 anos a contar da homologação, prorrogável uma vez por igual período",
   "links": {
@@ -875,6 +875,11 @@
       "data": "2026-12-14",
       "status": "inscricoes_abertas",
       "observacao": "Conferido no edital consolidado do IDESG (versão de 10/12/2026): lista completa de 76 cargos, vagas, vencimentos, jornadas, requisitos e cronograma."
+    },
+    {
+      "data": "2026-12-21",
+      "status": "inscricoes_encerradas",
+      "observacao": "Encerramento registrado automaticamente em 22/12/2026 pelo prazo do edital (21/12/2026) já constante do registro. A fonte não foi reconsultada nesta transição: confirmar se não houve prorrogação."
     }
   ],
   "ultima_verificacao": "2026-12-14",

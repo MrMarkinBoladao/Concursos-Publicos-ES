@@ -50,7 +50,7 @@
     "observacao": "Datas no Anexo IV-A da reabertura, que não foi lido."
   },
   "banca": "não informado",
-  "status": "inscricoes_abertas",
+  "status": "inscricoes_encerradas",
   "regime": "designacao_temporaria",
   "validade": "não informado",
   "links": {
@@ -83,6 +83,11 @@
       "data": "2026-12-16",
       "status": "inscricoes_abertas",
       "observacao": "Primeiro registro no repositório, curado em 16/12/2026 a partir da descoberta da coleta (DOM/ES de 16/12/2026) e conferido no Edital de Reabertura nº 01/2026. Inscrições reabertas de 15 a 21/12/2026."
+    },
+    {
+      "data": "2026-12-21",
+      "status": "inscricoes_encerradas",
+      "observacao": "Encerramento registrado automaticamente em 22/12/2026 pelo prazo do edital (21/12/2026) já constante do registro. A fonte não foi reconsultada nesta transição: confirmar se não houve prorrogação."
     }
   ],
   "ultima_verificacao": "2026-12-16",
