@@ -24,16 +24,16 @@ das fontes, atualizado sozinho a cada coleta. Veja [Portal web](#portal-web).
 
 | Indicador | Valor |
 | --------- | ----: |
-| Última verificação das fontes | **23/12/2026** |
+| Última verificação das fontes | **24/12/2026** |
 | Oportunidades monitoradas | 98 |
-| Com inscrições abertas | 5 |
+| Com inscrições abertas | 4 |
 | Vagas imediatas em aberto | 11 |
 | Concursos previstos / autorizados | 15 |
-| Registros históricos (encerrados ou em andamento) | 78 |
+| Registros históricos (encerrados ou em andamento) | 79 |
 | Descobertas automáticas pendentes de conferência | 5 |
 | Municípios do ES monitorados | 78 |
 | Municípios com registro curado | 29 |
-| Municípios com ato detectado na janela da coleta | 52 |
+| Municípios com ato detectado na janela da coleta | 50 |
 
 ## Concursos com inscrições abertas
 
@@ -63,7 +63,6 @@ _Nenhum concurso com inscrições abertas na última verificação._
 
 | Órgão | Cargo | Vagas | Inscrições até | Fonte |
 | ----- | ----- | ----: | -------------- | ----- |
-| PMAC | Serviçal I; Trabalhador Braçal I e mais 5 cargos | CR | 23/12/2026 **(encerra em 0 dias)** | [fonte](https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11730/9) |
 | SAAE | Ajudante; Encanador e mais 8 cargos | 11 + CR | 08/01/2027 | [fonte](https://www.saaejn.com.br/transparencia/concursos-e-processos-seletivos/243-processo-seletivo-simplificado-no-003-2026) |
 | SEDU | Coordenador Administrativo, de Secretaria e Financeiro (CASF) | não informado | 02/04/2027 | [fonte](https://classico.selecao.es.gov.br/Arquivo/DownloadArquivo/32217) |
 | SEDU | Coordenador Pedagógico | não informado | 02/04/2027 | [fonte](https://classico.selecao.es.gov.br/Arquivo/DownloadArquivo/32216) |
@@ -77,6 +76,7 @@ encerradas pode seguir em andamento nas etapas seguintes.
 | Órgão | Cargo | Vagas | Situação | Encerrou em | Fonte |
 | ----- | ----- | ----: | -------- | ----------- | ----- |
 | PMA/SEMGE | Diversos cargos das áreas Administrativa, Saúde, Fiscalização, Enge... | CR | Prova realizada | não informado | [fonte](https://idcap.selecao.net.br/informacoes/227/) |
+| PMAC | Serviçal I e mais 6 cargos | CR | Inscrições encerradas | 23/12/2026 | [fonte](https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11730/9) |
 | PMM | Administrador e mais 75 cargos | 157 + CR | Inscrições encerradas | 21/12/2026 | [fonte](https://ps.idesg.org.br/processos_de_selecao/ps.html?detail=58) |
 | PMA | Guarda-Vidas | 35 + CR | Inscrições encerradas | 21/12/2026 | [fonte](https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11735/24) |
 | PMSRC | Agente Comunitário de Saúde (Área 1 - ESF Santa Júlia) e mais 43 cargos | 114 + CR | Inscrições encerradas | 18/12/2026 | [fonte](https://ps.idesg.org.br/relatorio/documento.php?f=docs&t=pdf&n=14122026_01292379437_141153) |
@@ -265,7 +265,7 @@ DOM/AMUNES **não** é lacuna: é o canal da maioria dos municípios do estado.
 
 </details>
 
-_Dados atualizados em 23/12/2026. Os valores são um resumo: consulte sempre o edital oficial antes de se inscrever._
+_Dados atualizados em 24/12/2026. Os valores são um resumo: consulte sempre o edital oficial antes de se inscrever._
 <!-- FIM:TABELAS -->
 
 ## Como os dados estão organizados

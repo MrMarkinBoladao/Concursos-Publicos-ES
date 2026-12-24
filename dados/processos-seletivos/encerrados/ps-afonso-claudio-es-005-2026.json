@@ -107,7 +107,7 @@
     "observacao": "Cronograma (Anexo I): resultado preliminar em 30/12/2026; recurso em 04/01/2027; datas da prova prática divulgadas em 08/01/2027; resultado da prova prática em 25/01/2027; resultado final em 01/02/2027."
   },
   "banca": "não informado",
-  "status": "inscricoes_abertas",
+  "status": "inscricoes_encerradas",
   "regime": "designacao_temporaria",
   "validade": "12 meses a partir da divulgação do resultado final, prorrogável por igual período (item 1.14)",
   "links": {
@@ -146,6 +146,11 @@
       "data": "2026-12-16",
       "status": "inscricoes_abertas",
       "observacao": "Primeiro registro no repositório, curado em 16/12/2026 a partir da descoberta da coleta (DOM/ES de 15/12/2026) e conferido no edital publicado no DOM/ES nº 3.148."
+    },
+    {
+      "data": "2026-12-23",
+      "status": "inscricoes_encerradas",
+      "observacao": "Encerramento registrado automaticamente em 24/12/2026 pelo prazo do edital (23/12/2026) já constante do registro. A fonte não foi reconsultada nesta transição: confirmar se não houve prorrogação."
     }
   ],
   "ultima_verificacao": "2026-12-16",
