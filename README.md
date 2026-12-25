@@ -24,7 +24,7 @@ das fontes, atualizado sozinho a cada coleta. Veja [Portal web](#portal-web).
 
 | Indicador | Valor |
 | --------- | ----: |
-| Última verificação das fontes | **24/12/2026** |
+| Última verificação das fontes | **25/12/2026** |
 | Oportunidades monitoradas | 98 |
 | Com inscrições abertas | 4 |
 | Vagas imediatas em aberto | 11 |
@@ -33,7 +33,7 @@ das fontes, atualizado sozinho a cada coleta. Veja [Portal web](#portal-web).
 | Descobertas automáticas pendentes de conferência | 5 |
 | Municípios do ES monitorados | 78 |
 | Municípios com registro curado | 29 |
-| Municípios com ato detectado na janela da coleta | 50 |
+| Municípios com ato detectado na janela da coleta | 42 |
 
 ## Concursos com inscrições abertas
 
@@ -265,7 +265,7 @@ DOM/AMUNES **não** é lacuna: é o canal da maioria dos municípios do estado.
 
 </details>
 
-_Dados atualizados em 24/12/2026. Os valores são um resumo: consulte sempre o edital oficial antes de se inscrever._
+_Dados atualizados em 25/12/2026. Os valores são um resumo: consulte sempre o edital oficial antes de se inscrever._
 <!-- FIM:TABELAS -->
 
 ## Como os dados estão organizados

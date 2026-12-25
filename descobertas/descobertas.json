@@ -1,10 +1,10 @@
 {
   "descricao": "Achados da coleta automatica. AREA DE QUARENTENA: nao e dado curado. Cada achado traz apenas o que a fonte informou. Promover para dados/ exige conferir o edital na fonte oficial.",
-  "gerado_em": "2026-12-24",
+  "gerado_em": "2026-12-25",
   "janela_dias": 90,
-  "total_achados": 3629,
-  "ja_no_repositorio": 199,
-  "pendentes_de_curadoria": 3430,
+  "total_achados": 3587,
+  "ja_no_repositorio": 198,
+  "pendentes_de_curadoria": 3389,
   "fontes_consultadas": [
     {
       "id": "concursosnobrasil-es",
@@ -12,20 +12,20 @@
       "tipo": "portal_concursos",
       "status": "ok",
       "achados": 13,
-      "consultado_em": "2026-12-24",
-      "ultima_consulta_ok": "2026-12-24"
+      "consultado_em": "2026-12-25",
+      "ultima_consulta_ok": "2026-12-25"
     },
     {
       "id": "ioes-busca-dio",
       "nome": "Busca do IOES - Diario Oficial do Estado (DIO)",
       "tipo": "diario_oficial",
       "status": "ok",
-      "achados": 39,
-      "consultado_em": "2026-12-24",
-      "ultima_consulta_ok": "2026-12-24",
+      "achados": 36,
+      "consultado_em": "2026-12-25",
+      "ultima_consulta_ok": "2026-12-25",
       "truncado": false,
       "limite_achados_atingido": false,
-      "total_relatado": 28,
+      "total_relatado": 27,
       "paginas_truncadas": 0
     },
     {
@@ -33,12 +33,12 @@
       "nome": "Busca do IOES - Diario Oficial dos Municipios (DOM/AMUNES)",
       "tipo": "diario_oficial",
       "status": "ok",
-      "achados": 313,
-      "consultado_em": "2026-12-24",
-      "ultima_consulta_ok": "2026-12-24",
+      "achados": 256,
+      "consultado_em": "2026-12-25",
+      "ultima_consulta_ok": "2026-12-25",
       "truncado": false,
       "limite_achados_atingido": false,
-      "total_relatado": 234,
+      "total_relatado": 201,
       "paginas_truncadas": 0
     },
     {
@@ -47,8 +47,8 @@
       "tipo": "oficial",
       "status": "ok",
       "achados": 265,
-      "consultado_em": "2026-12-24",
-      "ultima_consulta_ok": "2026-12-24"
+      "consultado_em": "2026-12-25",
+      "ultima_consulta_ok": "2026-12-25"
     }
   ],
   "achados": [
@@ -543,7 +543,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-afonso-claudio-es-005-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-16"
     },
     {
@@ -1235,7 +1235,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-fundao-es-semad-002-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -1300,7 +1300,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "concurso-codeg-guarapari-es-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -1332,7 +1332,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "concurso-codeg-guarapari-es-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -2123,7 +2123,7 @@
       "conteudo_truncado": false,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-12"
     },
     {
@@ -2254,7 +2254,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-santa-teresa-es-magisterio-007-008-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-04"
     },
     {
@@ -2352,7 +2352,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-serra-es-sesa-007-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-24"
     },
     {
@@ -2417,7 +2417,7 @@
       "conteudo_truncado": false,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-17"
     },
     {
@@ -2548,7 +2548,7 @@
       "conteudo_truncado": false,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -2580,7 +2580,7 @@
       "conteudo_truncado": false,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -2645,7 +2645,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "concurso-iss-vila-velha-es-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-16"
     },
     {
@@ -3040,7 +3040,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-saae-joao-neiva-es-003-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -3237,7 +3237,7 @@
       "conteudo_truncado": false,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-19"
     },
     {
@@ -3695,44 +3695,6 @@
       "ausente_na_fonte": true
     },
     {
-      "chave": "ioes-dio:ecoporanga:11500-52",
-      "fonte_id": "ioes-busca-dio",
-      "orgao": "Prefeitura de Ecoporanga",
-      "orgao_sigla": "não informado",
-      "titulo": "FABIO MODESTO DE AMORIM FILHO Diretor-Geral do IASES Protocolo 1875591 ERRATA EDITAL N.º 011/2026 CHAMADA PARA POSSE CANDIDATOS NOMEADOS (Protocolo 1865852) Onde lê-se: EDITAL N.0 011/2026 CHAMADA PAR",
-      "esfera": "municipal",
-      "tipo": "concurso_publico",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11500/52",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "26817",
-      "editais_citados": [
-        "44/2023",
-        "24/2024"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Ecoporanga",
-      "municipio_codigo_ibge": 3202108,
-      "municipio_slug": "ecoporanga",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
       "chave": "ioes-dio:governador-lindenberg:11636-77",
       "fonte_id": "ioes-busca-dio",
       "orgao": "Prefeitura de Governador Lindenberg",
@@ -3880,7 +3842,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -3960,45 +3922,6 @@
       "registro_repositorio": null,
       "ultima_deteccao": "2026-11-18",
       "primeira_deteccao": "2026-11-11",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dio:ibatiba:11500-65",
-      "fonte_id": "ioes-busca-dio",
-      "orgao": "Prefeitura de Ibatiba",
-      "orgao_sigla": "não informado",
-      "titulo": "IRACY CARVALHO MACHADO BALTAR FILHA Prefeita Municipal Protocolo 1875243 Nova Venécia DECRETO Nº 22.742, DE 24 DE SETEMBRO DE 2026 PRORROGA O PRAZO PARA POSSE DE CANDIDATA NOMEADA NO CONCURSO PÚBLICO ",
-      "esfera": "municipal",
-      "tipo": "concurso_publico",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11500/65",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "26817",
-      "editais_citados": [
-        "153/2025",
-        "12/2025",
-        "64/2024"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Ibatiba",
-      "municipio_codigo_ibge": 3202454,
-      "municipio_slug": "ibatiba",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
       "ausente_na_fonte": true
     },
     {
@@ -4339,7 +4262,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -4451,7 +4374,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -5141,45 +5064,6 @@
       "ausente_na_fonte": true
     },
     {
-      "chave": "ioes-dio:linhares:11500-65",
-      "fonte_id": "ioes-busca-dio",
-      "orgao": "Prefeitura de Linhares",
-      "orgao_sigla": "não informado",
-      "titulo": "IRACY CARVALHO MACHADO BALTAR FILHA Prefeita Municipal Protocolo 1875243 Nova Venécia DECRETO Nº 22.742, DE 24 DE SETEMBRO DE 2026 PRORROGA O PRAZO PARA POSSE DE CANDIDATA NOMEADA NO CONCURSO PÚBLICO ",
-      "esfera": "municipal",
-      "tipo": "concurso_publico",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11500/65",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "26817",
-      "editais_citados": [
-        "10/2025",
-        "9/2026",
-        "452/2025"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Linhares",
-      "municipio_codigo_ibge": 3203205,
-      "municipio_slug": "linhares",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
       "chave": "ioes-dio:marataizes:11701-67",
       "fonte_id": "ioes-busca-dio",
       "orgao": "Prefeitura de Marataízes",
@@ -5404,7 +5288,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -5765,7 +5649,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -5806,7 +5690,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -5840,7 +5724,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -5874,7 +5758,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -5914,7 +5798,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -5948,7 +5832,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -6734,76 +6618,6 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-10-04",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dio:nova-venecia:11500-66",
-      "fonte_id": "ioes-busca-dio",
-      "orgao": "Prefeitura de Nova Venécia",
-      "orgao_sigla": "não informado",
-      "titulo": "Mário Sérgio Lubiana Prefeito Protocolo 1875307 DECRETO Nº 22.743, DE 24 DE SETEMBRO DE 2026 TORNA SEM EFEITO O DECRETO Nº 22.740, DE 22 DE SETEMBRO DE 2026, QUE NOMEOU CANDIDATO APROVADO NO CONCURSO ",
-      "esfera": "municipal",
-      "tipo": "concurso_publico",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11500/66",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "26817",
-      "editais_citados": [],
-      "conteudo_truncado": false,
-      "municipio": "Nova Venécia",
-      "municipio_codigo_ibge": 3203908,
-      "municipio_slug": "nova-venecia",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dio:nova-venecia:11500-67",
-      "fonte_id": "ioes-busca-dio",
-      "orgao": "Prefeitura de Nova Venécia",
-      "orgao_sigla": "não informado",
-      "titulo": "DECRETO Nº 22.745, DE 24 DE SETEMBRO DE 2026 PRORROGA O PRAZO PARA POSSE DE CANDIDATA NOMEADA NO CONCURSO PÚBLICO EDITAL Nº 001/2023, DO QUADRO GERAL DA PREFEITURA MUNICIPAL.",
-      "esfera": "municipal",
-      "tipo": "concurso_publico",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11500/67",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "26817",
-      "editais_citados": [],
-      "conteudo_truncado": false,
-      "municipio": "Nova Venécia",
-      "municipio_codigo_ibge": 3203908,
-      "municipio_slug": "nova-venecia",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
       "primeira_deteccao": "2026-10-02",
       "ausente_na_fonte": true
     },
@@ -7727,80 +7541,6 @@
       "ausente_na_fonte": true
     },
     {
-      "chave": "ioes-dio:sao-domingos-do-norte:11500-52",
-      "fonte_id": "ioes-busca-dio",
-      "orgao": "Prefeitura de São Domingos do Norte",
-      "orgao_sigla": "não informado",
-      "titulo": "FABIO MODESTO DE AMORIM FILHO Diretor-Geral do IASES Protocolo 1875591 ERRATA EDITAL N.º 011/2026 CHAMADA PARA POSSE CANDIDATOS NOMEADOS (Protocolo 1865852) Onde lê-se: EDITAL N.0 011/2026 CHAMADA PAR",
-      "esfera": "municipal",
-      "tipo": "concurso_publico",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11500/52",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "26817",
-      "editais_citados": [
-        "41/2023"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "São Domingos do Norte",
-      "municipio_codigo_ibge": 3204658,
-      "municipio_slug": "sao-domingos-do-norte",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dio:sao-gabriel-da-palha:11500-67",
-      "fonte_id": "ioes-busca-dio",
-      "orgao": "Prefeitura de São Gabriel da Palha",
-      "orgao_sigla": "não informado",
-      "titulo": "DECRETO Nº 22.745, DE 24 DE SETEMBRO DE 2026 PRORROGA O PRAZO PARA POSSE DE CANDIDATA NOMEADA NO CONCURSO PÚBLICO EDITAL Nº 001/2023, DO QUADRO GERAL DA PREFEITURA MUNICIPAL.",
-      "esfera": "municipal",
-      "tipo": "concurso_publico",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11500/67",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "26817",
-      "editais_citados": [
-        "9/2025"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "São Gabriel da Palha",
-      "municipio_codigo_ibge": 3204708,
-      "municipio_slug": "sao-gabriel-da-palha",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
       "chave": "ioes-dio:sao-mateus:11759-105",
       "fonte_id": "ioes-busca-dio",
       "orgao": "Prefeitura de São Mateus",
@@ -7835,7 +7575,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -8299,7 +8039,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -8333,7 +8073,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -8367,7 +8107,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -8405,7 +8145,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -8439,7 +8179,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -8476,7 +8216,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -8513,7 +8253,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-21"
     },
     {
@@ -8547,7 +8287,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-11-18"
     },
     {
@@ -8581,7 +8321,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-11-18"
     },
     {
@@ -8617,7 +8357,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -8651,7 +8391,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -8685,7 +8425,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -8719,7 +8459,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-07"
     },
     {
@@ -8753,7 +8493,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -8787,7 +8527,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -8821,7 +8561,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -8855,7 +8595,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -8889,7 +8629,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -8925,7 +8665,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -8961,7 +8701,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -8997,7 +8737,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -9033,7 +8773,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -9070,7 +8810,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -9106,7 +8846,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -9146,7 +8886,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -9183,7 +8923,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dio:indeterminado:edital-2205-2026",
@@ -9220,7 +8961,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dio:indeterminado:edital-2230-2026",
@@ -9257,7 +8999,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dio:indeterminado:11737-64",
@@ -22942,374 +22685,6 @@
       "ausente_na_fonte": true
     },
     {
-      "chave": "ioes-dio:indeterminado:11500-21",
-      "fonte_id": "ioes-busca-dio",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "PROCESSOS SELETIVOS EMERGENCIAIS - SESA O SECRETÁRIO DE ESTADO DA SAÚDE, no uso da atribuição legal que lhe foi conferida pela Lei nº 3.043/75, Art. 46, alínea “o”, faz saber que realizará Processos S",
-      "esfera": null,
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11500/21",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "26817",
-      "editais_citados": [],
-      "conteudo_truncado": false,
-      "municipio": "não informado",
-      "municipio_codigo_ibge": null,
-      "municipio_slug": null,
-      "municipio_confianca": null,
-      "municipio_escopo": "indeterminado",
-      "municipio_origem": null,
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dio:vitoria:edital-5-2026",
-      "fonte_id": "ioes-busca-dio",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "PROCESSOS SELETIVOS EMERGENCIAIS - SESA O SECRETÁRIO DE ESTADO DA SAÚDE, no uso da atribuição legal que lhe foi conferida pela Lei nº 3.043/75, Art. 46, alínea “o”, faz saber que realizará Processos S",
-      "esfera": "municipal",
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11500/21",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "26817",
-      "editais_citados": [
-        "6/2026",
-        "7/2026",
-        "8/2026",
-        "125/2026"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Vitória",
-      "municipio_codigo_ibge": 3205309,
-      "municipio_slug": "vitoria",
-      "municipio_confianca": "baixa",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dio:indeterminado:11500-39",
-      "fonte_id": "ioes-busca-dio",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "Secretaria de Estado da Justiça - SEJUS - PORTARIA Nº 1225-S, DE 24 DE SETEMBRO DE 2026 PROCESSO SELETIVO SIMPLIFICADO DE DESIGNAÇÃO TEMPORÁRIA PARA O CARGO DE MONITOR DE RESSOCIALIZAÇÃO PRISIONAL EDI",
-      "esfera": null,
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11500/39",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "26817",
-      "editais_citados": [],
-      "conteudo_truncado": false,
-      "municipio": "não informado",
-      "municipio_codigo_ibge": null,
-      "municipio_slug": null,
-      "municipio_confianca": null,
-      "municipio_escopo": "indeterminado",
-      "municipio_origem": null,
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dio:indeterminado:11500-52",
-      "fonte_id": "ioes-busca-dio",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "FABIO MODESTO DE AMORIM FILHO Diretor-Geral do IASES Protocolo 1875591 ERRATA EDITAL N.º 011/2026 CHAMADA PARA POSSE CANDIDATOS NOMEADOS (Protocolo 1865852) Onde lê-se: EDITAL N.0 011/2026 CHAMADA PAR",
-      "esfera": null,
-      "tipo": "concurso_publico",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11500/52",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "26817",
-      "editais_citados": [],
-      "conteudo_truncado": false,
-      "municipio": "não informado",
-      "municipio_codigo_ibge": null,
-      "municipio_slug": null,
-      "municipio_confianca": null,
-      "municipio_escopo": "indeterminado",
-      "municipio_origem": null,
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dio:cariacica:11500-52",
-      "fonte_id": "ioes-busca-dio",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "FABIO MODESTO DE AMORIM FILHO Diretor-Geral do IASES Protocolo 1875591 ERRATA EDITAL N.º 011/2026 CHAMADA PARA POSSE CANDIDATOS NOMEADOS (Protocolo 1865852) Onde lê-se: EDITAL N.0 011/2026 CHAMADA PAR",
-      "esfera": "municipal",
-      "tipo": "concurso_publico",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11500/52",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "26817",
-      "editais_citados": [
-        "49/2026",
-        "9/2026"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Cariacica",
-      "municipio_codigo_ibge": 3201308,
-      "municipio_slug": "cariacica",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dio:boa-esperanca:11500-52",
-      "fonte_id": "ioes-busca-dio",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "FABIO MODESTO DE AMORIM FILHO Diretor-Geral do IASES Protocolo 1875591 ERRATA EDITAL N.º 011/2026 CHAMADA PARA POSSE CANDIDATOS NOMEADOS (Protocolo 1865852) Onde lê-se: EDITAL N.0 011/2026 CHAMADA PAR",
-      "esfera": "municipal",
-      "tipo": "concurso_publico",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11500/52",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "26817",
-      "editais_citados": [
-        "41/2023"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Boa Esperança",
-      "municipio_codigo_ibge": 3201001,
-      "municipio_slug": "boa-esperanca",
-      "municipio_confianca": "baixa",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dio:indeterminado:11500-65",
-      "fonte_id": "ioes-busca-dio",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "IRACY CARVALHO MACHADO BALTAR FILHA Prefeita Municipal Protocolo 1875243 Nova Venécia DECRETO Nº 22.742, DE 24 DE SETEMBRO DE 2026 PRORROGA O PRAZO PARA POSSE DE CANDIDATA NOMEADA NO CONCURSO PÚBLICO ",
-      "esfera": null,
-      "tipo": "concurso_publico",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11500/65",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "26817",
-      "editais_citados": [
-        "292/2026"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "não informado",
-      "municipio_codigo_ibge": null,
-      "municipio_slug": null,
-      "municipio_confianca": null,
-      "municipio_escopo": "indeterminado",
-      "municipio_origem": null,
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dio:montanha:11500-65",
-      "fonte_id": "ioes-busca-dio",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "IRACY CARVALHO MACHADO BALTAR FILHA Prefeita Municipal Protocolo 1875243 Nova Venécia DECRETO Nº 22.742, DE 24 DE SETEMBRO DE 2026 PRORROGA O PRAZO PARA POSSE DE CANDIDATA NOMEADA NO CONCURSO PÚBLICO ",
-      "esfera": "municipal",
-      "tipo": "concurso_publico",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11500/65",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "26817",
-      "editais_citados": [],
-      "conteudo_truncado": false,
-      "municipio": "Montanha",
-      "municipio_codigo_ibge": 3203502,
-      "municipio_slug": "montanha",
-      "municipio_confianca": "baixa",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dio:sao-mateus:11500-67",
-      "fonte_id": "ioes-busca-dio",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "DECRETO Nº 22.745, DE 24 DE SETEMBRO DE 2026 PRORROGA O PRAZO PARA POSSE DE CANDIDATA NOMEADA NO CONCURSO PÚBLICO EDITAL Nº 001/2023, DO QUADRO GERAL DA PREFEITURA MUNICIPAL.",
-      "esfera": "municipal",
-      "tipo": "concurso_publico",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11500/67",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "26817",
-      "editais_citados": [],
-      "conteudo_truncado": false,
-      "municipio": "São Mateus",
-      "municipio_codigo_ibge": 3204906,
-      "municipio_slug": "sao-mateus",
-      "municipio_confianca": "baixa",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dio:colatina:11500-67",
-      "fonte_id": "ioes-busca-dio",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "DECRETO Nº 22.745, DE 24 DE SETEMBRO DE 2026 PRORROGA O PRAZO PARA POSSE DE CANDIDATA NOMEADA NO CONCURSO PÚBLICO EDITAL Nº 001/2023, DO QUADRO GERAL DA PREFEITURA MUNICIPAL.",
-      "esfera": "municipal",
-      "tipo": "concurso_publico",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/portal/edicoes/download/11500/67",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "26817",
-      "editais_citados": [
-        "122/2026",
-        "34/2026",
-        "452/2026",
-        "453/2026",
-        "454/2026"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Colatina",
-      "municipio_codigo_ibge": 3201506,
-      "municipio_slug": "colatina",
-      "municipio_confianca": "baixa",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
       "chave": "ioes-dom:indeterminado:11621-313",
       "fonte_id": "ioes-busca-dom",
       "orgao": "Agencia Reguladora Intermunicipal de Saneamento Basico do ES",
@@ -23376,7 +22751,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:aracruz:11645-274",
@@ -23679,7 +23055,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -23718,7 +23094,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -23757,7 +23133,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:indeterminado:edital-1-2027",
@@ -24276,7 +23653,7 @@
       "status_estimado": null,
       "no_repositorio": true,
       "registro_repositorio": "ps-afonso-claudio-es-005-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -24310,7 +23687,7 @@
       "status_estimado": null,
       "no_repositorio": true,
       "registro_repositorio": "ps-afonso-claudio-es-005-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-15"
     },
     {
@@ -24344,7 +23721,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -24378,7 +23755,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -24412,7 +23789,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -24446,7 +23823,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -24480,7 +23857,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -24514,7 +23891,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -24548,7 +23925,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -24582,7 +23959,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -24616,7 +23993,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -24650,7 +24027,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -24687,7 +24064,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -24721,7 +24098,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -25571,7 +24948,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:alegre:edital-8-2026",
@@ -25608,7 +24986,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:alegre:edital-7-2026",
@@ -26022,7 +25401,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-10-26"
+      "primeira_deteccao": "2026-10-26",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:alfredo-chaves:11721-15",
@@ -26621,7 +26001,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:alto-rio-novo:edital-2-2026",
@@ -27152,7 +26533,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -27858,7 +27239,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -27897,7 +27278,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-14"
     },
     {
@@ -27934,7 +27315,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -27970,7 +27351,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -28012,7 +27393,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-11-05"
     },
     {
@@ -28052,7 +27433,7 @@
       "status_estimado": null,
       "no_repositorio": true,
       "registro_repositorio": "concurso-aracruz-es-semge-001-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -28088,7 +27469,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -28126,7 +27507,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-11-12"
     },
     {
@@ -28165,7 +27546,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -28207,7 +27588,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:aracruz:edital-5-2023",
@@ -28248,7 +27630,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-10-09"
+      "primeira_deteccao": "2026-10-09",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:aracruz:edital-2-2025",
@@ -28287,7 +27670,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-10-06"
+      "primeira_deteccao": "2026-10-06",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:aracruz:edital-1-2026",
@@ -28327,7 +27711,8 @@
       "no_repositorio": true,
       "registro_repositorio": "concurso-aracruz-es-semge-001-2026",
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-10-16"
+      "primeira_deteccao": "2026-10-16",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:aracruz:11735-24",
@@ -31380,7 +30765,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -31538,7 +30923,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -31575,7 +30960,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-11-30"
     },
     {
@@ -32174,7 +31559,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -32417,7 +31802,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -32453,7 +31838,7 @@
       "status_estimado": null,
       "no_repositorio": true,
       "registro_repositorio": "ps-castelo-es-pmc-06-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-08"
     },
     {
@@ -32490,7 +31875,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -32524,7 +31909,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-08"
     },
     {
@@ -32562,7 +31947,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -32596,7 +31981,7 @@
       "status_estimado": null,
       "no_repositorio": true,
       "registro_repositorio": "ps-castelo-es-pmc-07-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -32631,7 +32016,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:castelo:edital-1-2025",
@@ -32667,7 +32053,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-10-02"
+      "primeira_deteccao": "2026-10-02",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:castelo:11740-90",
@@ -32703,7 +32090,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:castelo:11735-63",
@@ -39589,7 +38977,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -39785,7 +39173,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:domingos-martins:edital-6-2026",
@@ -43554,7 +42943,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-19"
     },
     {
@@ -43592,7 +42981,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -43928,7 +43317,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -44451,7 +43840,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -46391,7 +45780,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-06"
     },
     {
@@ -46428,7 +45817,7 @@
       "status_estimado": null,
       "no_repositorio": true,
       "registro_repositorio": "ps-guarapari-es-semic-002-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-07"
     },
     {
@@ -46466,7 +45855,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -46504,7 +45893,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -46538,7 +45927,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -46576,7 +45965,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -46613,7 +46002,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -46647,7 +46036,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -46684,7 +46073,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -46718,7 +46107,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -46752,7 +46141,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-23"
     },
     {
@@ -46786,7 +46175,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-11-19"
     },
     {
@@ -46821,7 +46210,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:guarapari:11735-131",
@@ -48911,7 +48301,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -48949,7 +48339,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -48990,7 +48380,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -49027,7 +48417,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -49066,7 +48456,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -49102,7 +48492,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -49140,7 +48530,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -49177,7 +48567,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:guacui:edital-2-2026",
@@ -49494,7 +48885,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -50056,44 +49447,6 @@
       "ausente_na_fonte": true
     },
     {
-      "chave": "ioes-dom:ibiracu:11503-141",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "Prefeitura de Ibiraçu",
-      "orgao_sigla": "não informado",
-      "titulo": "33904700000 OBRIGAÇÕES TRIBUTARIAS E CONTRIBUTIVAS 150000009999AAAA 040001.0412900022.130 MANUTENÇÃO DOS SERVIÇOS DE ADMINISTRAÇÃO TRIBUTÁRIA 33904900000 AUXILIO-TRANSPORTE 150000009999AAAA 0000165 04",
-      "esfera": "municipal",
-      "tipo": "concurso_publico",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/141",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [
-        "6966/2026",
-        "8/2026"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Ibiraçu",
-      "municipio_codigo_ibge": 3202504,
-      "municipio_slug": "ibiracu",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
       "chave": "ioes-dom:ibitirama:11583-227",
       "fonte_id": "ioes-busca-dom",
       "orgao": "Prefeitura de Ibitirama",
@@ -50159,7 +49512,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -51247,7 +50600,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -51281,7 +50634,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -51315,7 +50668,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -51349,7 +50702,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -51383,7 +50736,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -51417,7 +50770,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -51451,7 +50804,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -52276,7 +51629,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -52312,7 +51665,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-04"
     },
     {
@@ -52356,7 +51709,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -52390,7 +51743,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -52426,7 +51779,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -52460,7 +51813,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -52494,7 +51847,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -53573,119 +52926,6 @@
       "ausente_na_fonte": true
     },
     {
-      "chave": "ioes-dom:itarana:11503-177",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "Prefeitura de Itarana",
-      "orgao_sigla": "não informado",
-      "titulo": "VANDER PATRICIO Prefeito do Município de Itarana/ES Protocolo 1875407 Edital EDITAL PMI Nº 001/2026 - PROCESSO SELETIVO SIMPLIFICADO CARGO: MOTORISTA CONVOCAÇÃO PARA A ETAPA II - PROVA PRÁTICA DE DIRE",
-      "esfera": "municipal",
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/177",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [
-        "8/2023",
-        "2/2025"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Itarana",
-      "municipio_codigo_ibge": 3202900,
-      "municipio_slug": "itarana",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dom:itarana:11503-178",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "Prefeitura de Itarana",
-      "orgao_sigla": "não informado",
-      "titulo": "LUSSANDRA MARQUEZ MENEGHEL Presidente da Comissão Especial de Processo Seletivo Simplificado Portaria nº 350/2026 VANDER PATRÍCIO Prefeito Municipal de Itarana/ES Protocolo 1875226 Termos EXTRATO DE J",
-      "esfera": "municipal",
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/178",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [
-        "17/2026",
-        "3949/2026"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Itarana",
-      "municipio_codigo_ibge": 3202900,
-      "municipio_slug": "itarana",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dom:itarana:11503-195",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "Prefeitura de Itarana",
-      "orgao_sigla": "não informado",
-      "titulo": "SELETIVO SIMPLIFICADO - EDITAL N° 002/2026 A Comissão do Processo Seletivo Simplificado Nº 002/2026 - SEMSA, nomeada pela Portaria nº 15.064 de 26 de maio de 2026, torna Público a CONVOCAÇÃO Nº 03, do",
-      "esfera": "municipal",
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/195",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [
-        "9/2026"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Itarana",
-      "municipio_codigo_ibge": 3202900,
-      "municipio_slug": "itarana",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": true,
-      "registro_repositorio": "ps-itarana-es-servicos-gerais-002-2026",
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
       "chave": "ioes-dom:jaguare:11762-344",
       "fonte_id": "ioes-busca-dom",
       "orgao": "Prefeitura de Jaguaré",
@@ -53720,7 +52960,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -54714,7 +53954,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-20"
     },
     {
@@ -54752,7 +53992,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -54791,7 +54031,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -56808,7 +56048,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -56842,7 +56082,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -57370,45 +56610,6 @@
       "ausente_na_fonte": true
     },
     {
-      "chave": "ioes-dom:laranja-da-terra:edital-2-2025",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "Prefeitura de Laranja da Terra",
-      "orgao_sigla": "não informado",
-      "titulo": "SELETIVO SIMPLIFICADO - EDITAL N° 002/2026 A Comissão do Processo Seletivo Simplificado Nº 002/2026 - SEMSA, nomeada pela Portaria nº 15.064 de 26 de maio de 2026, torna Público a CONVOCAÇÃO Nº 03, do",
-      "esfera": "municipal",
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/195",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [
-        "509/2025",
-        "863/2026",
-        "78/2026"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Laranja da Terra",
-      "municipio_codigo_ibge": 3203163,
-      "municipio_slug": "laranja-da-terra",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
       "chave": "ioes-dom:linhares:11740-143",
       "fonte_id": "ioes-busca-dom",
       "orgao": "Prefeitura de Linhares",
@@ -57443,7 +56644,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:linhares:11735-126",
@@ -58414,7 +57616,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:marilandia:11630-160",
@@ -60131,7 +59334,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -60171,7 +59374,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -60205,7 +59408,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -60245,7 +59448,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -60279,7 +59482,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -61080,41 +60283,6 @@
       "ausente_na_fonte": true
     },
     {
-      "chave": "ioes-dom:nova-venecia:11503-244",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "Prefeitura de Nova Venécia",
-      "orgao_sigla": "não informado",
-      "titulo": "DOM/ES - Edição Nº3.095 244 sexta-feira, 25 de Setembro de 2026 DECRETO Nº 22.745, DE 24 DE SETEMBRO DE 2026 PRORROGA O PRAZO PARA POSSE DE CANDIDATA NOMEADA NO CONCURSO PÚBLICO EDITAL Nº 001/2023, DO",
-      "esfera": "municipal",
-      "tipo": "concurso_publico",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/244",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [],
-      "conteudo_truncado": false,
-      "municipio": "Nova Venécia",
-      "municipio_codigo_ibge": 3203908,
-      "municipio_slug": "nova-venecia",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
       "chave": "ioes-dom:pancas:edital-143-2024",
       "fonte_id": "ioes-busca-dom",
       "orgao": "Prefeitura de Pancas",
@@ -61155,7 +60323,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -61540,7 +60708,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -63292,7 +62460,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -63331,7 +62499,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -63974,7 +63142,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-11-05"
     },
     {
@@ -64011,7 +63179,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-11-18"
     },
     {
@@ -64045,7 +63213,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -64086,7 +63254,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -64667,7 +63835,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:rio-novo-do-sul:11540-98",
@@ -64774,7 +63943,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -64808,7 +63977,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -64849,7 +64018,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -64886,7 +64055,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-17"
     },
     {
@@ -65816,7 +64985,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -65852,7 +65021,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-07"
     },
     {
@@ -65886,7 +65055,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-11-03"
     },
     {
@@ -65923,7 +65092,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-11-16"
     },
     {
@@ -65961,7 +65130,7 @@
       "status_estimado": null,
       "no_repositorio": true,
       "registro_repositorio": "concurso-santa-maria-jetiba-es-guarda-municipal-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -65999,7 +65168,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:santa-maria-de-jetiba:edital-12-2026",
@@ -66036,7 +65206,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-11-24"
+      "primeira_deteccao": "2026-11-24",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:santa-maria-de-jetiba:11735-263",
@@ -69326,7 +68497,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -69360,7 +68531,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-11-04"
     },
     {
@@ -69396,7 +68567,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -69432,7 +68603,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -69469,7 +68640,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -69505,7 +68676,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -69539,7 +68710,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-03"
     },
     {
@@ -69576,7 +68747,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -69613,7 +68784,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -69650,7 +68821,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -69686,7 +68857,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -69723,7 +68894,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -69759,7 +68930,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -69797,7 +68968,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:santa-teresa:11735-243",
@@ -74704,46 +73876,6 @@
       "ausente_na_fonte": true
     },
     {
-      "chave": "ioes-dom:santa-teresa:edital-138-2026",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "Prefeitura de Santa Teresa",
-      "orgao_sigla": "não informado",
-      "titulo": "MARIA MARGARETH PITOL SUBSECRETÁRIA MUNICIPAL DE RECURSOS HUMANOS PORTARIA/SMAR/SUB.RH/Nº 138/2026 Elaborada pela Comissão de Avaliação de Processo Seletivo Simplificado, nomeada pela Portaria/ SEGOV/",
-      "esfera": "municipal",
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/266",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [
-        "374/2025",
-        "6730/2026",
-        "398/2026",
-        "5/2026"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Santa Teresa",
-      "municipio_codigo_ibge": 3204609,
-      "municipio_slug": "santa-teresa",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
       "chave": "ioes-dom:serra:edital-3-2026",
       "fonte_id": "ioes-busca-dom",
       "orgao": "Prefeitura de Serra",
@@ -74811,7 +73943,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -74849,7 +73981,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -75042,7 +74174,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -75078,7 +74210,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -75458,7 +74590,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -75496,7 +74628,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -75535,7 +74667,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:sao-gabriel-da-palha:edital-435-2026",
@@ -78435,119 +77568,6 @@
       "ausente_na_fonte": true
     },
     {
-      "chave": "ioes-dom:sao-gabriel-da-palha:edital-241-2026",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "Prefeitura de São Gabriel da Palha",
-      "orgao_sigla": "não informado",
-      "titulo": "DOM/ES - Edição Nº3.095 324 EDITAL DE CONVOCAÇÃO PARA CONTRATAÇÃO TEMPORÁRIA N.º 241/2026 A SECRETARIA MUNICIPAL DE EDUCAÇÃO DO MUNICÍPIO DE SÃO GABRIEL DA PALHA, do Estado do Espírito Santo, no uso d",
-      "esfera": "municipal",
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/324",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [
-        "3/2026",
-        "6024/2026"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "São Gabriel da Palha",
-      "municipio_codigo_ibge": 3204708,
-      "municipio_slug": "sao-gabriel-da-palha",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dom:sao-gabriel-da-palha:edital-242-2026",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "Prefeitura de São Gabriel da Palha",
-      "orgao_sigla": "não informado",
-      "titulo": "DOM/ES - Edição Nº3.095 324 EDITAL DE CONVOCAÇÃO PARA CONTRATAÇÃO TEMPORÁRIA N.º 241/2026 A SECRETARIA MUNICIPAL DE EDUCAÇÃO DO MUNICÍPIO DE SÃO GABRIEL DA PALHA, do Estado do Espírito Santo, no uso d",
-      "esfera": "municipal",
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/324",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [
-        "2/2025",
-        "5019/2025"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "São Gabriel da Palha",
-      "municipio_codigo_ibge": 3204708,
-      "municipio_slug": "sao-gabriel-da-palha",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dom:sao-gabriel-da-palha:11503-325",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "Prefeitura de São Gabriel da Palha",
-      "orgao_sigla": "não informado",
-      "titulo": "DOM/ES - Edição Nº3.095 325 sexta-feira, 25 de Setembro de 2026 R E S O L V E: Art. 1.º - CONVOCAR os candidatos classificados no Processo Seletivo nº 02/2025, conforme relação constante no Anexo Únic",
-      "esfera": "municipal",
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/325",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [
-        "9/2025"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "São Gabriel da Palha",
-      "municipio_codigo_ibge": 3204708,
-      "municipio_slug": "sao-gabriel-da-palha",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
       "chave": "ioes-dom:sao-jose-do-calcado:11762-689",
       "fonte_id": "ioes-busca-dom",
       "orgao": "Prefeitura de São José do Calçado",
@@ -78590,7 +77610,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -79381,7 +78401,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -79420,7 +78440,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:sao-roque-do-canaa:edital-3-2026",
@@ -80590,7 +79611,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-19"
     },
     {
@@ -80861,7 +79882,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-16"
     },
     {
@@ -80898,7 +79919,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -80932,7 +79953,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -80966,7 +79987,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -81002,7 +80023,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -81038,7 +80059,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-11"
     },
     {
@@ -81074,7 +80095,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -81110,7 +80131,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -81146,7 +80167,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -81182,7 +80203,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -81219,7 +80240,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -81255,7 +80276,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -81291,7 +80312,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -81327,7 +80348,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -81363,7 +80384,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -81399,7 +80420,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -81436,7 +80457,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -81472,7 +80493,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -81510,7 +80531,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-11"
+      "primeira_deteccao": "2026-12-11",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:viana:11735-302",
@@ -83998,7 +83020,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -86276,7 +85298,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -86310,7 +85332,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -86351,7 +85373,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -86386,7 +85408,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:aracruz:11711-358",
@@ -87510,90 +86533,6 @@
       "ausente_na_fonte": true
     },
     {
-      "chave": "ioes-dom:aracruz:11503-378",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "Servico Autonomo de Agua e Esgoto de Aracruz",
-      "orgao_sigla": "não informado",
-      "titulo": "ID: 2026.009E0100001.16.0001 Amadeu Zonzini Wetler Diretor Geral do SAAE Protocolo 1875486 Serviço Autônomo de Água e Esgoto de Ibiraçu Edital PROCESSO SELETIVO SIMPLIFICADO EDITAL Nº 05/2026 O SERVIÇ",
-      "esfera": "municipal",
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/378",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [
-        "46/2026",
-        "49/2026",
-        "9/2026",
-        "12/2026"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Aracruz",
-      "municipio_codigo_ibge": 3200607,
-      "municipio_slug": "aracruz",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "orgao_vinculado",
-      "orgao_vinculado_id": "saae-aracruz",
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dom:aracruz:11503-379",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "Servico Autonomo de Agua e Esgoto de Aracruz",
-      "orgao_sigla": "não informado",
-      "titulo": "Comissão Realizadora do Processo Seletivo Alexsandro da Cruz Lacerda Amanda Tresceno Freitas Brener dos Santos Ferreira Aloir Piol Diretor Executivo e Esgoto de Linhares, Estado do Espírito Santo, nom",
-      "esfera": "municipal",
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/379",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [
-        "283/2026",
-        "9/2026",
-        "21/2025",
-        "1/2025",
-        "1431/2026",
-        "10/2026",
-        "386/2025",
-        "11/2025"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Aracruz",
-      "municipio_codigo_ibge": 3200607,
-      "municipio_slug": "aracruz",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "orgao_vinculado",
-      "orgao_vinculado_id": "saae-aracruz",
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
       "chave": "ioes-dom:indeterminado:11762-15",
       "fonte_id": "ioes-busca-dom",
       "orgao": "não informado",
@@ -87628,7 +86567,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -87662,7 +86601,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -87698,7 +86637,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -87732,7 +86671,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -87766,7 +86705,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -87802,7 +86741,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -87838,7 +86777,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -87874,7 +86813,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -87908,7 +86847,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-15"
     },
     {
@@ -87942,7 +86881,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -87976,7 +86915,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -88012,7 +86951,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -88048,7 +86987,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -88082,7 +87021,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -88119,7 +87058,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-11-10"
     },
     {
@@ -88156,7 +87095,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-16"
     },
     {
@@ -88190,7 +87129,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -88224,7 +87163,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -88258,7 +87197,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -88294,7 +87233,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -88330,7 +87269,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -88364,7 +87303,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -88401,7 +87340,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -88439,7 +87378,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -88476,7 +87415,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -88512,7 +87451,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -88560,7 +87499,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -88594,7 +87533,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -88628,7 +87567,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -88662,7 +87601,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -88696,7 +87635,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-23"
     },
     {
@@ -88730,7 +87669,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -88764,7 +87703,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -88798,7 +87737,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -88832,7 +87771,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -88869,7 +87808,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-11-13"
     },
     {
@@ -88907,7 +87846,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -88941,7 +87880,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-11-13"
     },
     {
@@ -88975,7 +87914,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -89009,7 +87948,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-02"
     },
     {
@@ -89043,7 +87982,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -89080,7 +88019,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -89116,7 +88055,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -89150,7 +88089,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -89184,7 +88123,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -89218,7 +88157,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -89255,7 +88194,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-06"
     },
     {
@@ -89292,7 +88231,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -89329,7 +88268,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -89365,7 +88304,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -89399,7 +88338,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -89433,7 +88372,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -89474,7 +88413,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-22"
     },
     {
@@ -89510,7 +88449,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-03"
     },
     {
@@ -89544,7 +88483,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -89578,7 +88517,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -89614,7 +88553,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-11-24"
     },
     {
@@ -89648,7 +88587,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -89685,7 +88624,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -89719,7 +88658,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -89755,7 +88694,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -89801,7 +88740,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -89839,7 +88778,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -89873,7 +88812,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -89907,7 +88846,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -89944,7 +88883,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -89978,7 +88917,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90014,7 +88953,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90048,7 +88987,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90084,7 +89023,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90118,7 +89057,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90152,7 +89091,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90186,7 +89125,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90220,7 +89159,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90254,7 +89193,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90288,7 +89227,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90327,7 +89266,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90361,7 +89300,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90398,7 +89337,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90432,7 +89371,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90468,7 +89407,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90504,7 +89443,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90538,7 +89477,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90572,7 +89511,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90609,7 +89548,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90643,7 +89582,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90679,7 +89618,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-26"
     },
     {
@@ -90713,7 +89652,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90749,7 +89688,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90785,7 +89724,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90821,7 +89760,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90855,7 +89794,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90889,7 +89828,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-21"
     },
     {
@@ -90928,7 +89867,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -90962,7 +89901,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -91000,7 +89939,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -91034,7 +89973,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -91068,7 +90007,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -91102,7 +90041,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -91136,7 +90075,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -91177,7 +90116,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -91211,7 +90150,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -91245,7 +90184,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -91281,7 +90220,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -91317,7 +90256,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -91351,7 +90290,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -91385,7 +90324,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -91419,7 +90358,7 @@
       "status_estimado": null,
       "no_repositorio": false,
       "registro_repositorio": null,
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-12-18"
     },
     {
@@ -91454,7 +90393,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-16"
+      "primeira_deteccao": "2026-12-16",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:alfredo-chaves:11740-16",
@@ -91488,7 +90428,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:alfredo-chaves:11740-18",
@@ -91522,7 +90463,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:aracruz:11740-62",
@@ -91559,7 +90501,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:castelo:11740-91",
@@ -91595,7 +90538,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:marechal-floriano:11740-119",
@@ -91634,7 +90578,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:ecoporanga:11740-119",
@@ -91668,7 +90613,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:indeterminado:11740-119",
@@ -91702,7 +90648,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:governador-lindenberg:11740-143",
@@ -91739,7 +90686,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:guacui:11740-148",
@@ -91775,7 +90723,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:guacui:edital-69-2026",
@@ -91811,7 +90760,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:guacui:11740-149",
@@ -91845,7 +90795,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:viana:11740-149",
@@ -91879,7 +90830,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:indeterminado:11740-189",
@@ -91916,7 +90868,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:montanha:11740-189",
@@ -91950,7 +90903,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:santa-teresa:11740-209",
@@ -91986,7 +90940,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:sao-domingos-do-norte:11740-259",
@@ -92020,7 +90975,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:indeterminado:11740-260",
@@ -92054,7 +91010,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:sao-gabriel-da-palha:11740-266",
@@ -92088,7 +91045,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:sao-gabriel-da-palha:edital-279-2026",
@@ -92125,7 +91083,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:nova-venecia:11740-267",
@@ -92159,7 +91118,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:indeterminado:11740-338",
@@ -92193,7 +91153,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:indeterminado:edital-38-2024",
@@ -92229,7 +91190,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:mantenopolis:11740-354",
@@ -92268,7 +91230,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:marilandia:edital-1-2026",
@@ -92305,7 +91268,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-11-10"
+      "primeira_deteccao": "2026-11-10",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:sao-gabriel-da-palha:11740-368",
@@ -92341,7 +91305,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:anchieta:11740-368",
@@ -92377,7 +91342,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:viana:edital-1-2026",
@@ -92411,7 +91377,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-10-02"
+      "primeira_deteccao": "2026-10-02",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:ponto-belo:11740-447",
@@ -92447,7 +91414,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:santa-leopoldina:11740-447",
@@ -92481,7 +91449,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:ponto-belo:edital-27-2026",
@@ -92519,7 +91488,8 @@
       "no_repositorio": false,
       "registro_repositorio": null,
       "ultima_deteccao": "2026-12-24",
-      "primeira_deteccao": "2026-12-17"
+      "primeira_deteccao": "2026-12-17",
+      "ausente_na_fonte": true
     },
     {
       "chave": "ioes-dom:castelo:11735-77",
@@ -133462,494 +132432,6 @@
       "ausente_na_fonte": true
     },
     {
-      "chave": "ioes-dom:laranja-da-terra:11503-195",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "SELETIVO SIMPLIFICADO - EDITAL N° 002/2026 A Comissão do Processo Seletivo Simplificado Nº 002/2026 - SEMSA, nomeada pela Portaria nº 15.064 de 26 de maio de 2026, torna Público a CONVOCAÇÃO Nº 03, do",
-      "esfera": "municipal",
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/195",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [
-        "2/2026"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Laranja da Terra",
-      "municipio_codigo_ibge": 3203163,
-      "municipio_slug": "laranja-da-terra",
-      "municipio_confianca": "baixa",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dom:joao-neiva:11503-195",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "SELETIVO SIMPLIFICADO - EDITAL N° 002/2026 A Comissão do Processo Seletivo Simplificado Nº 002/2026 - SEMSA, nomeada pela Portaria nº 15.064 de 26 de maio de 2026, torna Público a CONVOCAÇÃO Nº 03, do",
-      "esfera": "municipal",
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/195",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [
-        "2/2026"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "João Neiva",
-      "municipio_codigo_ibge": 3203130,
-      "municipio_slug": "joao-neiva",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dom:colatina:edital-1-2023",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "DOM/ES - Edição Nº3.095 244 sexta-feira, 25 de Setembro de 2026 DECRETO Nº 22.745, DE 24 DE SETEMBRO DE 2026 PRORROGA O PRAZO PARA POSSE DE CANDIDATA NOMEADA NO CONCURSO PÚBLICO EDITAL Nº 001/2023, DO",
-      "esfera": "municipal",
-      "tipo": "concurso_publico",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/244",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [
-        "9/2026",
-        "9/2027"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Colatina",
-      "municipio_codigo_ibge": 3201506,
-      "municipio_slug": "colatina",
-      "municipio_confianca": "baixa",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dom:pedro-canario:11503-244",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "DOM/ES - Edição Nº3.095 244 sexta-feira, 25 de Setembro de 2026 DECRETO Nº 22.745, DE 24 DE SETEMBRO DE 2026 PRORROGA O PRAZO PARA POSSE DE CANDIDATA NOMEADA NO CONCURSO PÚBLICO EDITAL Nº 001/2023, DO",
-      "esfera": "municipal",
-      "tipo": "concurso_publico",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/244",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [
-        "526/2026",
-        "1237/2026"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Pedro Canário",
-      "municipio_codigo_ibge": 3204054,
-      "municipio_slug": "pedro-canario",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dom:viana:edital-138-2026",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "MARIA MARGARETH PITOL SUBSECRETÁRIA MUNICIPAL DE RECURSOS HUMANOS PORTARIA/SMAR/SUB.RH/Nº 138/2026 Elaborada pela Comissão de Avaliação de Processo Seletivo Simplificado, nomeada pela Portaria/ SEGOV/",
-      "esfera": "municipal",
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/266",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [
-        "374/2025",
-        "6730/2026",
-        "398/2026",
-        "5/2026"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Viana",
-      "municipio_codigo_ibge": 3205101,
-      "municipio_slug": "viana",
-      "municipio_confianca": "baixa",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dom:indeterminado:11503-319",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "DAS DISPOSIÇÕES FINAIS 13.1 - Nenhum candidato poderá alegar desconhecimento das normas contidas neste Edital. 13.2 - Este Processo Seletivo, terá validade de 12(doze) meses, podendo ser prorrogado po",
-      "esfera": null,
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/319",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [],
-      "conteudo_truncado": false,
-      "municipio": "não informado",
-      "municipio_codigo_ibge": null,
-      "municipio_slug": null,
-      "municipio_confianca": null,
-      "municipio_escopo": "indeterminado",
-      "municipio_origem": null,
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dom:indeterminado:11503-325",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "DOM/ES - Edição Nº3.095 325 sexta-feira, 25 de Setembro de 2026 R E S O L V E: Art. 1.º - CONVOCAR os candidatos classificados no Processo Seletivo nº 02/2025, conforme relação constante no Anexo Únic",
-      "esfera": null,
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/325",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [
-        "48/2026"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "não informado",
-      "municipio_codigo_ibge": null,
-      "municipio_slug": null,
-      "municipio_confianca": null,
-      "municipio_escopo": "indeterminado",
-      "municipio_origem": null,
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dom:viana:11503-333",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "WANDERSON CAMPOREZ COCO Presidente do Conselho Municipal de Segurança Pública de Viana - COMSEV Protocolo 1875484 Convocação 29ª CHAMADA EDITAL DE PROCESSO SELETIVO E CADASTRO DE RESERVA SIMPLIFICADO ",
-      "esfera": "municipal",
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/333",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [],
-      "conteudo_truncado": false,
-      "municipio": "Viana",
-      "municipio_codigo_ibge": 3205101,
-      "municipio_slug": "viana",
-      "municipio_confianca": "baixa",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dom:indeterminado:11503-356",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "DOM/ES - Edição Nº3.095 356 Constituição, a legislação municipal, o concurso público, a motivação, a segregação de funções e as competências da Mesa. Art. 75. A organização administrativa da Câmara, a",
-      "esfera": null,
-      "tipo": "concurso_publico",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/356",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [],
-      "conteudo_truncado": false,
-      "municipio": "não informado",
-      "municipio_codigo_ibge": null,
-      "municipio_slug": null,
-      "municipio_confianca": null,
-      "municipio_escopo": "indeterminado",
-      "municipio_origem": null,
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dom:santa-teresa:11503-378",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "ID: 2026.009E0100001.16.0001 Amadeu Zonzini Wetler Diretor Geral do SAAE Protocolo 1875486 Serviço Autônomo de Água e Esgoto de Ibiraçu Edital PROCESSO SELETIVO SIMPLIFICADO EDITAL Nº 05/2026 O SERVIÇ",
-      "esfera": "municipal",
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/378",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [
-        "73/2026"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Santa Teresa",
-      "municipio_codigo_ibge": 3204609,
-      "municipio_slug": "santa-teresa",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dom:ibiracu:edital-21-2025",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "Comissão Realizadora do Processo Seletivo Alexsandro da Cruz Lacerda Amanda Tresceno Freitas Brener dos Santos Ferreira Aloir Piol Diretor Executivo e Esgoto de Linhares, Estado do Espírito Santo, nom",
-      "esfera": "municipal",
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/379",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [
-        "1/2025",
-        "1425/2026",
-        "9/2026",
-        "10/2026"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Ibiraçu",
-      "municipio_codigo_ibge": 3202504,
-      "municipio_slug": "ibiracu",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dom:indeterminado:11503-379",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "Comissão Realizadora do Processo Seletivo Alexsandro da Cruz Lacerda Amanda Tresceno Freitas Brener dos Santos Ferreira Aloir Piol Diretor Executivo e Esgoto de Linhares, Estado do Espírito Santo, nom",
-      "esfera": null,
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/379",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [],
-      "conteudo_truncado": false,
-      "municipio": "não informado",
-      "municipio_codigo_ibge": null,
-      "municipio_slug": null,
-      "municipio_confianca": null,
-      "municipio_escopo": "indeterminado",
-      "municipio_origem": null,
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
-      "chave": "ioes-dom:linhares:11503-379",
-      "fonte_id": "ioes-busca-dom",
-      "orgao": "não informado",
-      "orgao_sigla": "não informado",
-      "titulo": "Comissão Realizadora do Processo Seletivo Alexsandro da Cruz Lacerda Amanda Tresceno Freitas Brener dos Santos Ferreira Aloir Piol Diretor Executivo e Esgoto de Linhares, Estado do Espírito Santo, nom",
-      "esfera": "municipal",
-      "tipo": "processo_seletivo_simplificado",
-      "inscricoes": {
-        "inicio": null,
-        "fim": null
-      },
-      "vagas_informadas": null,
-      "url": "https://ioes.dio.es.gov.br/dom/portal/edicoes/download/11503/379",
-      "categoria": "ato_diario",
-      "data_publicacao_ato": "2026-09-25",
-      "edicao": "3095",
-      "editais_citados": [
-        "283/2026",
-        "9/2026",
-        "21/2025",
-        "1/2025",
-        "1431/2026",
-        "10/2026",
-        "386/2025",
-        "11/2025"
-      ],
-      "conteudo_truncado": false,
-      "municipio": "Linhares",
-      "municipio_codigo_ibge": 3203205,
-      "municipio_slug": "linhares",
-      "municipio_confianca": "alta",
-      "municipio_escopo": "municipal",
-      "municipio_origem": "nome",
-      "orgao_vinculado_id": null,
-      "fonte_tipo": "diario_oficial",
-      "uf": "ES",
-      "status_estimado": null,
-      "no_repositorio": false,
-      "registro_repositorio": null,
-      "ultima_deteccao": "2026-10-02",
-      "primeira_deteccao": "2026-10-02",
-      "ausente_na_fonte": true
-    },
-    {
       "chave": "selecao-es:1b15c045-9e73-45f6-9321-472c330f48bd",
       "fonte_id": "selecao-es",
       "orgao": "ESPIRITO SANTO SECRETARIA DE ESTADO DA EDUCACAO",
@@ -134069,7 +132551,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-sesa-es-emergencial-nivel-medio-008-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-09-28"
     },
     {
@@ -134099,7 +132581,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-sesa-es-emergencial-nivel-superior-007-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-09-28"
     },
     {
@@ -134129,7 +132611,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-sesa-es-emergencial-medico-006-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-09-28"
     },
     {
@@ -134159,7 +132641,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-sesa-es-emergencial-lacen-005-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-09-28"
     },
     {
@@ -134189,7 +132671,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-pmes-es-tecnico-farmacia-004-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-10-02"
     },
     {
@@ -134219,7 +132701,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-pmes-es-tecnico-laboratorio-003-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-09-29"
     },
     {
@@ -134280,7 +132762,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-sedu-es-professores-idiomas-cei-37-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-11-12"
     },
     {
@@ -134310,7 +132792,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-sedu-es-agente-integracao-escolar-38-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-11-26"
     },
     {
@@ -134340,7 +132822,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-tcees-ti-02-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-11-09"
     },
     {
@@ -134370,7 +132852,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-sedu-es-diretor-escolar-34-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-09-28"
     },
     {
@@ -134400,7 +132882,7 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-sedu-es-coordenador-pedagogico-35-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-09-28"
     },
     {
@@ -134430,20 +132912,20 @@
       "conteudo_truncado": false,
       "no_repositorio": true,
       "registro_repositorio": "ps-sedu-es-casf-33-2026",
-      "ultima_deteccao": "2026-12-24",
+      "ultima_deteccao": "2026-12-25",
       "primeira_deteccao": "2026-09-28"
     }
   ],
   "janela_ioes_dias": 7,
   "retencao_atos_dias": 90,
-  "descartados_por_retencao": 0,
+  "descartados_por_retencao": 42,
   "atos_diario_novos": 0,
   "cobertura_municipios": {
     "total_municipios": 78,
     "com_registro_curado": 29,
-    "com_achado_na_janela": 50,
+    "com_achado_na_janela": 42,
     "com_achado_acumulado": 76,
-    "sem_sinal_algum": 21,
+    "sem_sinal_algum": 26,
     "slugs_com_achado_acumulado": [
       "afonso-claudio",
       "agua-doce-do-norte",
@@ -134526,8 +133008,6 @@
       "afonso-claudio",
       "agua-doce-do-norte",
       "alegre",
-      "alfredo-chaves",
-      "alto-rio-novo",
       "anchieta",
       "aracruz",
       "baixo-guandu",
@@ -134541,7 +133021,6 @@
       "dores-do-rio-preto",
       "ecoporanga",
       "fundao",
-      "governador-lindenberg",
       "guacui",
       "guarapari",
       "ibatiba",
@@ -134554,7 +133033,6 @@
       "jaguare",
       "joao-neiva",
       "laranja-da-terra",
-      "linhares",
       "mantenopolis",
       "marilandia",
       "montanha",
@@ -134565,7 +133043,6 @@
       "piuma",
       "ponto-belo",
       "rio-bananal",
-      "rio-novo-do-sul",
       "santa-leopoldina",
       "santa-maria-de-jetiba",
       "santa-teresa",
@@ -134662,6 +133139,8 @@
     "vistos_pela_primeira_vez": [],
     "sem_sinal_slugs": [
       "aguia-branca",
+      "alfredo-chaves",
+      "alto-rio-novo",
       "apiaca",
       "atilio-vivacqua",
       "boa-esperanca",
@@ -134669,9 +133148,11 @@
       "brejetuba",
       "conceicao-da-barra",
       "divino-de-sao-lourenco",
+      "governador-lindenberg",
       "ibitirama",
       "itapemirim",
       "jeronimo-monteiro",
+      "linhares",
       "marataizes",
       "marechal-floriano",
       "mimoso-do-sul",
@@ -134679,6 +133160,7 @@
       "pedro-canario",
       "pinheiros",
       "presidente-kennedy",
+      "rio-novo-do-sul",
       "vargem-alta",
       "vila-pavao",
       "vila-valerio"
@@ -134760,7 +133242,7 @@
   ],
   "reconciliacao_ibge": {
     "status": "ok",
-    "consultado_em": "2026-12-24",
+    "consultado_em": "2026-12-25",
     "total_ibge": 78,
     "total_cadastro": 78,
     "ausentes_no_cadastro": [],
